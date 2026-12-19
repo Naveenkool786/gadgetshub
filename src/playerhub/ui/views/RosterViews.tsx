@@ -9,7 +9,7 @@ import { RARITY_LABEL } from '../../../worlds/labels';
 import { describeCondition } from '../../../worlds/unlocks';
 import { DIVISIONS, getCharacter, getDivision, getStyle } from '../../characters/roster';
 import { MAX_CHARACTER_LEVEL } from '../../config';
-import { characterProgress, statsAt, xpToNext } from '../../progression';
+import { canUpgrade, characterProgress, statsAt, xpToNext } from '../../progression';
 import { usePH } from '../context';
 import { CharacterCard, PHHeader, StatBars } from '../parts';
 import { Portrait } from '../Portrait';
@@ -118,7 +118,7 @@ export function CharacterView({ characterId }: { characterId?: string }) {
           <h3 className="card-title">Level {prog.level}</h3>
           <div className="xp__row">
             <span>Character XP</span>
-            <span>{prog.level >= MAX_CHARACTER_LEVEL ? 'Max level' : `${prog.xp} / ${xpToNext(prog.level)}`}</span>
+            <span>{prog.level >= MAX_CHARACTER_LEVEL ? 'Max level' : canUpgrade(prog) ? 'Ready to upgrade!' : `${prog.xp} / ${xpToNext(prog.level)}`}</span>
           </div>
           <ProgressBar value={prog.level >= MAX_CHARACTER_LEVEL ? 1 : prog.xp} max={prog.level >= MAX_CHARACTER_LEVEL ? 1 : xpToNext(prog.level)} label="Character XP" />
           <p className="muted small">
