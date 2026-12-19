@@ -28,7 +28,7 @@ export function BottomNav() {
         const active =
           route.screen === it.id ||
           (it.id === 'map' && route.screen === 'puzzle') ||
-          (it.id === 'world' && route.screen === 'venue') ||
+          (it.id === 'world' && (route.screen === 'venue' || route.screen === 'module')) ||
           (it.id === 'collection' && ['category', 'item', 'inventory'].includes(route.screen));
         return (
           <button

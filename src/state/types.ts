@@ -1,4 +1,5 @@
 import type { Inventory, VenueProgress } from '../economy/types';
+import type { CharacterProgress, PlayerHubState } from '../playerhub/types';
 import type { WorldId } from '../worlds/types';
 
 export interface PlayerStats {
@@ -11,7 +12,7 @@ export interface PlayerStats {
 
 export interface PlayerState {
   /** Schema version for save migrations (see storage.ts). */
-  version: 4;
+  version: 5;
   name: string;
   coins: number;
   /** Spendable stars (earned by winning levels, spent in the Showroom later). */
@@ -35,6 +36,12 @@ export interface PlayerState {
   inventory: Inventory;
   /** Construction progress keyed by `${worldId}:${venueId}`. */
   venues: Record<string, VenueProgress>;
+  /** Per-character level/XP/costumes (separate from the shared player XP). */
+  characters: Record<string, CharacterProgress>;
+  /** Shared achievements, earned once each. */
+  achievements: Record<string, { earnedAt: number }>;
+  /** PlayerHub preferences: selected fighter, saved team, last training, championship. */
+  playerhub: PlayerHubState;
   createdAt: string;
 }
 

@@ -31,7 +31,7 @@ export interface ItemView {
 }
 
 export function progressView(p: PlayerState): ProgressView {
-  return { unlockedLevel: p.unlockedLevel, levelStars: p.levelStars, owned: p.inventory.owned };
+  return { unlockedLevel: p.unlockedLevel, levelStars: p.levelStars, owned: p.inventory.owned, xp: p.xp, achievements: p.achievements };
 }
 
 export function acquisitionMethod(item: CollectibleItem): 'earned' | 'purchase' {

@@ -1,8 +1,8 @@
 # GadgetsHub
 
-An original electronics-themed casual game: match-3 puzzles, an electronics showroom to renovate, product collection, daily quizzes and missions. Runs in any modern browser on desktop and mobile.
+An original electronics-themed casual game: match-3 puzzles, an electronics showroom to renovate, product collection, daily quizzes and missions — plus PlayerHub, a world of original fighters to collect, train and upgrade. Runs in any modern browser on desktop and mobile.
 
-**Status:** Collection, inventory, venue construction and reward economy complete. Two worlds (Gadgets: 32 products, 5 venues; Transport: 37 vehicles, 5 venues) on one shared level path, with the match-3 (power-ups, goals, lives, sound) feeding coins and stars into collecting and building.
+**Status:** Three worlds on one shared level path. Gadgets (32 products, 5 venues) and Transport (37 vehicles, 5 venues) have full collection, inventory and venue construction. **PlayerHub** (opens after level 20) has 8 original characters, a tested fighting engine, playable 3D training, character upgrades, costumes, team building and lobbies for Duel, Team Battle and Championship; full matches with an AI opponent are the next phase. See [docs/PLAYERHUB.md](docs/PLAYERHUB.md).
 
 ## Quick start
 
@@ -18,7 +18,7 @@ npm run dev        # http://localhost:5173
 | `npm run dev` | Dev server with hot reload |
 | `npm run build` | Type-check + production build into `dist/` |
 | `npm run preview` | Serve the production build locally |
-| `npm test` | 47 unit tests: match-3, lives, worlds, collection/inventory/construction economy (Node test runner, no extra deps) |
+| `npm test` | 89 unit tests: match-3, lives, worlds, economy, PlayerHub characters/progression, fighting engine, team battle, render quality (Node test runner, no extra deps) |
 | `npm run simulate` | Plays every level 200× with a bot and prints win rate and scores |
 | `npm run simulate -- 12 500` | Same for level 12 only, 500 runs |
 | `npm run tune` | Finds the move count per level that fits the difficulty curve (~2 min) |
@@ -29,6 +29,7 @@ To test on a phone on the same Wi-Fi: `npm run dev -- --host`, then open the Net
 ## Tech stack
 
 - **Phaser 3** — match-3 board rendering, animation, input
+- **Three.js** — PlayerHub 3D arena and training (loaded only when opened)
 - **React 19 + TypeScript** — menus, dashboard, HUD, dialogs
 - **Vite** — dev server and build
 - **Plain CSS** — responsive layout and design tokens
@@ -59,7 +60,17 @@ src/
 │  ├─ types.ts             Inventory, owned items, badges, boosters, transactions, venue progress
 │  ├─ collection.ts        Item states (locked/ready/for-sale/owned), category & world progress
 │  ├─ construction.ts      Venue phases, stages, upgrades, display slots
-│  └─ transactions.ts      applyAction(): the only way to change coins, stars, ownership, rewards, venues
+│  ├─ transactions.ts      applyAction(): the only way to change coins, stars, ownership, rewards, venues, characters
+│  ├─ txCore.ts            Shared validation, spending, history, achievement granting
+│  └─ achievements.ts      Shared achievement registry (granted once)
+├─ playerhub/              PlayerHub world (details: docs/PLAYERHUB.md)
+│  ├─ characters/          Character types + roster (6 divisions, 8 styles, 8 characters)
+│  ├─ combat/              Fighting engine: state machine, moves, hitboxes, rounds (pure, tested)
+│  ├─ team/                Team Battle rules (pure, tested)
+│  ├─ render/              Three.js renderer, placeholder fighters, GLB loading, quality/FPS
+│  ├─ ui/                  12 PlayerHub screens, training session (lazy chunk)
+│  └─ world.ts, economy.ts, progression.ts, achievements.ts, championship.ts, config.ts
+├─ modules/registry.ts     World modules (extra screens a world can add), lazy-loaded
 ├─ worlds/                 Collection worlds (pure data + rules)
 │  ├─ types.ts             World, category, item, venue, unlock types
 │  ├─ registry.ts          List of worlds + validateWorld()
@@ -70,7 +81,7 @@ src/
 ├─ components/             TopBar, BottomNav, Icons, Goals, world UI, collection UI (tiles,
 │                          purchase dialog, celebrations), display pickers, venue features
 ├─ screens/                Home, LevelMap, Puzzle, WorldHub, Venue, Collection, Category,
-│                          Item, Inventory, Profile, ComingSoon
+│                          Item, Inventory, Profile, Module (generic world-module host), ComingSoon
 └─ game/                   Everything Phaser
    ├─ logic/Board.ts       Pure engine: matches, specials, combos, wraps → Steps
    ├─ logic/LevelSession.ts  Moves, score, goals, Sale Rush bonus
@@ -87,6 +98,9 @@ tests/
 ├─ lives.test.ts           Lives and rewards tests
 ├─ worlds.test.ts          World data validation and unlock rules
 ├─ economy.test.ts         Ownership, purchases, rewards, construction, saves, migration
+├─ playerhub.test.ts       Character registry, ownership, unlocks, progression, costumes, team, v5 saves
+├─ combat.test.ts          Fighting engine, state machine, rounds, determinism, team battle rules
+├─ render.test.ts          Graphics presets, device detection, FPS monitor
 ├─ lib/bot.ts              "Casual player" bot used for balancing
 ├─ simulate.ts             Win-rate report
 └─ tune.ts                 Move-count tuner
@@ -99,25 +113,41 @@ tests/
 3. **Phaser is lazy-loaded.** The dashboard loads ~76 KB gzipped; the ~320 KB Phaser chunk downloads only when a puzzle starts.
 4. **Tile art is generated in code.** Six original gadget tiles (phone, laptop, headphones, watch, TV, camera) are drawn with Canvas 2D at 2× resolution — no image files, no copied assets.
 5. **Balanced by simulation.** A "casual player" bot (looks at 4 random moves, picks the one that best serves the goals) plays each level hundreds of times. Move counts are set so its win rate falls smoothly from ~93% (level 1) to ~45% (level 30). Wrap layouts on the very bottom row or corners were dropped because they created long, frustrating endings.
-6. **Saves are versioned.** v1 → v2 adds lives; v2 → v3 adds the active world; v3 → v4 adds the inventory and venue construction. Loading also *repairs* damaged saves (negative balances, unknown items, displays of unowned items, impossible venue levels). Corrupt or blocked storage falls back to defaults without crashing.
+6. **Saves are versioned.** v1 → v2 adds lives; v2 → v3 adds the active world; v3 → v4 adds the inventory and venue construction; v4 → v5 adds characters, achievements and PlayerHub state. Loading also *repairs* damaged saves (negative balances, unknown items, displays of unowned items, impossible venue levels). Corrupt or blocked storage falls back to defaults without crashing.
 7. **Lives are spent up front.** A life is used when the level starts and refunded on a win or if you leave before moving — so closing the tab mid-level can't be used to dodge a loss.
 8. **Sound has no files.** Effects are synthesized with Web Audio; combo chains climb a pentatonic scale.
 9. **Worlds are data, not code.** Screens never mention a specific world; they read `WORLDS` and the unlock functions. Adding a world means adding data, not rebuilding modules.
 10. **One door for every economy change.** `applyAction()` validates each action (ownership, price, balance, unlock state, construction phase, slot rules), never mutates its input, checks state invariants afterwards and logs a transaction. Screens only dispatch actions, so a buggy button can't create coins or duplicate items.
 11. **Dialogs use a portal.** Cards use `backdrop-filter`, which traps `position: fixed` children; modals render into `<body>` so they always cover the screen.
+12. **Worlds can bring their own screens.** A world lists `modules`; the shell shows their entry points and routes to them through one generic `module` screen. PlayerHub uses this — no navigation code names it.
+13. **The fighting engine is independent.** Pure TypeScript at a fixed 60 steps per second, deterministic, no Phaser or Three.js imports. Three.js only draws what the engine decides; Phaser still only draws the match-3 board.
+14. **3D is lazy.** The home screen does not load PlayerHub or Three.js. The PlayerHub chunk loads when you open it; Three.js only when the arena or training opens; the GLB loader only when a real model exists.
 
 ## Worlds
 
-GadgetsHub has two collection worlds on **one shared level path**: winning puzzle levels unlocks items and places in both.
+GadgetsHub has three worlds on **one shared level path**: winning puzzle levels unlocks items and places in all of them.
 
 | World | Opens | Collections | Places to build |
 |---|---|---|---|
 | Gadgets World | Start | Mobile, Computing, Entertainment, Kitchen, Home Appliances, Smart Tech, Wearables (32 products) | Smartphone Gallery (start), Computer Centre (L3), Home Appliance Store (L5), Entertainment Centre (L7), Smart Technology Centre (L9) |
 | Transport World | After level 10 | Aircraft, Railways, Road Transport, Cars, Motorsport, Two-Wheelers, Special Vehicles (37 vehicles) | Bus Terminal (L10), Railway Station (L13), Vehicle Showroom (L16), Airport (L20), Racing Circuit (L25) |
+| PlayerHub | After level 20 (configurable: `PLAYERHUB_UNLOCK_LEVEL`) | 6 divisions: Martial Arts Fighters, Superheroes, Sci-Fi Warriors, Fantasy Legends, Action Agents, Sports Champions (8 characters) | Training Dojo (L20), Hero Tower (L24) |
 
-All product and vehicle names are fictional, and category names are generic (e.g. "Open-Wheel Racers").
+All product, vehicle and character names are fictional, and category names are generic (e.g. "Open-Wheel Racers"). PlayerHub characters are original designs; no franchise characters, names, costumes or logos are used.
 
-**Unlock rules** (`src/worlds/unlocks.ts`): complete a level, earn N level stars, buy with coins, own a whole other collection, Daily Quiz streak, weekly-challenge prize, or special mission. The last three show as "coming soon" until those modules exist.
+**Unlock rules** (`src/worlds/unlocks.ts`): complete a level, earn N level stars, buy with coins, own a whole other collection, reach a player level, own a whole collection in another world, earn an achievement, Daily Quiz streak, weekly-challenge prize, special mission or special event. The last four show as "coming soon" until those modules exist.
+
+## PlayerHub
+
+Collect original fighters, train them against a dummy to earn **character XP** (separate from your player level), upgrade them to level 10 with coins and stars, unlock costumes, choose your fighter and build a 3-fighter team.
+
+**Training** is playable now: keyboard on desktop (← → / A D move, Shift run, J punch, K kick, L block, Space dodge, U/I specials) or on-screen buttons on phones and tablets. Three dummy modes: Stand still, Guard up, Light sparring. Sessions of 10 seconds or more earn up to 150 XP.
+
+**Shared with the rest of the game:** coins, stars, achievements (9 new ones, with an app-wide notice), the collection screens, transaction history and save file.
+
+**Next phase:** AI opponent and full Duel / Team Battle / Championship matches on the existing engine. Their lobbies work today; the start buttons stay disabled until the matches exist.
+
+Architecture, the character registry, duel and team designs and performance notes: [docs/PLAYERHUB.md](docs/PLAYERHUB.md).
 
 **Still data-only, for later milestones:** venue experiences (e.g. air-traffic puzzle, pit-stop challenge), vehicle customization parts, quiz topics per world, weekly collection-challenge templates.
 
@@ -185,7 +215,7 @@ The switcher, World Hub, Venue screens, unlock celebration and save data pick it
 
 ## Testing
 
-- `npm test` — 47 tests. Economy suite covers: ownership, purchases, insufficient coins, duplicate prevention, collection completion, single reward claims, venue unlocking, construction, upgrades, display rules, save & reload, migration (v1/v2/v3 → v4 and damaged saves), cross-world handling, and a 3,000-action fuzz test that never produces a negative balance. Earlier suites: world data validation, world/venue/item unlock rules, plus matching incl. L/T shapes, each power-up and combo, bubble wrap, tile-id integrity over 60 moves, shuffle, session goals and Sale Rush, lives regeneration/refund/refill, rewards, level data sanity.
+- `npm test` — 89 tests. PlayerHub suites cover the character registry, world registration and configurable unlock level, every unlock condition, ownership through shared transactions, achievements granted once, training XP kept separate from player XP, training validation, upgrades, costumes, fighter/team selection, v4 → v5 migration and repair; the combat suite covers the state machine, movement, hit range, block, dodge, combos and scaling, specials, knockdown, round timer, best of three, draws, determinism, every character's fighter build, dummy behaviour and Team Battle rules. Economy suite covers: ownership, purchases, insufficient coins, duplicate prevention, collection completion, single reward claims, venue unlocking, construction, upgrades, display rules, save & reload, migration (v1/v2/v3 → v4 and damaged saves), cross-world handling, and a 3,000-action fuzz test that never produces a negative balance. Earlier suites: world data validation, world/venue/item unlock rules, plus matching incl. L/T shapes, each power-up and combo, bubble wrap, tile-id integrity over 60 moves, shuffle, session goals and Sale Rush, lives regeneration/refund/refill, rewards, level data sanity.
 - In dev mode the scene exposes `window.__match3` (`findMove`, `smartMove`, `busy`) so browser automation can play real levels via pointer input. It is stripped from production builds.
 
 ## Known limitations
@@ -195,6 +225,7 @@ The switcher, World Hub, Venue screens, unlock celebration and save data pick it
 - Boosters are stored but not yet usable in puzzles; vehicle customization is listed but not interactive.
 - The Racing Circuit leaderboard uses fixed sample rivals; the information boards generate a timetable from your vehicles (no live data).
 - Saves live in this browser's LocalStorage only (no cloud sync).
+- PlayerHub: placeholder 3D fighters and stylised portraits until professional models exist; no AI opponent yet, so Duel, Team Battle and Championship matches aren't playable; Idris Kalu waits for a future event.
 
 ## Roadmap
 
@@ -207,3 +238,6 @@ The switcher, World Hub, Venue screens, unlock celebration and save data pick it
 | 4 | Daily Quiz (tech + transport topics), Daily Missions, boosters usable in puzzles |
 | 5 | Weekly collection challenges, Rewards (daily login, chests), Achievements, transport missions & venue experiences |
 | 6 | PWA / mobile packaging (Capacitor), polish, performance |
+| PH-1 ✅ | PlayerHub architecture: world, 8 characters, shared economy, fighting engine, team rules, 3D renderer, 12 screens, playable training |
+| PH-2 | AI opponent, playable Duel Mode, Battle Results for duels |
+| PH-3 | Team Battle matches, Championship ladder, first professional character models |

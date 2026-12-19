@@ -52,7 +52,8 @@ export function WorldSwitcher({ onSwitched }: { onSwitched?: (world: WorldDefini
               }}
             >
               <Icon name={locked ? 'lock' : w.icon} size={20} />
-              <span>{w.name}</span>
+              <span className="world-tab__long">{w.name}</span>
+              <span className="world-tab__short">{w.shortName}</span>
             </button>
           );
         })}

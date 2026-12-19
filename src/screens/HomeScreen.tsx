@@ -95,6 +95,19 @@ export function HomeScreen() {
         })}
       </section>
 
+      {world.modules?.map((mod) => (
+        <section key={mod.id} className="venue-strip" aria-label={mod.title}>
+          {mod.entries.map((e) => (
+            <button key={e.view} className="venue-chip" onClick={() => navigate('module', { worldId: world.id, moduleId: mod.id, view: e.view })}>
+              <span className="venue-chip__icon">
+                <Icon name={e.icon} size={22} />
+              </span>
+              <span className="venue-chip__name">{e.title}</span>
+            </button>
+          ))}
+        </section>
+      ))}
+
       <h2 className="section-title">Explore GadgetsHub</h2>
       <section className="module-grid">
         {MODULES.map((m) => (

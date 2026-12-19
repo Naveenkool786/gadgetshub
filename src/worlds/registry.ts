@@ -5,9 +5,10 @@
  */
 import { gadgetsWorld } from './gadgets/world.ts';
 import { transportWorld } from './transport/world.ts';
+import { playerHubWorld } from '../playerhub/world.ts';
 import type { WorldDefinition, WorldId } from './types.ts';
 
-export const WORLDS: WorldDefinition[] = [gadgetsWorld, transportWorld];
+export const WORLDS: WorldDefinition[] = [gadgetsWorld, transportWorld, playerHubWorld];
 
 export const DEFAULT_WORLD: WorldId = 'gadgets';
 
@@ -23,7 +24,7 @@ export function isWorldId(id: unknown): id is WorldId {
  * Structural checks for a world's data. Run by the test suite so a typo in
  * a new world (missing category, duplicate id …) fails fast.
  */
-export function validateWorld(world: WorldDefinition, maxLevel: number): string[] {
+export function validateWorld(world: WorldDefinition, maxLevel: number, knownAchievements?: Set<string>): string[] {
   const errors: string[] = [];
   const catIds = new Set(world.categories.map((c) => c.id));
   const subIds = new Map(world.categories.map((c) => [c.id, new Set(c.subcategories.map((s) => s.id))]));
@@ -34,6 +35,12 @@ export function validateWorld(world: WorldDefinition, maxLevel: number): string[
     if (cond.kind === 'level' && cond.level > maxLevel) errors.push(`${where}: level ${cond.level} does not exist`);
     if (cond.kind === 'collection' && !catIds.has(cond.categoryId)) errors.push(`${where}: unknown category ${cond.categoryId}`);
     if (cond.kind === 'weekly-challenge' && !challengeIds.has(cond.challengeId)) errors.push(`${where}: unknown challenge ${cond.challengeId}`);
+    if (cond.kind === 'player-level' && (cond.level < 1 || cond.level > 100)) errors.push(`${where}: player level ${cond.level} out of range`);
+    if (cond.kind === 'world-collection') {
+      const other = WORLDS.find((w) => w.id === cond.worldId);
+      if (!other || !other.categories.some((c) => c.id === cond.categoryId)) errors.push(`${where}: unknown collection ${cond.worldId}:${cond.categoryId}`);
+    }
+    if (cond.kind === 'achievement' && knownAchievements && !knownAchievements.has(cond.achievementId)) errors.push(`${where}: unknown achievement ${cond.achievementId}`);
   };
 
   checkCondition(`world ${world.id}`, world.unlock);
@@ -77,6 +84,12 @@ export function validateWorld(world: WorldDefinition, maxLevel: number): string[
   for (const ch of world.weeklyChallenges) {
     if (ch.reward.itemId && !itemIds.has(ch.reward.itemId)) errors.push(`challenge ${ch.id}: unknown reward item ${ch.reward.itemId}`);
     if (ch.goal.kind === 'collect-from-category' && !catIds.has(ch.goal.categoryId)) errors.push(`challenge ${ch.id}: unknown category`);
+  }
+  const moduleIds = new Set<string>();
+  for (const m of world.modules ?? []) {
+    if (moduleIds.has(m.id)) errors.push(`duplicate module id ${m.id}`);
+    moduleIds.add(m.id);
+    if (!m.entries.length) errors.push(`module ${m.id}: needs at least one entry`);
   }
   for (const t of world.quizTopics) for (const cid of t.categoryIds) if (!catIds.has(cid)) errors.push(`quiz topic ${t.id}: unknown category ${cid}`);
   return errors;

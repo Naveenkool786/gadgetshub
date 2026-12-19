@@ -1,4 +1,5 @@
 import { lazy, Suspense, type CSSProperties } from 'react';
+import { AchievementToast } from './components/AchievementToast';
 import { BottomNav } from './components/BottomNav';
 import { TopBar } from './components/TopBar';
 import { WorldUnlockNotice } from './components/WorldUnlockNotice';
@@ -8,6 +9,7 @@ import { CollectionScreen } from './screens/CollectionScreen';
 import { ComingSoonScreen } from './screens/ComingSoonScreen';
 import { InventoryScreen } from './screens/InventoryScreen';
 import { ItemScreen } from './screens/ItemScreen';
+import { ModuleScreen } from './screens/ModuleScreen';
 import { HomeScreen } from './screens/HomeScreen';
 import { LevelMapScreen } from './screens/LevelMapScreen';
 import { ProfileScreen } from './screens/ProfileScreen';
@@ -61,6 +63,8 @@ function CurrentScreen() {
       return <ItemScreen key={route.itemId} itemId={route.itemId} />;
     case 'inventory':
       return <InventoryScreen />;
+    case 'module':
+      return <ModuleScreen key={`${route.worldId}-${route.moduleId}-${route.view}-${route.itemId}`} worldId={route.worldId} moduleId={route.moduleId} view={route.view} itemId={route.itemId} />;
     case 'venue':
       return <VenueScreen key={`${route.worldId}-${route.venueId}`} worldId={route.worldId} venueId={route.venueId} />;
     default: {
@@ -83,6 +87,7 @@ function Shell() {
         <CurrentScreen />
       </main>
       <WorldUnlockNotice />
+      <AchievementToast />
     </div>
   );
 }

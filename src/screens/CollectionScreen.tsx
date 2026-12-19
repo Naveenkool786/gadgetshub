@@ -60,7 +60,7 @@ export function CollectionScreen({ worldId }: { worldId?: string }) {
             onClick={() => navigate('collection', { worldId: w.id })}
           >
             <Icon name={w.icon} size={18} />
-            <span>{w.id === 'gadgets' ? 'Gadgets' : w.id === 'transport' ? 'Transport' : w.name}</span>
+            <span>{w.shortName}</span>
           </button>
         ))}
       </div>

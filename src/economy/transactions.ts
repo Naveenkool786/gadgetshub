@@ -11,7 +11,11 @@ import { findItem, getWorld } from '../worlds/registry.ts';
 import type { BoosterId, WorldId } from '../worlds/types.ts';
 import { categoryProgress, collectionKey, itemView } from './collection.ts';
 import { venueKey, venueView } from './construction.ts';
-import { MAX_TRANSACTIONS, type Badge, type Transaction, type TransactionKind } from './types.ts';
+import { applyPlayerHubAction, type PlayerHubAction } from '../playerhub/economy.ts';
+import type { Badge } from './types.ts';
+import { fail, finish, isFailure, neg, spend, type TxResult } from './txCore.ts';
+
+export { recordTransaction, validateState, type TxError, type TxResult, type TxReward } from './txCore.ts';
 
 export type GameAction =
   | { type: 'collect-item'; itemId: string }
@@ -20,91 +24,8 @@ export type GameAction =
   | { type: 'build-stage'; worldId: WorldId; venueId: string }
   | { type: 'upgrade-venue'; worldId: WorldId; venueId: string }
   | { type: 'display-item'; worldId: WorldId; venueId: string; slot: number; itemId: string }
-  | { type: 'clear-display'; worldId: WorldId; venueId: string; slot: number };
-
-export type TxError =
-  | 'unknown-item'
-  | 'unknown-venue'
-  | 'unknown-collection'
-  | 'already-owned'
-  | 'not-unlocked'
-  | 'not-for-sale'
-  | 'not-earned'
-  | 'insufficient-coins'
-  | 'insufficient-stars'
-  | 'collection-incomplete'
-  | 'already-claimed'
-  | 'venue-locked'
-  | 'already-built'
-  | 'not-built'
-  | 'upgrade-locked'
-  | 'max-level'
-  | 'not-owned'
-  | 'wrong-venue'
-  | 'invalid-slot'
-  | 'invalid-state';
-
-export interface TxReward {
-  coins: number;
-  stars: number;
-  badge?: Badge;
-  boosters?: Partial<Record<BoosterId, number>>;
-}
-
-export type TxResult = { ok: true; state: PlayerState; tx: Transaction; reward?: TxReward } | { ok: false; error: TxError; message: string };
-
-const fail = (error: TxError, message: string): TxResult => ({ ok: false, error, message });
-
-/** Negate a cost without producing -0 (keeps saves clean and comparable). */
-const neg = (n: number) => (n === 0 ? 0 : -n);
-
-/** Append a history entry (also used for level rewards and life refills). */
-export function recordTransaction(state: PlayerState, entry: { kind: TransactionKind; label: string; coins: number; stars: number; ref?: string }, now: number): { state: PlayerState; tx: Transaction } {
-  const tx: Transaction = { id: state.inventory.nextTxId, at: now, ...entry };
-  return {
-    tx,
-    state: {
-      ...state,
-      inventory: {
-        ...state.inventory,
-        nextTxId: state.inventory.nextTxId + 1,
-        transactions: [tx, ...state.inventory.transactions].slice(0, MAX_TRANSACTIONS),
-      },
-    },
-  };
-}
-
-/** Invariants every saved state must satisfy. */
-export function validateState(s: PlayerState): string[] {
-  const errors: string[] = [];
-  if (!Number.isInteger(s.coins) || s.coins < 0) errors.push('coins must be a non-negative integer');
-  if (!Number.isInteger(s.stars) || s.stars < 0) errors.push('stars must be a non-negative integer');
-  for (const [b, n] of Object.entries(s.inventory.boosters)) if (n < 0) errors.push(`booster ${b} is negative`);
-  const seen = new Set<string>();
-  for (const [key, vp] of Object.entries(s.venues)) {
-    for (const id of vp.displays) {
-      if (!id) continue;
-      if (!s.inventory.owned[id]) errors.push(`${key} displays unowned item ${id}`);
-      if (seen.has(id)) errors.push(`item ${id} displayed twice`);
-      seen.add(id);
-    }
-  }
-  if (new Set(s.inventory.claimedCollections).size !== s.inventory.claimedCollections.length) errors.push('collection claimed twice');
-  return errors;
-}
-
-function spend(state: PlayerState, coins: number, stars: number): TxResult | PlayerState {
-  if (state.coins < coins) return fail('insufficient-coins', `You need ${(coins - state.coins).toLocaleString()} more coins.`);
-  if (state.stars < stars) return fail('insufficient-stars', `You need ${stars - state.stars} more star${stars - state.stars === 1 ? '' : 's'}.`);
-  return { ...state, coins: state.coins - coins, stars: state.stars - stars };
-}
-
-function finish(next: PlayerState, entry: Parameters<typeof recordTransaction>[1], now: number, reward?: TxReward): TxResult {
-  const errors = validateState(next);
-  if (errors.length) return fail('invalid-state', errors[0]);
-  const { state, tx } = recordTransaction(next, entry, now);
-  return { ok: true, state, tx, reward };
-}
+  | { type: 'clear-display'; worldId: WorldId; venueId: string; slot: number }
+  | PlayerHubAction;
 
 export function applyAction(state: PlayerState, action: GameAction, now = Date.now()): TxResult {
   switch (action.type) {
@@ -127,7 +48,7 @@ export function applyAction(state: PlayerState, action: GameAction, now = Date.n
 
       if (view.state !== 'for-sale' || view.price === undefined) return fail('not-for-sale', `The ${found.item.name} can't be bought with coins.`);
       const paid = spend(state, view.price, 0);
-      if ('ok' in paid) return paid;
+      if (isFailure(paid)) return paid;
       const next: PlayerState = {
         ...paid,
         inventory: { ...paid.inventory, owned: { ...paid.inventory.owned, [found.item.id]: { worldId: found.world.id, acquiredAt: now, method: 'purchase' } } },
@@ -178,7 +99,7 @@ export function applyAction(state: PlayerState, action: GameAction, now = Date.n
         if (!view.nextStage) return fail('already-built', `${venue.name} is already built.`);
         const stage = view.nextStage;
         const paid = spend(state, stage.coins, stage.stars);
-        if ('ok' in paid) return paid;
+        if (isFailure(paid)) return paid;
         const stagesDone = view.progress.stagesDone + 1;
         const done = stagesDone === view.stagesTotal;
         const next: PlayerState = {
@@ -196,7 +117,7 @@ export function applyAction(state: PlayerState, action: GameAction, now = Date.n
       if (!view.upgradeLevelMet) return fail('upgrade-locked', `Complete level ${view.nextUpgrade.requiresLevel} to unlock this upgrade.`);
       const up = view.nextUpgrade;
       const paid = spend(state, up.coins, up.stars);
-      if ('ok' in paid) return paid;
+      if (isFailure(paid)) return paid;
       const level = view.progress.level + 1;
       const slots = venue.displaySlots[level - 1];
       const displays = [...view.progress.displays, ...Array<string | null>(Math.max(0, slots - view.progress.displays.length)).fill(null)];
@@ -238,5 +159,7 @@ export function applyAction(state: PlayerState, action: GameAction, now = Date.n
       venues[key] = { ...current, displays };
       return finish({ ...state, venues }, { kind: 'display', label: `Displayed ${item.name} in ${venue.name}`, coins: 0, stars: 0, ref: item.id }, now);
     }
+    default:
+      return applyPlayerHubAction(state, action, now);
   }
 }

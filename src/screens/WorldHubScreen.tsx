@@ -50,6 +50,25 @@ export function WorldHubScreen({ worldId }: { worldId?: string }) {
         </div>
       </section>
 
+      {world.modules?.map((m) => (
+        <section key={m.id} className="module-entries">
+          <h2 className="section-title">{m.title}</h2>
+          <div className="module-entry-grid">
+            {m.entries.map((e) => (
+              <button key={e.view} className="module-entry card" onClick={() => navigate('module', { worldId: world.id, moduleId: m.id, view: e.view })}>
+                <span className="module-entry__icon" style={{ background: `linear-gradient(135deg, ${world.theme.from}, ${world.theme.to})` }}>
+                  <Icon name={e.icon} size={22} />
+                </span>
+                <span className="module-entry__body">
+                  <b>{e.title}</b>
+                  <small>{e.description}</small>
+                </span>
+              </button>
+            ))}
+          </div>
+        </section>
+      ))}
+
       <h2 className="section-title">Places to build</h2>
       <section className="venue-list">
         {world.venues.map((v) => {

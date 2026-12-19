@@ -102,6 +102,14 @@ export function ItemScreen({ itemId }: { itemId?: string }) {
         </dl>
       </section>
 
+      {world.modules
+        ?.filter((m) => m.itemView)
+        .map((m) => (
+          <button key={m.id} className="btn btn--primary btn--wide" onClick={() => navigate('module', { worldId: world.id, moduleId: m.id, view: m.itemView, itemId: item.id })}>
+            <Icon name={m.icon} size={18} /> Open in {m.title}
+          </button>
+        ))}
+
       {venue && (
         <section className="card display-panel">
           <h3 className="card-title">Display</h3>

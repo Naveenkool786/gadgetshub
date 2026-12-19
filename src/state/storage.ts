@@ -1,16 +1,21 @@
+import { ACHIEVEMENTS } from '../economy/achievements.ts';
 import { emptyInventory, type Inventory, type VenueProgress } from '../economy/types.ts';
+import { getCharacter } from '../playerhub/characters/roster.ts';
+import { MAX_CHARACTER_LEVEL } from '../playerhub/config.ts';
+import { defaultProgress } from '../playerhub/progression.ts';
+import { defaultPlayerHubState, type CharacterProgress, type PlayerHubState } from '../playerhub/types.ts';
 import { DEFAULT_WORLD, findItem, getWorld, isWorldId } from '../worlds/registry.ts';
 import { MAX_LIVES } from './progression.ts';
 import type { PlayerState } from './types.ts';
 
 /** Key kept from v1 so existing saves migrate instead of being lost. */
 export const STORAGE_KEY = 'gadgetshub.player.v1';
-export const SAVE_VERSION = 4;
+export const SAVE_VERSION = 5;
 
 /** Starting profile with sample values so the dashboard is lively on first launch. */
 export function createDefaultPlayer(now = Date.now()): PlayerState {
   return {
-    version: 4,
+    version: 5,
     name: 'Gadget Fan',
     coins: 500,
     stars: 2,
@@ -25,6 +30,9 @@ export function createDefaultPlayer(now = Date.now()): PlayerState {
     worldsAnnounced: [DEFAULT_WORLD],
     inventory: emptyInventory(),
     venues: {},
+    characters: {},
+    achievements: {},
+    playerhub: defaultPlayerHubState(),
     createdAt: new Date(now).toISOString(),
   };
 }
@@ -78,6 +86,7 @@ function sanitizeVenues(raw: Record<string, VenueProgress> | undefined, inv: Inv
  * v1 → v2: adds lives (full) and the specialsMade stat.
  * v2 → v3: adds activeWorld and worldsAnnounced (multi-world support).
  * v3 → v4: adds inventory (owned items, badges, boosters, history) and venue construction.
+ * v4 → v5: adds PlayerHub: per-character progress, shared achievements, PlayerHub choices.
  */
 export function migratePlayer(parsed: unknown, now = Date.now()): PlayerState {
   const fallback = createDefaultPlayer(now);
@@ -88,7 +97,7 @@ export function migratePlayer(parsed: unknown, now = Date.now()): PlayerState {
   return {
     ...fallback,
     ...p,
-    version: 4,
+    version: 5,
     coins: nonNegInt(p.coins, fallback.coins),
     stars: nonNegInt(p.stars, fallback.stars),
     stats: { ...fallback.stats, ...p.stats },
@@ -100,6 +109,50 @@ export function migratePlayer(parsed: unknown, now = Date.now()): PlayerState {
     worldsAnnounced: Array.isArray(p.worldsAnnounced) ? p.worldsAnnounced.filter(isWorldId) : [DEFAULT_WORLD],
     inventory,
     venues: sanitizeVenues(p.venues, inventory),
+    characters: sanitizeCharacters(p.characters, inventory),
+    achievements: sanitizeAchievements(p.achievements),
+    playerhub: sanitizePlayerHub(p.playerhub, inventory),
+  };
+}
+
+/** Keep progress only for known, owned characters, with valid levels and costumes. */
+function sanitizeCharacters(raw: Record<string, CharacterProgress> | undefined, inv: Inventory): Record<string, CharacterProgress> {
+  const out: Record<string, CharacterProgress> = {};
+  if (!raw || typeof raw !== 'object') return out;
+  for (const [id, c] of Object.entries(raw)) {
+    const profile = getCharacter(id);
+    if (!profile || !inv.owned[id] || !c || typeof c !== 'object') continue;
+    const base = defaultProgress(profile);
+    const valid = new Set(profile.costumes.map((k) => k.id));
+    const costumes = [...new Set([base.costume, ...(Array.isArray(c.costumes) ? c.costumes : []).filter((k) => valid.has(k))])];
+    out[id] = {
+      level: Math.min(MAX_CHARACTER_LEVEL, Math.max(1, nonNegInt(c.level, 1))),
+      xp: nonNegInt(c.xp, 0),
+      costume: costumes.includes(c.costume) ? c.costume : base.costume,
+      costumes,
+      trainingSessions: nonNegInt(c.trainingSessions, 0),
+      bestCombo: nonNegInt(c.bestCombo, 0),
+    };
+  }
+  return out;
+}
+
+function sanitizeAchievements(raw: Record<string, { earnedAt: number }> | undefined): Record<string, { earnedAt: number }> {
+  const out: Record<string, { earnedAt: number }> = {};
+  if (!raw || typeof raw !== 'object') return out;
+  for (const a of ACHIEVEMENTS) if (raw[a.id]) out[a.id] = { earnedAt: nonNegInt(raw[a.id].earnedAt, 0) };
+  return out;
+}
+
+function sanitizePlayerHub(raw: Partial<PlayerHubState> | undefined, inv: Inventory): PlayerHubState {
+  const d = defaultPlayerHubState();
+  if (!raw || typeof raw !== 'object') return d;
+  const team = Array.isArray(raw.team) ? [...new Set(raw.team.filter((id) => typeof id === 'string' && inv.owned[id] && getCharacter(id)))].slice(0, 3) : [];
+  return {
+    selectedFighter: typeof raw.selectedFighter === 'string' && inv.owned[raw.selectedFighter] && getCharacter(raw.selectedFighter) ? raw.selectedFighter : null,
+    team: team.length === 3 ? team : [],
+    lastTraining: raw.lastTraining && typeof raw.lastTraining === 'object' && getCharacter(raw.lastTraining.characterId) ? raw.lastTraining : null,
+    championshipTier: Math.min(5, nonNegInt(raw.championshipTier, 0)),
   };
 }
 

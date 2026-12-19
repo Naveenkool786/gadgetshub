@@ -256,6 +256,7 @@ const venues: Venue[] = [
 export const transportWorld: WorldDefinition = {
   id: 'transport',
   name: 'Transport World',
+  shortName: 'Transport',
   tagline: 'Planes, trains & more',
   description: 'Collect aircraft, trains, cars and bikes, and build an airport, station, bus terminal, showroom and race circuit.',
   icon: 'plane',

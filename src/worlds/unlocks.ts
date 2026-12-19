@@ -3,6 +3,8 @@
  * small view of player progress, so they are unit-tested in Node and reused
  * by every screen.
  */
+import { levelInfo } from '../state/progression.ts';
+import { WORLDS } from './registry.ts';
 import type { CollectibleItem, UnlockCondition, Venue, WorldDefinition } from './types.ts';
 
 /** The parts of player progress that unlocks depend on. */
@@ -15,6 +17,16 @@ export interface ProgressView {
    * being unlockable (used for previews and data checks).
    */
   owned?: Record<string, unknown>;
+  /** Shared player XP (for 'player-level' conditions). */
+  xp?: number;
+  /** Earned shared achievements. */
+  achievements?: Record<string, unknown>;
+}
+
+/** Display names for achievements, registered by economy/achievements.ts. */
+const achievementNames = new Map<string, string>();
+export function registerAchievementNames(entries: { id: string; name: string }[]): void {
+  for (const e of entries) achievementNames.set(e.id, e.name);
 }
 
 export type UnlockStatus =
@@ -58,6 +70,17 @@ export function describeCondition(cond: UnlockCondition, world?: WorldDefinition
     }
     case 'mission':
       return 'Special mission reward';
+    case 'player-level':
+      return `Reach player level ${cond.level}`;
+    case 'world-collection': {
+      const w = WORLDS.find((x) => x.id === cond.worldId);
+      const cat = w?.categories.find((c) => c.id === cond.categoryId);
+      return `Complete the ${cat?.name ?? cond.categoryId} collection (${w?.name ?? cond.worldId})`;
+    }
+    case 'achievement':
+      return `Earn the “${achievementNames.get(cond.achievementId) ?? cond.achievementId}” achievement`;
+    case 'event':
+      return 'Special event reward';
   }
 }
 
@@ -81,7 +104,20 @@ export function evaluateCondition(cond: UnlockCondition, p: ProgressView, world?
     case 'quiz-streak':
     case 'weekly-challenge':
     case 'mission':
+    case 'event':
       return { state: 'upcoming', reason: `${reason} (coming soon)` };
+    case 'player-level': {
+      const level = levelInfo(p.xp ?? 0).level;
+      return level >= cond.level ? { state: 'unlocked' } : { state: 'locked', reason, progress: { current: level, target: cond.level } };
+    }
+    case 'world-collection': {
+      const w = WORLDS.find((x) => x.id === cond.worldId);
+      const items = w?.items.filter((i) => i.categoryId === cond.categoryId) ?? [];
+      const done = items.filter((i) => p.owned?.[i.id] !== undefined).length;
+      return items.length && done === items.length ? { state: 'unlocked' } : { state: 'locked', reason, progress: { current: done, target: items.length } };
+    }
+    case 'achievement':
+      return p.achievements?.[cond.achievementId] !== undefined ? { state: 'unlocked' } : { state: 'locked', reason };
     case 'collection': {
       if (!world || depth > 2) return { state: 'locked', reason };
       const others = world.items.filter((i) => i.categoryId === cond.categoryId && !(i.unlock.kind === 'collection' && i.unlock.categoryId === cond.categoryId));

@@ -7,7 +7,7 @@
  */
 import type { IconName } from '../components/Icon';
 
-export type WorldId = 'gadgets' | 'transport';
+export type WorldId = 'gadgets' | 'transport' | 'playerhub';
 
 export type Rarity = 'common' | 'uncommon' | 'rare' | 'epic' | 'legendary';
 
@@ -28,7 +28,15 @@ export type UnlockCondition =
   /** Own every other item of a category in the same world. */
   | { kind: 'collection'; categoryId: string }
   /** Reward of a special mission (Missions milestone). */
-  | { kind: 'mission'; missionId: string };
+  | { kind: 'mission'; missionId: string }
+  /** Shared player level (from XP), not a puzzle level. */
+  | { kind: 'player-level'; level: number }
+  /** Own every item of a collection in any world (cross-world requirement). */
+  | { kind: 'world-collection'; worldId: WorldId; categoryId: string }
+  /** Earn a shared achievement (training, championship, …). */
+  | { kind: 'achievement'; achievementId: string }
+  /** Limited-time special event (Events milestone). */
+  | { kind: 'event'; eventId: string };
 
 export type BoosterId = 'hammer' | 'shuffle' | 'extra-moves';
 
@@ -126,9 +134,27 @@ export interface WorldTheme {
   accent: string;
 }
 
+/**
+ * An extra game mode a world plugs in (beyond collections and venues), e.g.
+ * PlayerHub's fighting module. The UI looks up `id` in src/modules/registry.ts
+ * and lazy-loads it, so worlds never need special-case navigation.
+ */
+export interface WorldModuleRef {
+  id: string;
+  title: string;
+  description: string;
+  icon: IconName;
+  /** Shortcuts shown on the World Hub; `view` is passed to the module. */
+  entries: { view: string; title: string; description: string; icon: IconName }[];
+  /** If set, item details link to this module view for the item. */
+  itemView?: string;
+}
+
 export interface WorldDefinition {
   id: WorldId;
   name: string;
+  /** Compact name for tabs on small screens. */
+  shortName: string;
   tagline: string;
   description: string;
   icon: IconName;
@@ -141,4 +167,6 @@ export interface WorldDefinition {
   venues: Venue[];
   quizTopics: QuizTopic[];
   weeklyChallenges: WeeklyChallengeTemplate[];
+  /** Optional extra modes (see WorldModuleRef). */
+  modules?: WorldModuleRef[];
 }

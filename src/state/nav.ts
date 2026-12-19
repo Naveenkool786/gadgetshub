@@ -7,6 +7,8 @@ export interface RouteParams {
   venueId?: string;
   categoryId?: string;
   itemId?: string;
+  moduleId?: string;
+  view?: string;
 }
 
 export interface Route extends RouteParams {

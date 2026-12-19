@@ -303,6 +303,7 @@ const venues: Venue[] = [
 export const gadgetsWorld: WorldDefinition = {
   id: 'gadgets',
   name: 'Gadgets World',
+  shortName: 'Gadgets',
   tagline: 'Electronics showroom',
   description: 'Collect smartphones, appliances and gadgets, and build five dazzling electronics stores.',
   icon: 'chip',

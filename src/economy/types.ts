@@ -17,7 +17,20 @@ export interface Badge {
   earnedAt: number;
 }
 
-export type TransactionKind = 'collect' | 'purchase' | 'collection-reward' | 'build' | 'upgrade' | 'display' | 'level-reward' | 'lives-refill';
+export type TransactionKind =
+  | 'collect'
+  | 'purchase'
+  | 'collection-reward'
+  | 'build'
+  | 'upgrade'
+  | 'display'
+  | 'level-reward'
+  | 'lives-refill'
+  | 'achievement'
+  | 'training'
+  | 'character-upgrade'
+  | 'costume'
+  | 'playerhub';
 
 export interface Transaction {
   id: number;

@@ -10,6 +10,7 @@ export type ScreenId =
   | 'category'
   | 'item'
   | 'inventory'
+  | 'module'
   | 'quiz'
   | 'missions'
   | 'weekly'

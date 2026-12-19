@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { categoryProgress, itemView, worldCollection } from '../src/economy/collection.ts';
 import { venueView } from '../src/economy/construction.ts';
 import { applyAction, validateState, type GameAction, type TxResult } from '../src/economy/transactions.ts';
-import { createDefaultPlayer, loadPlayer, migratePlayer, savePlayer, STORAGE_KEY } from '../src/state/storage.ts';
+import { createDefaultPlayer, loadPlayer, migratePlayer, SAVE_VERSION, savePlayer, STORAGE_KEY } from '../src/state/storage.ts';
 import type { PlayerState } from '../src/state/types.ts';
 import { findItem, getWorld, WORLDS } from '../src/worlds/registry.ts';
 
@@ -221,13 +221,13 @@ test('10. inventory, construction and history survive save and reload', () => {
 });
 
 // ---------- 11. Save migration ----------
-test('11. v1, v2 and v3 saves migrate to v4 without losing progress', () => {
+test('11. v1, v2 and v3 saves migrate to the current version without losing progress', () => {
   const v1 = { version: 1, name: 'Old', coins: 900, stars: 4, xp: 250, unlockedLevel: 10, levelStars: { 1: 2 }, bestScores: {}, stats: { gamesPlayed: 3 }, createdAt: '2026-01-01' };
   const v2 = { ...v1, version: 2, lives: 3, livesUpdatedAt: NOW };
   const v3 = { ...v2, version: 3, activeWorld: 'transport', worldsAnnounced: ['gadgets', 'transport'] };
   for (const save of [v1, v2, v3]) {
     const m = migratePlayer(save, NOW);
-    assert.equal(m.version, 4);
+    assert.equal(m.version, SAVE_VERSION);
     assert.equal(m.coins, 900);
     assert.equal(m.unlockedLevel, 10);
     assert.deepEqual(m.inventory.owned, {});
