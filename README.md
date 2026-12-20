@@ -26,6 +26,20 @@ npm run dev        # http://localhost:5173
 
 To test on a phone on the same Wi-Fi: `npm run dev -- --host`, then open the Network URL shown.
 
+### Install on your phone (installable web app)
+
+The built game is an installable web app: home-screen icon, full screen, and it plays offline after the first visit.
+
+- **Live link:** https://naveenkool786.github.io/gadgetshub/
+- **iPhone (Safari):** open the link → Share → **Add to Home Screen** → Add.
+- **Android (Chrome):** open the link → ⋮ menu → **Install app** (or **Add to Home screen**).
+
+Progress is saved on each device separately (the installed app, the browser and `localhost` each keep their own save).
+
+**How it works:** `public/manifest.webmanifest` + icons in `public/icons/`; at build time `vite.config.ts` writes `sw.js` from `src/pwa/sw-source.js` with the list of built files, so they are cached for offline play. Pages load network-first, so a new version arrives the next time the app opens online. `base: './'` lets the same build run at any address.
+
+**Publishing an update:** `npm run build`, then publish the `dist/` folder to the `gh-pages` branch.
+
 ## Tech stack
 
 - **Phaser 3** — match-3 board rendering, animation, input
