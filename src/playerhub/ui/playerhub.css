@@ -738,3 +738,70 @@
     display: none;
   }
 }
+
+/* ---------- Training on a phone held sideways: full screen, controls over the arena ---------- */
+@media (orientation: landscape) and (max-height: 600px) {
+  .app:has(.training) .topbar,
+  .app:has(.training) .bottom-nav,
+  .screen:has(.training) > .screen-header {
+    display: none;
+  }
+  .app:has(.training) .app__main {
+    padding: calc(8px + var(--safe-top)) calc(12px + var(--safe-right)) calc(8px + var(--safe-bottom)) calc(12px + var(--safe-left));
+  }
+  .training {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-rows: auto auto;
+    gap: 8px 10px;
+  }
+  .training__hud {
+    grid-column: 1;
+    grid-row: 1;
+  }
+  .training__timer {
+    width: 44px;
+    height: 44px;
+    font-size: 1.25rem;
+  }
+  .training > .btn {
+    grid-column: 2;
+    grid-row: 1;
+    align-self: center;
+    width: auto;
+    min-height: 40px;
+    padding: 0 14px;
+  }
+  .training__stage {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    aspect-ratio: auto;
+    height: calc(100dvh - var(--safe-top) - var(--safe-bottom) - 16px - 52px - 8px);
+  }
+  .training__stats {
+    top: 0;
+    bottom: auto;
+    justify-content: center;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.55), transparent);
+  }
+  .training__combo {
+    top: 30px;
+  }
+  .touch-pad {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    align-self: end;
+    padding: 0 10px 10px;
+    pointer-events: none;
+    z-index: 2;
+  }
+  .touch-pad button {
+    pointer-events: auto;
+    opacity: 0.85;
+    backdrop-filter: blur(4px);
+  }
+  .touch-pad button:not(.is-hit):not(.is-block):not(.is-special) {
+    background: rgba(15, 10, 36, 0.55);
+  }
+}
+
