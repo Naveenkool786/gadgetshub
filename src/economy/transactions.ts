@@ -10,7 +10,8 @@ import type { PlayerState } from '../state/types.ts';
 import { findItem, getWorld } from '../worlds/registry.ts';
 import type { BoosterId, WorldId } from '../worlds/types.ts';
 import { categoryProgress, collectionKey, itemView } from './collection.ts';
-import { venueKey, venueView } from './construction.ts';
+import { venueKey, venueProgress, venueView } from './construction.ts';
+import { getLivingScene, isSpotBuilt } from '../living/scenes.ts';
 import { applyPlayerHubAction, type PlayerHubAction } from '../playerhub/economy.ts';
 import type { Badge } from './types.ts';
 import { fail, finish, isFailure, neg, spend, type TxResult } from './txCore.ts';
@@ -25,6 +26,7 @@ export type GameAction =
   | { type: 'upgrade-venue'; worldId: WorldId; venueId: string }
   | { type: 'display-item'; worldId: WorldId; venueId: string; slot: number; itemId: string }
   | { type: 'clear-display'; worldId: WorldId; venueId: string; slot: number }
+  | { type: 'choose-design'; worldId: WorldId; venueId: string; spotId: string; design: number }
   | PlayerHubAction;
 
 export function applyAction(state: PlayerState, action: GameAction, now = Date.now()): TxResult {
@@ -106,7 +108,7 @@ export function applyAction(state: PlayerState, action: GameAction, now = Date.n
           ...paid,
           venues: {
             ...paid.venues,
-            [key]: { stagesDone, level: done ? 1 : 0, displays: done ? Array<string | null>(venue.displaySlots[0]).fill(null) : [] },
+            [key]: { ...view.progress, stagesDone, level: done ? 1 : 0, displays: done ? Array<string | null>(venue.displaySlots[0]).fill(null) : [] },
           },
         };
         return finish(next, { kind: 'build', label: `${venue.name}: ${stage.name}${done ? ' (completed!)' : ''}`, coins: neg(stage.coins), stars: neg(stage.stars), ref: key }, now);
@@ -123,6 +125,22 @@ export function applyAction(state: PlayerState, action: GameAction, now = Date.n
       const displays = [...view.progress.displays, ...Array<string | null>(Math.max(0, slots - view.progress.displays.length)).fill(null)];
       const next: PlayerState = { ...paid, venues: { ...paid.venues, [key]: { ...view.progress, level, displays } } };
       return finish(next, { kind: 'upgrade', label: `${venue.name} upgraded to level ${level}: ${up.name}`, coins: neg(up.coins), stars: neg(up.stars), ref: key }, now);
+    }
+
+    case 'choose-design': {
+      // Living scene: pick one of a built spot's designs. Free, and changeable any time.
+      const world = getWorld(action.worldId);
+      const venue = world.venues.find((v) => v.id === action.venueId);
+      const scene = getLivingScene(action.worldId, action.venueId);
+      if (world.id !== action.worldId || !venue || !scene) return fail('unknown-venue', 'That venue does not exist.');
+      const spot = scene.spots.find((sp) => sp.id === action.spotId);
+      if (!spot) return fail('unknown-design', 'That spot does not exist.');
+      const key = venueKey(world.id, venue.id);
+      const progress = venueProgress(state, world.id, venue.id);
+      if (!isSpotBuilt(spot, progress)) return fail('not-built', 'Build it first, then pick a design.');
+      if (!Number.isInteger(action.design) || action.design < 0 || action.design >= spot.designs.length) return fail('unknown-design', 'That design does not exist.');
+      const next: PlayerState = { ...state, venues: { ...state.venues, [key]: { ...progress, designs: { ...progress.designs, [spot.id]: action.design } } } };
+      return finish(next, null, now);
     }
 
     case 'display-item':

@@ -26,6 +26,10 @@ npm run dev        # http://localhost:5173
 
 To test on a phone on the same Wi-Fi: `npm run dev -- --host`, then open the Network URL shown.
 
+### Living scene (Smartphone Gallery)
+
+The Smartphone Gallery comes to life as a flat illustrated room. Tara the shopkeeper and Bolt the robot pet walk over to each task, build it with a sparkle, and you pick one of three designs (change it any time for free: tap the item, or use **Restyle**). Tasks are the venue's own build stages and upgrades, paid with the same stars and coins. Code: `src/living/` (scene data in `scenes.ts`, artwork in `art/`, the scene in `LivingScene.tsx`); design picks are saved per venue and checked like every other transaction.
+
 ### Install on your phone (installable web app)
 
 The built game is an installable web app: home-screen icon, full screen, and it plays offline after the first visit.

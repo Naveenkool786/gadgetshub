@@ -1,4 +1,4 @@
-import { useState, type ReactNode } from 'react';
+import { useRef, useState, type ReactNode } from 'react';
 import { playSfx } from '../audio/sfx';
 import { Celebration, ItemTile } from '../components/collection';
 import { ItemPicker } from '../components/display';
@@ -12,6 +12,9 @@ import { useNav } from '../state/nav';
 import { usePlayer } from '../state/player';
 import { FEATURE_NAME } from '../worlds/labels';
 import { getWorld } from '../worlds/registry';
+import { TOTAL_LEVELS } from '../data/levels';
+import { LivingScene } from '../living/LivingScene';
+import { getLivingScene } from '../living/scenes';
 
 /**
  * A venue: construction (stage by stage), upgrades, display areas and the
@@ -29,33 +32,46 @@ export function VenueScreen({ worldId, venueId }: { worldId?: string; venueId?: 
   const [justBuilt, setJustBuilt] = useState<string | null>(null);
   const [celebrate, setCelebrate] = useState<'built' | 'upgraded' | null>(null);
   const [slotPick, setSlotPick] = useState<number | null>(null);
+  const scene = getLivingScene(world.id, venue.id);
+  // With a living scene, the celebration waits until the shopkeeper has finished building.
+  const pendingCelebrate = useRef<'built' | 'upgraded' | null>(null);
+  const celebrateNow = (kind: 'built' | 'upgraded') => {
+    if (scene) pendingCelebrate.current = kind;
+    else setCelebrate(kind);
+  };
 
-  const build = () => {
+  const build = (fromScene = false) => {
     const stage = view.nextStage;
     const r = dispatch({ type: 'build-stage', worldId: world.id, venueId: venue.id });
     if (!r.ok) {
-      playSfx('invalid');
-      setMessage(r.message);
-      return;
+      if (!fromScene) {
+        playSfx('invalid');
+        setMessage(r.message);
+      }
+      return r;
     }
-    playSfx('bomb');
+    if (!scene) playSfx('bomb');
     setJustBuilt(stage?.name ?? null);
     window.setTimeout(() => setJustBuilt(null), 1200);
     if (view.progress.stagesDone + 1 === view.stagesTotal) {
-      playSfx('win');
-      setCelebrate('built');
+      if (!scene) playSfx('win');
+      celebrateNow('built');
     }
+    return r;
   };
 
-  const upgrade = () => {
+  const upgrade = (fromScene = false) => {
     const r = dispatch({ type: 'upgrade-venue', worldId: world.id, venueId: venue.id });
     if (!r.ok) {
-      playSfx('invalid');
-      setMessage(r.message);
-      return;
+      if (!fromScene) {
+        playSfx('invalid');
+        setMessage(r.message);
+      }
+      return r;
     }
-    playSfx('win');
-    setCelebrate('upgraded');
+    if (!scene) playSfx('win');
+    celebrateNow('upgraded');
+    return r;
   };
 
   const items = world.items.filter((i) => venue.categoryIds.includes(i.categoryId)).map((i) => itemView(world, i, player));
@@ -65,7 +81,24 @@ export function VenueScreen({ worldId, venueId }: { worldId?: string; venueId?: 
     <div className="screen venue">
       <ScreenHeader title={venue.name} subtitle={world.name} back="world" backParams={{ worldId: world.id }} />
 
-      <section className={`card venue-hero phase--${view.phase}`} style={{ background: `linear-gradient(135deg, ${world.theme.from}cc, ${world.theme.to}aa)` }}>
+      {scene && view.phase !== 'locked' && (
+        <LivingScene
+          scene={scene}
+          view={view}
+          onBuild={() => build(true)}
+          onUpgrade={() => upgrade(true)}
+          onPlay={() => navigate('puzzle', { levelId: Math.min(player.unlockedLevel, TOTAL_LEVELS) })}
+          onSequenceDone={() => {
+            if (pendingCelebrate.current) {
+              playSfx('win');
+              setCelebrate(pendingCelebrate.current);
+              pendingCelebrate.current = null;
+            }
+          }}
+        />
+      )}
+
+      <section className={`card venue-hero phase--${view.phase}${scene && view.phase !== 'locked' ? ' is-compact' : ''}`} style={{ background: `linear-gradient(135deg, ${world.theme.from}cc, ${world.theme.to}aa)` }}>
         <span className={`venue-hero__icon${justBuilt ? ' is-building' : ''}`}>
           <Icon name={view.phase === 'locked' ? 'lock' : venue.icon} size={40} />
         </span>
@@ -117,7 +150,7 @@ export function VenueScreen({ worldId, venueId }: { worldId?: string; venueId?: 
             })}
           </ol>
           {view.phase !== 'locked' && view.nextStage && (
-            <button className="btn btn--primary btn--wide" onClick={build}>
+            <button className="btn btn--primary btn--wide" onClick={() => build()}>
               <Icon name="bolt" size={18} /> Build: {view.nextStage.name}
             </button>
           )}
@@ -149,7 +182,7 @@ export function VenueScreen({ worldId, venueId }: { worldId?: string; venueId?: 
                 {!view.upgradeLevelMet && <span className="muted"> · needs level {view.nextUpgrade.requiresLevel} completed</span>}
               </p>
               {view.upgradeLevelMet && (
-                <button className="btn btn--gold btn--wide" onClick={upgrade}>
+                <button className="btn btn--gold btn--wide" onClick={() => upgrade()}>
                   Upgrade to level {view.progress.level + 1}
                 </button>
               )}

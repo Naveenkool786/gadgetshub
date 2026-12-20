@@ -8,7 +8,7 @@
     "build": "tsc -b && vite build",
     "lint": "oxlint",
     "preview": "vite preview",
-    "test": "node --test tests/board.test.ts tests/lives.test.ts tests/worlds.test.ts tests/economy.test.ts tests/playerhub.test.ts tests/combat.test.ts tests/render.test.ts",
+    "test": "node --test tests/board.test.ts tests/lives.test.ts tests/worlds.test.ts tests/economy.test.ts tests/playerhub.test.ts tests/combat.test.ts tests/render.test.ts tests/living.test.ts",
     "simulate": "node tests/simulate.ts",
     "tune": "node tests/tune.ts"
   },

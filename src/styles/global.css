@@ -2786,3 +2786,8 @@ p {
   }
 }
 
+
+/* Venue description under a living scene: no big icon. */
+.venue-hero.is-compact .venue-hero__icon {
+  display: none;
+}

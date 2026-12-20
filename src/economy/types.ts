@@ -62,6 +62,8 @@ export interface VenueProgress {
   level: number;
   /** Item id per display slot (null = empty). */
   displays: (string | null)[];
+  /** Living scene: chosen design index per spot (missing = first design). */
+  designs?: Record<string, number>;
 }
 
 export const MAX_TRANSACTIONS = 100;

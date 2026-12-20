@@ -7,6 +7,7 @@ import { defaultPlayerHubState, type CharacterProgress, type PlayerHubState } fr
 import { DEFAULT_WORLD, findItem, getWorld, isWorldId } from '../worlds/registry.ts';
 import { MAX_LIVES } from './progression.ts';
 import type { PlayerState } from './types.ts';
+import { getLivingScene, sanitizeDesigns } from '../living/scenes.ts';
 
 /** Key kept from v1 so existing saves migrate instead of being lost. */
 export const STORAGE_KEY = 'gadgetshub.player.v1';
@@ -74,7 +75,8 @@ function sanitizeVenues(raw: Record<string, VenueProgress> | undefined, inv: Inv
       if (ok) seen.add(id);
       displays.push(ok ? id : null);
     }
-    out[key] = { stagesDone, level, displays };
+    const designs = sanitizeDesigns(getLivingScene(worldId, venueId), { stagesDone, level, displays }, vp.designs);
+    out[key] = designs ? { stagesDone, level, displays, designs } : { stagesDone, level, displays };
   }
   return out;
 }

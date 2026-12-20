@@ -27,6 +27,7 @@ export type TxError =
   | 'venue-locked'
   | 'already-built'
   | 'not-built'
+  | 'unknown-design'
   | 'upgrade-locked'
   | 'max-level'
   | 'not-owned'
