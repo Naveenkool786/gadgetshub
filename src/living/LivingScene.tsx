@@ -3,7 +3,7 @@
  * build it with a sparkle, and the player picks one of three designs.
  * Building itself goes through the venue's normal, validated transactions.
  */
-import { useEffect, useId, useMemo, useRef, useState, type ReactNode } from 'react';
+import { useEffect, useId, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react';
 import { playSfx } from '../audio/sfx';
 import { CoinIcon, StarIcon } from '../components/Icon';
 import type { VenueView } from '../economy/construction';
@@ -24,6 +24,8 @@ interface Props {
   onPlay: () => void;
   /** Called when a build animation (and design pick) has finished. */
   onSequenceDone: () => void;
+  /** 'home' fills the screen behind the Home buttons; 'card' sits inside the venue page. */
+  variant?: 'card' | 'home';
 }
 
 interface Point {
@@ -33,7 +35,8 @@ interface Point {
 
 const reducedMotion = () => typeof window !== 'undefined' && window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
 
-export function LivingScene({ scene, view, onBuild, onUpgrade, onPlay, onSequenceDone }: Props) {
+export function LivingScene({ scene, view, onBuild, onUpgrade, onPlay, onSequenceDone, variant = 'card' }: Props) {
+  const home = variant === 'home';
   const { player, dispatch } = usePlayer();
   const uid = useId().replace(/:/g, '');
   const progress = view.progress;
@@ -196,8 +199,9 @@ export function LivingScene({ scene, view, onBuild, onUpgrade, onPlay, onSequenc
   const bubbleAt = bubble?.who === 'bolt' ? { x: bolt.at.x, y: bolt.at.y - 96 } : { x: tara.at.x, y: tara.at.y - 172 };
 
   return (
-    <section className="living card" aria-label={`${view.venue.name} scene`}>
+    <section className={home ? 'living living--home' : 'living living--card card'} aria-label={`${view.venue.name} scene`}>
       <div className="living__stage">
+        <div className="living__frame" style={{ '--fx': tara.at.x / SCENE_W, '--fms': `${tara.ms}ms` } as CSSProperties}>
         <svg className="living__svg" viewBox={`0 0 ${SCENE_W} ${SCENE_H}`} role="img" aria-label={`${view.venue.name}, ${built.size} of ${scene.spots.length} tasks done`}>
           <SceneDefs id={uid} />
           <Room id={uid} makeover={design('makeover')} cleared={cleared} />
@@ -230,9 +234,12 @@ export function LivingScene({ scene, view, onBuild, onUpgrade, onPlay, onSequenc
             <b>{bubble.who === 'bolt' ? scene.pet.name : scene.shopkeeper.name}</b> {bubble.text}
           </div>
         )}
-        <span className="living__count">
-          ✓ {built.size}/{scene.spots.length}
-        </span>
+        </div>
+        {!home && (
+          <span className="living__count">
+            ✓ {built.size}/{scene.spots.length}
+          </span>
+        )}
       </div>
 
       {picker ? (
@@ -282,12 +289,12 @@ export function LivingScene({ scene, view, onBuild, onUpgrade, onPlay, onSequenc
               <button className="btn btn--primary" onClick={doTask} disabled={busy}>
                 Build
               </button>
-            ) : (
+            ) : home ? null : (
               <button className="btn btn--gold" onClick={onPlay} disabled={busy}>
                 Earn {player.stars < task.stars ? 'stars' : 'coins'}
               </button>
             )
-          ) : (
+          ) : home ? null : (
             <button className="btn btn--gold" onClick={onPlay} disabled={busy}>
               Play
             </button>
@@ -299,7 +306,7 @@ export function LivingScene({ scene, view, onBuild, onUpgrade, onPlay, onSequenc
         </div>
       )}
 
-      {!picker && styleable.length > 0 && (
+      {!home && !picker && styleable.length > 0 && (
         <div className="living__styles" aria-label="Change styles">
           <span className="muted small">Restyle:</span>
           {styleable.map((spot) => (

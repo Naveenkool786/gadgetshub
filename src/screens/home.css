@@ -1,0 +1,443 @@
+/* ===== Home: full-screen gallery scene with chunky icon buttons ===== */
+
+/* Home brings its own top bar and buttons. */
+.app:has(.home-v2) .topbar,
+.app:has(.home-v2) .bottom-nav {
+  display: none;
+}
+.app:has(.home-v2) .app__main {
+  padding: 0;
+  max-width: none;
+}
+
+.home-v2 {
+  --hud-l: calc(12px + var(--safe-left));
+  --hud-r: calc(12px + var(--safe-right));
+  --hud-t: calc(10px + var(--safe-top));
+  --hud-b: calc(12px + var(--safe-bottom));
+  --hud-btn: 48px;
+  --play-w: 128px;
+  --play-h: 56px;
+  --task-right: calc(var(--hud-r) + var(--play-w) + 12px);
+  --task-bottom: var(--hud-b);
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  background: #1e1b4b;
+  font-family: 'Lilita One', 'Baloo 2', system-ui, sans-serif;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.home-v2 .living {
+  font-family: var(--font);
+}
+
+/* Text with a chunky brown outline, like a cartoon game */
+.hud-top,
+.hud-play {
+  color: #fff;
+  -webkit-text-stroke: 4px #3b1d0a;
+  paint-order: stroke fill;
+  text-shadow: 0 2px 0 #3b1d0a;
+}
+
+/* ----- Top row ----- */
+.hud-top {
+  position: absolute;
+  z-index: 4;
+  top: var(--hud-t);
+  left: var(--hud-l);
+  right: var(--hud-r);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.hud-avatar {
+  position: relative;
+  flex: none;
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: linear-gradient(#5eead4, #0d9488);
+  border: 2px solid #7c2d12;
+  box-shadow: inset 0 3px 0 #ffffff80, 0 4px 0 #7c2d12;
+}
+
+.hud-avatar__lv {
+  position: absolute;
+  right: -7px;
+  bottom: -7px;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 4px;
+  border-radius: 10px;
+  background: #7c3aed;
+  border: 2px solid #fff;
+  font-size: 12px;
+  line-height: 16px;
+  -webkit-text-stroke: 0;
+  text-shadow: none;
+}
+
+.hud-pill {
+  position: relative;
+  flex: 1 1 0;
+  min-width: 0;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 10px 0 26px;
+  margin-left: 12px;
+  border-radius: 10px;
+  background: linear-gradient(#f7b15a, #d9792b);
+  border: 2px solid #7c2d12;
+  box-shadow: inset 0 3px 0 #ffe0b0, 0 4px 0 #7c2d12;
+  font-size: 18px;
+}
+
+.hud-pill b {
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+.hud-pill small {
+  margin-left: auto;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.hud-pill__icon {
+  position: absolute;
+  left: -14px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: grid;
+  filter: drop-shadow(0 2px 0 #7c2d12);
+}
+
+.hud-pill__plus {
+  position: absolute;
+  right: -8px;
+  bottom: -8px;
+  width: 22px;
+  height: 22px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #22c55e;
+  border: 2px solid #14532d;
+  color: #fff;
+  font: inherit;
+  font-size: 16px;
+  line-height: 1;
+  -webkit-text-stroke: 0;
+  text-shadow: none;
+}
+
+.hud-gear {
+  flex: none;
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  background: linear-gradient(#f7b15a, #d9792b);
+  border: 2px solid #7c2d12;
+  box-shadow: inset 0 3px 0 #ffe0b0, 0 4px 0 #7c2d12;
+  color: #fff;
+}
+
+/* ----- Round icon buttons ----- */
+.hud-side,
+.hud-bottom {
+  position: absolute;
+  z-index: 4;
+  display: flex;
+  gap: 10px;
+}
+
+.hud-side {
+  left: var(--hud-l);
+  top: calc(var(--hud-t) + 56px);
+  flex-direction: column;
+}
+
+.hud-bottom {
+  left: var(--hud-l);
+  bottom: var(--hud-b);
+}
+
+.hud-only-port,
+.hud-only-land {
+  display: contents;
+}
+
+.hud-btn {
+  --c1: #60a5fa;
+  --c2: #2563eb;
+  --edge: #1e3a8a;
+  position: relative;
+  width: var(--hud-btn);
+  height: var(--hud-btn);
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  background: linear-gradient(var(--c1), var(--c2));
+  border: 2px solid var(--edge);
+  box-shadow: inset 0 4px 0 #ffffff70, 0 4px 0 var(--edge);
+  color: #fff;
+  transition: transform 0.12s;
+  touch-action: manipulation;
+}
+
+.hud-btn:active {
+  transform: translateY(2px) scale(0.96);
+}
+
+.hud-btn svg {
+  filter: drop-shadow(0 2px 0 rgba(0, 0, 0, 0.25));
+}
+
+.hud-btn--green {
+  --c1: #4ade80;
+  --c2: #16a34a;
+  --edge: #14532d;
+}
+.hud-btn--pink {
+  --c1: #f9a8d4;
+  --c2: #db2777;
+  --edge: #831843;
+}
+.hud-btn--purple {
+  --c1: #c084fc;
+  --c2: #7c3aed;
+  --edge: #4c1d95;
+}
+
+.hud-badge {
+  position: absolute;
+  top: -7px;
+  right: -7px;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 4px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  background: #ef4444;
+  border: 2px solid #fff;
+  font-size: 12px;
+  line-height: 1;
+}
+
+.hud-badge--lock {
+  background: #64748b;
+  padding: 0;
+}
+
+/* Name pop-up */
+.hud-tip {
+  position: absolute;
+  z-index: 5;
+  padding: 4px 10px;
+  border-radius: 9px;
+  background: #1e1b4b;
+  border: 2px solid #fde68a;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.4);
+  color: #fff;
+  font-size: 14px;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  transition:
+    opacity 0.15s,
+    transform 0.15s;
+}
+
+.hud-tip::after {
+  content: '';
+  position: absolute;
+  border: 6px solid transparent;
+}
+
+.hud-tip--up {
+  bottom: calc(100% + 10px);
+  left: 50%;
+  transform: translate(-50%, 4px);
+}
+.hud-tip--up::after {
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  border-top-color: #fde68a;
+}
+
+.hud-tip--right {
+  left: calc(100% + 10px);
+  top: 50%;
+  transform: translate(-4px, -50%);
+}
+.hud-tip--right::after {
+  right: 100%;
+  top: 50%;
+  transform: translateY(-50%);
+  border-right-color: #fde68a;
+}
+
+.hud-btn.show-tip .hud-tip,
+.hud-btn:focus-visible .hud-tip {
+  opacity: 1;
+}
+.hud-btn.show-tip .hud-tip--up,
+.hud-btn:focus-visible .hud-tip--up {
+  transform: translate(-50%, 0);
+}
+.hud-btn.show-tip .hud-tip--right,
+.hud-btn:focus-visible .hud-tip--right {
+  transform: translate(0, -50%);
+}
+
+@media (hover: hover) {
+  .hud-btn:hover .hud-tip {
+    opacity: 1;
+  }
+  .hud-btn:hover .hud-tip--up {
+    transform: translate(-50%, 0);
+  }
+  .hud-btn:hover .hud-tip--right {
+    transform: translate(0, -50%);
+  }
+}
+
+/* ----- Big Play button ----- */
+.hud-play {
+  position: absolute;
+  z-index: 4;
+  right: var(--hud-r);
+  bottom: var(--hud-b);
+  width: var(--play-w);
+  height: var(--play-h);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 18px;
+  background: linear-gradient(#fde047, #f59e0b);
+  border: 3px solid #92400e;
+  box-shadow: inset 0 5px 0 #ffffff88, 0 5px 0 #92400e;
+  font-family: inherit;
+  font-size: 26px;
+  line-height: 1;
+  text-transform: uppercase;
+  animation: hud-play-pulse 2.4s ease-in-out infinite;
+  touch-action: manipulation;
+}
+
+.hud-play small {
+  font-size: 13px;
+  text-transform: none;
+  -webkit-text-stroke: 3px #3b1d0a;
+}
+
+.hud-play:active {
+  transform: translateY(3px);
+  animation: none;
+}
+
+@keyframes hud-play-pulse {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.04);
+  }
+}
+
+/* ----- Settings sheet ----- */
+.hud-settings {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.hud-settings h2 {
+  margin: 0;
+}
+
+.hud-settings .settings-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.hud-settings .settings-row p {
+  margin: 0;
+}
+
+/* ----- Phone upright ----- */
+@media (orientation: portrait) {
+  .home-v2 {
+    --play-w: 116px;
+    --play-h: 54px;
+    --hud-b: calc(14px + var(--safe-bottom));
+    --task-right: var(--hud-r);
+    --task-bottom: calc(var(--hud-b) + var(--play-h) + 14px);
+  }
+  .hud-top {
+    gap: 6px;
+  }
+  .hud-pill {
+    font-size: 16px;
+    padding-right: 6px;
+    padding-left: 22px;
+    margin-left: 10px;
+  }
+  .hud-pill small {
+    font-size: 11px;
+  }
+  .hud-only-land {
+    display: none;
+  }
+}
+
+@media (orientation: landscape) {
+  .hud-only-port {
+    display: none;
+  }
+}
+
+/* Bigger screens: tablets and computers */
+@media (min-width: 900px) and (min-height: 640px) {
+  .home-v2 {
+    --hud-btn: 58px;
+    --play-w: 168px;
+    --play-h: 70px;
+    --hud-l: calc(24px + var(--safe-left));
+    --hud-r: calc(24px + var(--safe-right));
+    --hud-t: calc(18px + var(--safe-top));
+    --hud-b: calc(22px + var(--safe-bottom));
+  }
+  .hud-top {
+    max-width: 900px;
+  }
+  .hud-side {
+    top: calc(var(--hud-t) + 64px);
+  }
+  .hud-play {
+    font-size: 32px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hud-play {
+    animation: none;
+  }
+}

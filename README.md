@@ -30,6 +30,10 @@ To test on a phone on the same Wi-Fi: `npm run dev -- --host`, then open the Net
 
 The Smartphone Gallery comes to life as a flat illustrated room. Tara the shopkeeper and Bolt the robot pet walk over to each task, build it with a sparkle, and you pick one of three designs (change it any time for free: tap the item, or use **Restyle**). Tasks are the venue's own build stages and upgrades, paid with the same stars and coins. Code: `src/living/` (scene data in `scenes.ts`, artwork in `art/`, the scene in `LivingScene.tsx`); design picks are saved per venue and checked like every other transaction.
 
+### Home screen
+
+Home is the Smartphone Gallery itself, full screen, with Tara and Bolt at work. Around the edges: player, lives, stars, coins and settings on top; icon-only buttons for Quiz, Missions, Collection, Worlds, Levels, PlayerHub and Rewards (the name pops up on hover, or press and hold on a phone); the next build task and a big **Play** button. Code: `src/screens/HomeScreen.tsx` and `home.css`.
+
 ### Install on your phone (installable web app)
 
 The built game is an installable web app: home-screen icon, full screen, and it plays offline after the first visit.

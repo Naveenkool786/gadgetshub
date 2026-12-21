@@ -1,3 +1,5 @@
+import { useId } from 'react';
+
 /** Original line icons (24×24, stroke-based) so the UI needs no icon library. */
 
 export type IconName =
@@ -35,7 +37,8 @@ export type IconName =
   | 'fist'
   | 'shield'
   | 'sparkle'
-  | 'users';
+  | 'users'
+  | 'gear';
 
 const PATHS: Record<IconName, string> = {
   home: 'M3 11.5 12 4l9 7.5M5.5 9.5V20h5v-5.5h3V20h5V9.5',
@@ -72,6 +75,7 @@ const PATHS: Record<IconName, string> = {
   fist: 'M7 11V7.5a1.5 1.5 0 0 1 3 0V10m0-3.5V6a1.5 1.5 0 0 1 3 0v4m0-3a1.5 1.5 0 0 1 3 0v3m0-1.5a1.5 1.5 0 0 1 3 0V14a7 7 0 0 1-7 7h-1a6 6 0 0 1-6-6v-1.5A2.5 2.5 0 0 1 7.5 11H10a2 2 0 0 1 0 4H8',
   shield: 'M12 3 4.5 6v6c0 4.5 3.2 7.9 7.5 9 4.3-1.1 7.5-4.5 7.5-9V6L12 3Zm-3 9 2 2 4-4',
   sparkle: 'M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3Zm6.5 11 .8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8.8-2.2Z',
+  gear: 'M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm7.4-3c0-.4 0-.8-.1-1.2l2-1.6-2-3.4-2.4 1a7.5 7.5 0 0 0-2-1.2L14.5 3h-5l-.4 2.6a7.5 7.5 0 0 0-2 1.2l-2.4-1-2 3.4 2 1.6a7.4 7.4 0 0 0 0 2.4l-2 1.6 2 3.4 2.4-1a7.5 7.5 0 0 0 2 1.2l.4 2.6h5l.4-2.6a7.5 7.5 0 0 0 2-1.2l2.4 1 2-3.4-2-1.6c.1-.4.1-.8.1-1.2Z',
   users: 'M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Zm-6 9c.6-3.2 3-5 6-5s5.4 1.8 6 5m1-9a3 3 0 1 0-1.5-5.6M17 15.2c2.3.4 3.7 2 4 4.8',
 };
 
@@ -103,15 +107,16 @@ export function Icon({ name, size = 24, className, strokeWidth = 2 }: Props) {
 
 /** Gold coin currency icon. */
 export function CoinIcon({ size = 22 }: { size?: number }) {
+  const gid = `coinG${useId().replace(/:/g, '')}`;
   return (
     <svg width={size} height={size} viewBox="0 0 24 24" aria-hidden="true">
       <defs>
-        <linearGradient id="coinG" x1="0" y1="0" x2="0" y2="1">
+        <linearGradient id={gid} x1="0" y1="0" x2="0" y2="1">
           <stop offset="0" stopColor="#fde68a" />
           <stop offset="1" stopColor="#f59e0b" />
         </linearGradient>
       </defs>
-      <circle cx="12" cy="12" r="10" fill="url(#coinG)" stroke="#b45309" strokeWidth="1.5" />
+      <circle cx="12" cy="12" r="10" fill={`url(#${gid})`} stroke="#b45309" strokeWidth="1.5" />
       <circle cx="12" cy="12" r="6.5" fill="none" stroke="#b45309" strokeWidth="1.2" opacity=".6" />
       <path d="M12.8 8.2 9.6 12.6h2.6l-.9 3.2 3.2-4.4h-2.6l.9-3.2Z" fill="#92400e" />
     </svg>
@@ -120,17 +125,18 @@ export function CoinIcon({ size = 22 }: { size?: number }) {
 
 /** Star currency / rating icon. `filled={false}` shows an empty slot. */
 export function StarIcon({ size = 22, filled = true }: { size?: number; filled?: boolean }) {
+  const gid = `starG${useId().replace(/:/g, '')}`;
   return (
     <svg width={size} height={size} viewBox="0 0 24 24" aria-hidden="true">
       <defs>
-        <linearGradient id="starG" x1="0" y1="0" x2="0" y2="1">
+        <linearGradient id={gid} x1="0" y1="0" x2="0" y2="1">
           <stop offset="0" stopColor="#fef08a" />
           <stop offset="1" stopColor="#facc15" />
         </linearGradient>
       </defs>
       <path
         d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3-4.6-4.4 6.3-.9L12 2.8Z"
-        fill={filled ? 'url(#starG)' : 'rgba(255,255,255,0.25)'}
+        fill={filled ? `url(#${gid})` : 'rgba(255,255,255,0.25)'}
         stroke={filled ? '#ca8a04' : 'rgba(255,255,255,0.45)'}
         strokeWidth="1.4"
         strokeLinejoin="round"
@@ -141,17 +147,18 @@ export function StarIcon({ size = 22, filled = true }: { size?: number; filled?:
 
 /** Life heart icon. */
 export function HeartIcon({ size = 22, filled = true }: { size?: number; filled?: boolean }) {
+  const gid = `heartG${useId().replace(/:/g, '')}`;
   return (
     <svg width={size} height={size} viewBox="0 0 24 24" aria-hidden="true">
       <defs>
-        <linearGradient id="heartG" x1="0" y1="0" x2="0" y2="1">
+        <linearGradient id={gid} x1="0" y1="0" x2="0" y2="1">
           <stop offset="0" stopColor="#fb7185" />
           <stop offset="1" stopColor="#e11d48" />
         </linearGradient>
       </defs>
       <path
         d="M12 20.5s-7.5-4.6-9.2-9.4C1.6 7.6 3.9 4.5 7.2 4.5c2 0 3.6 1.1 4.8 2.8 1.2-1.7 2.8-2.8 4.8-2.8 3.3 0 5.6 3.1 4.4 6.6-1.7 4.8-9.2 9.4-9.2 9.4Z"
-        fill={filled ? 'url(#heartG)' : 'rgba(255,255,255,0.25)'}
+        fill={filled ? `url(#${gid})` : 'rgba(255,255,255,0.25)'}
         stroke={filled ? '#9f1239' : 'rgba(255,255,255,0.45)'}
         strokeWidth="1.4"
       />
