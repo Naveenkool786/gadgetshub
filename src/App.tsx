@@ -1,6 +1,7 @@
 import { lazy, Suspense, type CSSProperties } from 'react';
 import { AchievementToast } from './components/AchievementToast';
 import { BottomNav } from './components/BottomNav';
+import { IntroSplash } from './intro/IntroSplash';
 import { TopBar } from './components/TopBar';
 import { WorldUnlockNotice } from './components/WorldUnlockNotice';
 import { moduleById } from './data/modules';
@@ -88,6 +89,7 @@ function Shell() {
       </main>
       <WorldUnlockNotice />
       <AchievementToast />
+      <IntroSplash />
     </div>
   );
 }
