@@ -2,7 +2,7 @@
 
 GadgetsHub, rebuilt in Unity for the iPhone. A child listens to a customer in English, makes the gadget they asked for, and helps NK, Bolt, Mrs. Finch and Tara bring a closed mansion back to life.
 
-**Status:** the mansion story is written and waiting for Naveen's yes. A first 3D version is playable in Unity; the whole game is changing to a 2D cartoon, and the first 2D pictures are ready.
+**Status:** the mansion story is written, and Naveen said yes to the version with Tara, Mahi, Manav and Chicky. NK's own story was added after that. A first 3D version is playable in Unity; the whole game is changing to a 2D cartoon, and the first 2D pictures are ready.
 
 ## The idea
 
@@ -42,7 +42,7 @@ Lines marked **[Naveen]** come from Naveen. Everything else is Claude's proposal
 
 | Character | Who they are | What they want |
 |---|---|---|
-| **NK** | An engineer and entrepreneur in a blue coat **[Naveen]**. Cannot walk past a broken thing. | To find out what this place was, then make it work in a new way |
+| **NK** | An engineer and entrepreneur in a blue coat, who works remotely and builds AI gadgets for the community **[Naveen]**. Cannot walk past a broken thing. | To build something useful for everyone, and to bring his family there |
 | **Bolt** | A robot found switched off, with parts missing and a broken memory **[Naveen]**. Brave, but frightened of feather dusters. | To remember who he is |
 | **Mrs. Finch** | About 70, very clever, with a family and secrets **[Naveen]**. She built the place. | To know what happened on its last night |
 | **Tara** | A mischievous, mysterious schoolgirl who joins later **[Naveen]**. She dreams of new technology and AI, and is very good at assembling robots and building things **[Naveen]**. | To build something nobody has built before |
@@ -52,6 +52,34 @@ Lines marked **[Naveen]** come from Naveen. Everything else is Claude's proposal
 **Manav** always carries snacks and bumps into things, and his accidents keep finding secrets. **Mahi** mixes up English words that sound alike, so she brings a *stamp* when someone asks for a *lamp*. The child helps her hear the difference, and she improves as the child does. Nobody in the game ever calls them slow or stupid.
 
 **The child** plays as the team's helper: listening, merging the right parts and choosing how each room looks.
+
+### NK's own story
+
+**His past [Naveen].** NK struggled for a long time to reach this chance: to work remotely and look for new ideas for the future. *Proposed details:* he mended old computers at night after work, and his first inventions were turned down again and again. He keeps the "no" letters, folded into paper planes.
+
+**His family [Naveen].** His wife and their little child live in another city. *Proposed details:* he carries the child's drawing of a robot in his coat pocket, and it looks surprisingly like Bolt. The characters are fictional, so the game uses no real names, places or photos of a family.
+
+**How it runs through the game (proposed)**
+
+- **Opening:** before NK touches the gate, his phone rings. "Papa, did you find something new today?" He looks at the mansion. "I think I just did."
+- **Every evening:** a short video call home. The child in the story asks what was mended today, and the player answers with one of the day's English words.
+- **With Mrs. Finch:** she stopped after one terrible night, and he kept going after many. He shows her the paper planes, and she decides to open the next door.
+- **With Tara:** her first robot fails at school and she wants to quit. NK gives her one of his "no" letters to fold.
+- **Ending:** the first visitors through the gate at the grand opening are his wife and child. The child hugs Bolt and says, "I drew you!"
+
+**His AI gadgets for the community [Naveen: he builds them].** Each room's new idea is one of them:
+
+| Room | NK's gadget | Who it helps |
+|---|---|---|
+| Hall | A battery that says when it needs charging | Bolt, and anyone who forgets |
+| Showroom | A scanner that looks at a broken gadget and shows how to mend it | People who would throw it away |
+| Sound | A radio that reads stories aloud in English or Hindi | Grandparents and small children |
+| Light | Street lamps that learn when people walk home | Everyone on the dark road |
+| Phones | A phone that translates between English and Hindi | Neighbours who speak different languages |
+| Computers | A patient homework helper that gives hints, not answers | Mahi, Manav and their class |
+| Robots | A helper robot that carries and mends things | Anyone who needs a hand |
+
+These are part of the story. The game itself does not need a live AI service, so it still works offline and sends nothing about the child anywhere.
 
 ### What really happened (the secret the child uncovers)
 
@@ -122,7 +150,7 @@ Every room also has **NK's new idea**: NK does not only repair the old gadget, b
 
 **The clue.** Under the boxes is the **gold key**, and behind the shelf is **page 1**. Bolt remembers: **"Many people came here. They were happy."**
 
-**NK's new idea.** Mend it, don't throw it away: every gadget on the shelf is an old one made new. NK paints a new sign over the old one: **GADGET$HUB**.
+**NK's new idea.** A scanner that looks at a broken gadget and shows how to mend it, so nothing is thrown away. NK paints a new sign over the old one: **GADGET$HUB**.
 
 ### Room 3: the sound hub
 
@@ -136,7 +164,7 @@ Every room also has **NK's new idea**: NK does not only repair the old gadget, b
 
 **The clue. Page 2** is inside the piano. Her radio now plays Harold's favourite tune, but its back is locked. NK tries the gold key in the door instead, and it does not fit. Bolt remembers: **"Harold sang here every evening."**
 
-**NK's new idea.** The old radios play stories in English and Hindi for the whole street.
+**NK's new idea.** A radio that reads stories aloud in English or Hindi for the whole street.
 
 ### Room 4: the light hub
 
@@ -150,7 +178,7 @@ Every room also has **NK's new idea**: NK does not only repair the old gadget, b
 
 **The clue. Page 3** is behind the painted moon. Bolt remembers: **"There was a storm. All the lights went out."**
 
-**NK's new idea.** Lamps that charge in the sun by day and light the road at night. People stop crossing to the other side.
+**NK's new idea.** Street lamps that charge in the sun and learn when people walk home. People stop crossing to the other side.
 
 ### Room 5: the phone hub (Tara arrives)
 
@@ -164,7 +192,7 @@ Every room also has **NK's new idea**: NK does not only repair the old gadget, b
 
 **The clue. Page 4** is in an old letter from Grabb & Co.: "Sell us the Heart." Bolt remembers: **"Some men wanted to take it. She said no."**
 
-**NK's new idea.** A video wall, so people far away can show a broken thing and learn how to mend it.
+**NK's new idea.** A phone that translates between English and Hindi, so all the neighbours can talk to each other.
 
 ### Room 6: the hidden classroom, the computer and AI hub
 
@@ -182,7 +210,7 @@ The old computer asks for a password. Mahi types "fiends" by mistake. Mrs. Finch
 
 **The clue.** The computer prints **page 5** and Harold's last note: "Six pages. Bolt knows five. Rose has the sixth." Mrs. Finch says she has nothing. Bolt remembers: **"Harold hid the pages. He was not afraid."**
 
-**NK's new idea.** A free class where children teach their grandparents to use a computer.
+**NK's new idea.** A patient homework helper that gives hints, not answers.
 
 ### Room 7: the robot workshop
 
@@ -200,7 +228,7 @@ The old computer asks for a password. Mahi types "fiends" by mistake. Mrs. Finch
 
 ### Ending: the Heart and the grand opening
 
-All six pages go into the Heart. The mansion lights up one room at a time, the way the child designed it. Mrs. Finch gives the plans away to everyone, as she always wanted, and hands Tara the classroom key: "It needs a new teacher." The people from the road come in through the gate, and the boy from the opening asks, "Is it still haunted?" Every gadget says hello at once. Over the door the big sign lights up: **GADGET$HUB**.
+All six pages go into the Heart. The mansion lights up one room at a time, the way the child designed it. Mrs. Finch gives the plans away to everyone, as she always wanted, and hands Tara the classroom key: "It needs a new teacher." The people from the road come in through the gate, and the boy from the opening asks, "Is it still haunted?" Every gadget says hello at once. NK's wife and little child are there too, at last. Over the door the big sign lights up: **GADGET$HUB**.
 
 **Last playable part.** One friendly order from each visitor, using words from every room.
 
@@ -215,7 +243,7 @@ Naveen wants daily activities in the story **[Naveen]**. The proposal is a game 
 | **Morning** | Packs Tara's school bag from a spoken list, takes Chicky out of it, and greets people | "Good morning!", cat, breakfast, school bag, water bottle, "Don't forget your pencil." | सुप्रभात, बिल्ली, नाश्ता, स्कूल बैग, पानी की बोतल, पेंसिल |
 | **School** | Helps Tara, Manav and Mahi with a small class project, which goes wrong in a funny way | teacher, notebook, scissors, glue, friend, "May I come in?" | शिक्षक, कॉपी, कैंची, गोंद, दोस्त, क्या मैं अंदर आ सकती हूँ? |
 | **Afternoon** | Goes to the mansion, takes orders, merges gadgets and repairs a room | The words of the current room | As listed for each room |
-| **Evening** | Hears one of Bolt's memories and gets a clue for tomorrow | dinner, homework, moon, "Good night.", "See you tomorrow." | रात का खाना, गृहकार्य, चाँद, शुभ रात्रि, कल मिलेंगे |
+| **Evening** | Joins NK's video call home, hears one of Bolt's memories and gets a clue for tomorrow | family, dinner, homework, moon, "Good night.", "See you tomorrow." | परिवार, रात का खाना, गृहकार्य, चाँद, शुभ रात्रि, कल मिलेंगे |
 
 **One week of mischief.** Each day's joke also gives the team something useful.
 
@@ -252,6 +280,7 @@ All in the 2D cartoon style of the approved showroom scene. "Have" means Naveen 
 | 6. Hidden classroom | turning bookcase, room dusty and restored, 6 new gadgets, robot mouse, Harold's note, Manav, Mahi | `tara-hello` |
 | Daily loop | Tara's bedroom, classroom, school gate, market, Bolt in uniform, teacher, about 8 school things | all characters |
 | 7. Robot workshop | room dusty and restored, 6 new gadgets, Pip, radio with its back open, Bolt's first drawing | radio, key |
+| NK's family | NK's wife and little child on a video call, the same two at the grand opening, the robot drawing, a paper plane | |
 | Ending | the Heart, mansion lit up with the crowd | all characters |
 
 ### New pictures for the opening
@@ -299,7 +328,7 @@ One step at a time. Naveen sees the steps before anything is built, and tries ea
 
 - [x] **0. Plan and empty Unity project**
 - [x] **1. First playable order:** three orders, merging, Hindi help and the key, in 3D
-- [ ] **2. The story:** Naveen approves or changes the mansion story
+- [ ] **2. The story:** Naveen approves or changes the last details, including NK's own story
 - [ ] **3. Change to 2D:** put the 2D showroom, characters and gadgets into the game (this becomes room 2)
 - [ ] **4. Opening and room 1:** the road, the gate, the dusty hall, and three levels to wake Bolt
 - [ ] **5. Join them up:** rewards, saving, Mrs. Finch's arrival and the clue book
@@ -345,6 +374,7 @@ Xcode 26 or later is needed to put the game on an iPhone ([Unity requirements](h
 | 2026-12-22 | The characters are NK, Tara, Bolt and Mrs. Finch, and the sign reads GADGET$HUB | Naveen |
 | 2026-12-22 | The story starts with NK finding a closed mansion and Bolt switched off | Naveen |
 | 2026-12-22 | Tara is a mischievous schoolgirl who loves AI and building robots; two friends (Mahi and Manav), Chicky the cat and daily activities are in the story | Naveen |
+| 2026-12-22 | NK has a wife and little child in another city, struggled to get here, and builds AI gadgets for the community | Naveen |
 | 2026-12-22 | Age 6 to 9, Hindi as the help language, and all story details not marked [Naveen] | Proposed by Claude, not yet confirmed |
 
 ## Progress log
@@ -354,3 +384,4 @@ Xcode 26 or later is needed to put the game on an iPhone ([Unity requirements](h
 - **2026-12-22:** Moved the setting from a garden back to GadgetsHub's own showroom, after Naveen's correction.
 - **2026-12-22:** Replaced "The Light at Midnight" with Naveen's mansion story, written room by room.
 - **2026-12-22:** Tara is no longer Mrs. Finch's granddaughter. Added her school, two friends, Chicky the cat, the hidden classroom and the daily loop.
+- **2026-12-22:** Added NK's past, his family in another city and his AI gadgets for the community.
