@@ -36,7 +36,7 @@ Left out: timers, limited offers, paid boosters and crowded event buttons, becau
 
 ## The story: the mansion that would not sleep
 
-Lines marked **[Naveen]** come from Naveen. Everything else is Claude's proposal until Naveen says yes. The tone is mysterious and funny, never scary.
+Every character and event here is fictional. Lines marked **[Naveen]** are story ideas supplied by Naveen. Everything else is Claude's proposal until Naveen says yes. The tone is mysterious and funny, never scary.
 
 ### Who is who
 
@@ -55,9 +55,11 @@ Lines marked **[Naveen]** come from Naveen. Everything else is Claude's proposal
 
 ### NK's own story
 
-**His past [Naveen].** NK struggled for a long time to reach this chance: to work remotely and look for new ideas for the future. *Proposed details:* he mended old computers at night after work, and his first inventions were turned down again and again. He keeps the "no" letters, folded into paper planes.
+NK's past and family are the fictional background of a game character.
 
-**His family [Naveen].** His wife and their little child live in another city. *Proposed details:* he carries the child's drawing of a robot in his coat pocket, and it looks surprisingly like Bolt. The characters are fictional, so the game uses no real names, places or photos of a family.
+**His past.** NK struggled for a long time to reach this chance: to work remotely and look for new ideas for the future. *Proposed details:* he mended old computers at night after work, and his first inventions were turned down again and again. He keeps the "no" letters, folded into paper planes.
+
+**His family.** His wife and their little child live in another city. *Proposed details:* he carries the child's drawing of a robot in his coat pocket, and it looks surprisingly like Bolt. The game uses no real names, places or photos.
 
 **How it runs through the game (proposed)**
 
@@ -302,7 +304,7 @@ These cover everything from the road to Bolt waking up, in the order to make the
 | 11 | `tara-signal` | A dark bedroom full of wires, a girl's hand on a glowing receiver made from a lunch box, a cat's tail beside it, no face | Clue picture |
 | 12 | `hall-restored` | The same hall, clean, warm and bright | Background |
 
-Pictures 1 to 6 are enough for a first playable opening. The battery and awake Bolt already exist. "Blue coat" is taken to mean the navy blazer from Naveen's own pictures, unless Naveen wants a longer coat.
+Pictures 1 to 6 are enough for a first playable opening. The battery and awake Bolt already exist. "Blue coat" is taken to mean the navy blazer in the picture list, unless a longer coat is wanted.
 
 ## How the English grows
 
@@ -374,7 +376,7 @@ Xcode 26 or later is needed to put the game on an iPhone ([Unity requirements](h
 | 2026-12-22 | The characters are NK, Tara, Bolt and Mrs. Finch, and the sign reads GADGET$HUB | Naveen |
 | 2026-12-22 | The story starts with NK finding a closed mansion and Bolt switched off | Naveen |
 | 2026-12-22 | Tara is a mischievous schoolgirl who loves AI and building robots; two friends (Mahi and Manav), Chicky the cat and daily activities are in the story | Naveen |
-| 2026-12-22 | NK has a wife and little child in another city, struggled to get here, and builds AI gadgets for the community | Naveen |
+| 2026-12-22 | The character NK gets a fictional past and family, and builds AI gadgets for the community | Naveen |
 | 2026-12-22 | Age 6 to 9, Hindi as the help language, and all story details not marked [Naveen] | Proposed by Claude, not yet confirmed |
 
 ## Progress log
@@ -384,4 +386,4 @@ Xcode 26 or later is needed to put the game on an iPhone ([Unity requirements](h
 - **2026-12-22:** Moved the setting from a garden back to GadgetsHub's own showroom, after Naveen's correction.
 - **2026-12-22:** Replaced "The Light at Midnight" with Naveen's mansion story, written room by room.
 - **2026-12-22:** Tara is no longer Mrs. Finch's granddaughter. Added her school, two friends, Chicky the cat, the hidden classroom and the daily loop.
-- **2026-12-22:** Added NK's past, his family in another city and his AI gadgets for the community.
+- **2026-12-22:** Added a fictional background and AI gadgets for the character NK.
