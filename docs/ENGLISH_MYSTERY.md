@@ -114,7 +114,9 @@ Every room also has **NK's new idea**: NK does not only repair the old gadget, b
 
 ### Opening: the road and the gate lock (first puzzle)
 
-**The road.** We follow NK from behind, in the blue coat, walking along a road with other people **[Naveen]**. Everyone crosses to the other side when they reach a big rusty gate. A boy whispers, "It's haunted!" A light blinks in an upstairs window. NK stops, smiles and says, "Ghosts don't need electricity."
+**The road.** We follow NK from behind, in the blue coat, walking along a road with other people **[Naveen]**. As he gets closer to the old mansion, everybody hurries home, until the road is empty. Then a light goes on in a house that has been closed for ten years. NK is curious, thinks aloud, and the child helps him find out why **[Naveen: NK should think, and the player should interact with the story]**.
+
+The full script is in **The interactive opening** below.
 
 **The lock [Naveen].** NK comes near the gate, and the camera moves in on the lock. When the child taps the lock, the puzzle opens, with our gadgets on the board. When the puzzle is finished, NK gets the key and the lock opens.
 
@@ -125,6 +127,75 @@ The full design, ready to build, is in **Level 1: the gate lock** below.
 **Two different keys.** An iron key opens the gate. It uses the key picture we already have, coloured dark grey in Unity. The small gold key found in room 2 is the one that fits nothing until the last room.
 
 **English and Hindi.** road सड़क, gate गेट, lock ताला, key चाबी, phone फ़ोन, tablet टैबलेट, laptop लैपटॉप, open खोलो.
+
+#### The interactive opening
+
+It takes about 90 seconds and comes before the lock puzzle. The script is proposed; the wish for thoughts, pop-ups and taps is Naveen's, after playing the first version on a phone **[Naveen]**.
+
+**How it plays**
+
+- **Walk, stop, do something.** NK never walks for more than about four seconds before something happens.
+- **Thought bubble:** NK's face and a short thought. It is read aloud, and each word lights up as it is spoken.
+- **Tap to look:** something in the picture glows softly. The child taps it, and NK looks at it.
+- **Choose what NK says:** two speech bubbles. Tapping one says it aloud. Both answers are right, and each gets its own reply.
+- **Clue card:** a small card pops up and flies into NK's notebook.
+- **Help:** every line has the Hindi button and the repeat button. If the child does nothing for six seconds, the next thing to tap wobbles. The story waits and never fails. A skip button appears from the second time.
+
+**Part 1: the friendly road** (picture `road`, late afternoon)
+
+| # | What happens | Who | English | Hindi help | The child |
+|---|---|---|---|---|---|
+| 1 | NK walks up the road. Townspeople walk past, and a flower seller waves. | Flower seller | "Good evening!" | शुभ संध्या! | Chooses NK's answer: **"Good evening!"** or **"Hello! Nice flowers!"** नमस्ते! सुंदर फूल! |
+| 2 | She laughs, and a petal lands on NK's shoulder. Then the street lamp flickers, and everyone looks up at the mansion. | Old man | "Oh! Time to go home!" | अरे! घर जाने का समय! | Watches the people hurry off. Three doors close: click, click, click. |
+| 3 | The road is empty. NK stops and looks left and right. | NK thinks | "Where is everybody?" | सब लोग कहाँ गए? | Taps the hedge, which is shaking |
+| 4 | A boy with a ball peeps out from behind it. | Boy | "Don't go there! It's haunted!" | वहाँ मत जाओ! वह भूतिया है! | Chooses NK's question: **"Why?"** क्यों? or **"Who lives there?"** वहाँ कौन रहता है? |
+| 5 | The answer to "Why?" | Boy | "The lights go on. But nobody is home!" | बत्तियाँ जलती हैं, पर घर में कोई नहीं है! | |
+| 5 | The answer to "Who lives there?" | Boy | "Nobody! It closed ten years ago!" | कोई नहीं! वह दस साल पहले बंद हो गया! | |
+| 6 | The boy runs home, comes back for his ball, and runs home again. | NK thinks | "A closed house with lights? I want to see!" | बंद घर में बत्तियाँ? मुझे देखना है! | Taps the road, and NK walks on |
+
+**Part 2: the light in the house** (picture `gate-closed`, early evening)
+
+| # | What happens | Who | English | Hindi help | The child |
+|---|---|---|---|---|---|
+| 7 | NK arrives at the gate. The house is dark. Then one window lights up. | NK thinks | "A light! Who is in there?" | रोशनी! अंदर कौन है? | Taps the window |
+| 8 | The camera moves close to the window. The light goes out, and then on again. | NK thinks | "What is it?" | यह क्या है? | Chooses NK's guess: **"A ghost?"** भूत? or **"A person?"** कोई इंसान? |
+| 9 | The answer to "A ghost?" | NK | "No. Ghosts don't need electricity!" | नहीं। भूतों को बिजली नहीं चाहिए! | |
+| 9 | The answer to "A person?" | NK | "But the gate is locked. How?" | पर गेट पर ताला है। कैसे? | |
+| 10 | NK takes out his phone and turns on its light. | NK | "Let's say hello. One, two!" | चलो नमस्ते कहें। एक, दो! | Taps the phone twice, and it flashes twice |
+| 11 | Everything is quiet. Then the window flashes back: **one, two**. | NK | "It said hello!" | उसने नमस्ते कहा! | Clue card 1: **a light that answers** |
+
+**Part 3: at the gate** (picture `gate-closed`, the camera a little closer)
+
+Three things glow. The child looks at them in any order.
+
+| Tap | What happens | English | Hindi help |
+|---|---|---|---|
+| The wooden sign | NK wipes off the dust, and one word appears: CLOSED | "Closed. But why?" | बंद है। पर क्यों? |
+| The lamp on the pillar | It flickers on when NK comes close, and off when he steps back. On, off, on, off: NK does a small dance with it. | "This lamp can see me!" | यह लैंप मुझे देख सकता है! |
+| The lock and chain | The lock shakes by itself, and NK jumps | "Did the lock move?" | क्या ताला हिला? |
+
+When all three are done, the lock speaks:
+
+| # | Who | English | Hindi help | The child |
+|---|---|---|---|---|
+| 12 | The lock | "Hello? Is somebody there?" | नमस्ते? क्या कोई है? | Chooses: **"Yes! I am NK."** हाँ! मैं NK हूँ। or **"Who are you?"** आप कौन हैं? |
+| 13 | The lock | "Nice to meet you, NK!" or "I am a lock. A very bored lock!" | आपसे मिलकर अच्छा लगा, NK! / मैं एक ताला हूँ। बहुत ऊबा हुआ ताला! | |
+| 14 | The lock | "Can you mend things?" | क्या आप चीज़ें ठीक कर सकते हैं? | |
+| 15 | NK | "Yes, I can!" | हाँ, मैं कर सकता हूँ! | **Taps the lock, and level 1 begins** |
+
+**The clue that pays off later.** The window light is not a person. It is the old gadgets inside, woken for a moment by the Heart's spare battery. In room 1, NK finds the lamp in the window, and it flashes twice again: "It was you!"
+
+**English in the opening.** Greetings, and four question words that a detective needs: who कौन, what क्या, where कहाँ, why क्यों.
+
+**How NK walks, so it looks natural**
+
+- Four walking poses from `nk-walk-back`, in the order 1, 2, 3, 4, with each foot staying still on the ground while the body passes over it. One full cycle (two steps) takes about one second.
+- The body rises a little in poses 2 and 4, and a soft shadow stays under the feet.
+- He gets smaller as he walks up the road, and his steps cover less of the picture as he does.
+- He slows down before he stops, uses the standing pose when he stops, and breathes gently. He uses the wondering pose for thoughts.
+- Two or three townspeople are always moving in part 1, at different speeds, until the lamp flickers.
+
+**It is finished when** every choice leads on, nothing can get stuck, both languages work on every line, and a child who only taps the glowing things reaches the lock.
 
 ### Room 1: the entrance hall (levels 2 to 4)
 
@@ -359,8 +430,8 @@ These cover everything from the road to Bolt waking up, with the three gate pict
 | 4 | `hall-dusty` | The dark entrance hall: covered furniture, old gadgets, family pictures, a workbench with a tape recorder | Background |
 | 5 | `bolt-pieces` | Bolt in six separate parts at one scale: head with a dark face, body with empty sockets and a battery door, two arms, two legs | Character parts |
 | 6 | `gadgets-bolt` | wire, screw, screwdriver, bulb, blue robot eye | Gadget sheet |
-| 7 | `nk-coat-front` | NK in the blue coat, facing us, curious | Character |
-| 8 | `road-people` | Four people walking, one of them a small boy pointing | Character sheet |
+| 7 | `nk-faces` | NK's face in the blue coat, four times: curious, thinking, surprised, smiling | Thought bubbles |
+| 8 | `road-people` | A flower seller, an old man, a woman with shopping, and a boy twice: pointing and peeping | Character sheet |
 | 9 | `ghost-vacuum` | A vacuum cleaner under a white bed sheet, looking silly | Character |
 | 10 | `memory-1` | An old photo: two kind hands holding a screwdriver, no face | Clue picture |
 | 11 | `tara-signal` | A dark bedroom full of wires, a girl's hand on a glowing receiver made from a lunch box, a cat's tail beside it, no face | Clue picture |
@@ -368,8 +439,9 @@ These cover everything from the road to Bolt waking up, with the three gate pict
 | 13 | `lock-close` | The gate lock filling the screen, with a small brass speaker and a closed drawer | Background |
 | 14 | `gate-open` | The same gate standing open, one side off its hinge | Background |
 | 15 | `family-photo` | The whole family on the mansion steps, many years ago | Clue picture |
+| 16 | `nk-walk-back` | NK from behind: four walking poses, standing, and wondering | Character sheet |
 
-**Made so far:** `nk-coat-back`, `road`, `gate-closed`, `lock-close`, `gate-open` and `hall-dusty`. Next are `bolt-pieces` (it replaces `bolt-off`, which is not used), `gadgets-bolt`, `family-photo` and `old-pictures-1`. The empty photo frame is a separate picture that Unity places on the wall of `hall-dusty`. The battery, phone, tablet, laptop and awake Bolt already exist. The blue coat is the navy blazer.
+**Made so far:** `nk-coat-back`, `road`, `gate-closed`, `lock-close`, `gate-open` and `hall-dusty`. **First now**, for the interactive opening: `nk-walk-back`, `nk-faces` and `road-people`. After them come `bolt-pieces` (it replaces `bolt-off`, which is not used), `gadgets-bolt`, `family-photo` and `old-pictures-1`. The empty photo frame is a separate picture that Unity places on the wall of `hall-dusty`. The battery, phone, tablet, laptop and awake Bolt already exist. The blue coat is the navy blazer.
 
 ## Level 1: the gate lock (build this first)
 
@@ -379,7 +451,7 @@ Naveen's idea: the camera focuses on the lock, a tap opens the puzzle with our g
 
 | Step | Picture | What happens |
 |---|---|---|
-| 1 | `gate-closed` | NK stands at the gate. The camera moves in on the lock over about two seconds. |
+| 1 | `gate-closed` | The interactive opening ends with "Yes, I can!" The camera moves in on the lock over about two seconds. |
 | 2 | `lock-close` | The lock gives a small shake every three seconds until it is tapped. |
 | 3 | `lock-close` with the board on top | The tap plays a click, and the merging board opens out of the lock's round plate. |
 | 4 | the same | Three orders, one after another. |
@@ -407,7 +479,7 @@ The voice comes from the little speaker in the lock. The words appear on screen 
 
 | When | English | Hindi help |
 |---|---|---|
-| The board opens | "Hello! Can you mend things?" | नमस्ते! क्या आप चीज़ें ठीक कर सकते हैं? |
+| The board opens | "Good! Show me." | बहुत अच्छा! मुझे दिखाइए। |
 | Order 1 | "Phone, please." | फ़ोन दीजिए। |
 | Order 2 | "Tablet, please." | टैबलेट दीजिए। |
 | Merge hint | "Put two phones together." | दो फ़ोन एक साथ मिलाइए। |
@@ -433,7 +505,7 @@ After the laptop, the board folds away. The lock plays three happy notes and sha
 ### Pictures
 
 - **New, in this order:** `gate-closed`, `lock-close`, `gate-open`.
-- **Already made:** phone, tablet, laptop, key and parts box (`gadgets-2`), lamp and bell (`gadgets-1`). NK from behind (`nk-coat-back`) can be added later; until then NK is simply not shown.
+- **Already made:** phone, tablet, laptop, key and parts box (`gadgets-2`), lamp and bell (`gadgets-1`). NK from behind (`nk-coat-back`).
 
 ### It is finished when
 
@@ -469,6 +541,7 @@ One step at a time. Naveen sees the steps before anything is built, and tries ea
 - [x] **1. First playable order:** three orders, merging, Hindi help and the key, in 3D
 - [ ] **2. The story:** Naveen approves or changes the last details, including NK's own story
 - [ ] **3a. Level 1, the gate lock:** Naveen wants this first
+- [ ] **3a+. The interactive opening:** the road, the light and the gate, with thoughts, taps and choices, after Naveen has seen the steps
 - [ ] **3b. Change the showroom to 2D:** put the 2D showroom, characters and gadgets into the game (this becomes room 2)
 - [ ] **4. Opening and room 1:** the road, the dusty hall, and three levels to wake Bolt
 - [ ] **5. Join them up:** rewards, saving, Mrs. Finch's arrival and the clue book
@@ -513,6 +586,7 @@ Xcode 26 or later is needed to put the game on an iPhone ([Unity requirements](h
 | 2026-12-22 | The whole game is a 2D cartoon in the style of Naveen's pictures | Naveen |
 | 2026-12-22 | The characters are NK, Tara, Bolt and Mrs. Finch, and the sign reads GADGET$HUB | Naveen |
 | 2026-12-22 | The story starts with NK finding a closed mansion and Bolt switched off | Naveen |
+| 2026-12-22 | After playing on a phone: NK must walk naturally, think and be curious, the road needs people, and the player interacts with the story | Naveen |
 | 2026-12-22 | Bolt is found in pieces around the hall: head, body, arms and legs in different places | Naveen |
 | 2026-12-22 | Mrs. Finch's children are Oliver and Lucy (Naveen left the names to Claude) | Claude |
 | 2026-12-22 | Tara is a mischievous schoolgirl who loves AI and building robots; two friends (Mahi and Manav), Chicky the cat and daily activities are in the story | Naveen |
@@ -535,3 +609,4 @@ Xcode 26 or later is needed to put the game on an iPhone ([Unity requirements](h
 - **2026-12-22:** Added changing light through the game day.
 - **2026-12-22:** Replaced the hidden plan pages with a torn family photo, and added an old picture to every room.
 - **2026-12-22:** Bolt is now found in pieces, and levels 2 to 4 put him together. Named Mrs. Finch's children Oliver and Lucy.
+- **2026-12-22:** Naveen played level 1 on a phone. Wrote the interactive opening from the road to the lock.
