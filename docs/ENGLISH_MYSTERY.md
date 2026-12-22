@@ -130,7 +130,7 @@ The full design, ready to build, is in **Level 1: the gate lock** below.
 
 #### The interactive opening
 
-It takes about 90 seconds and comes before the lock puzzle. The script is proposed; the wish for thoughts, pop-ups and taps is Naveen's, after playing the first version on a phone **[Naveen]**.
+It takes about 90 seconds after a 15-second intro, and comes before the lock puzzle. The script is proposed; the wish for thoughts, pop-ups and taps is Naveen's, after playing the first version on a phone **[Naveen]**.
 
 **How it plays**
 
@@ -140,6 +140,31 @@ It takes about 90 seconds and comes before the lock puzzle. The script is propos
 - **Choose what NK says:** two speech bubbles. Tapping one says it aloud. Both answers are right, and each gets its own reply.
 - **Clue card:** a small card pops up and flies into NK's notebook.
 - **Help:** every line has the Hindi button and the repeat button. If the child does nothing for six seconds, the next thing to tap wobbles. The story waits and never fails. A skip button appears from the second time.
+
+**The intro: out of the clouds** (about 15 seconds, before shot 1)
+
+Naveen's idea: something mysterious, clouds opening to the left and right, a dim light that slowly turns bright, and NK coming into a town with a bus, a motorcycle and all their sounds **[Naveen]**. The details are proposed.
+
+| Seconds | What we see | What we hear | The child |
+|---|---|---|---|
+| 0 to 4 | Dark blue clouds fill the screen. Far behind them one small warm light blinks: once, twice. | Soft wind, three slow music notes, a quiet electric hum with each blink | Taps the light, or waits. The clouds then open. |
+| 4 to 7 | The clouds slide to the left and to the right. The light grows, and the sign **GADGET$HUB** glows and fades. | A rising chime. A voice whispers the name. | |
+| 7 to 12 | The light becomes a bright, busy town. A motorcycle rides past, a bicycle comes the other way, people walk. The bus arrives and stops. | All the town sounds, one after another | Can tap the bus, motorcycle or bicycle: it makes its sound and says its name |
+| 12 to 15 | The bus drives away, and NK is standing there with his bag. It is his first day in this town. | NK: "Hello, new town!" नमस्ते, नए शहर! | |
+| Then | NK turns into the old road (shot 1). The sounds stop one by one, until only his steps are left. | Motorcycle gone, bus gone, voices gone, birds gone | Shot 1 begins |
+
+**Why it is mysterious.** The town is loud and bright, and one street away it is quiet. The small light in the clouds is the same light that later blinks in the mansion window, in the same rhythm. The child has already seen it, and NK has not.
+
+**Words:** town शहर, bus बस, motorcycle मोटरसाइकिल, bicycle साइकिल, light रोशनी, cloud बादल.
+
+**Sounds needed**
+
+- **Clouds:** soft wind, electric hum, rising chime, three-note tune (the same tune the lock plays when the key appears)
+- **Town:** bus engine coming and going, bus brakes, bus doors, a short friendly horn, motorcycle passing, bicycle bell, many voices far away, shop door bell, birds
+- **Road:** NK's steps on stone, leaves, a street lamp buzzing, three doors closing, a ball bouncing, the hedge rustling
+- **Gate:** an iron chain, the lamp clicking on and off, a phone light click, the lock shaking
+
+Every sound must be recorded for us or have a licence that allows use in a paid app. No sound is loud or sudden.
 
 **Part 1: the friendly road** (shots 1 to 3, late afternoon)
 
@@ -193,7 +218,7 @@ The camera ideas are Naveen's. These six shots are proposed and wait for a yes. 
 
 | Shot | View of NK | Picture behind | Camera | Script | Change to the next shot |
 |---|---|---|---|---|---|
-| 1 | **Back**, walking up the road | `road` | Follows slowly behind him | Title | Fades in from black at the start; soft fade to the side |
+| 1 | **Back**, walking up the road | `road` | Follows slowly behind him | None: the town sounds stop one by one | Soft fade to the side |
 | 2 | **Side**, walking past the shops and neighbours | `street-side` | Moves along with him, so the street slides past. Stops for the flower seller. | 1, 2 | Cut when the lamp flickers |
 | 3 | **Front**, close; he stops and looks round, then up | `street-side`, blurred | Slow zoom in on his face for the thought. Pulls back to the side view for the boy in the hedge, then close again as NK looks up. | 3 to 6 | Cut to what he sees |
 | 4 | Only his thought bubbles | `gate-closed`, moved in on the house | Slow zoom towards the blinking window | 7 to 9 | Quick fade to black |
@@ -456,9 +481,12 @@ These cover everything from the road to Bolt waking up, with the three gate pict
 | 16 | `nk-walk-back` | NK walking on the spot, from behind | Short video |
 | 17 | `nk-side` | NK standing, from the side | Character |
 | 18 | `nk-walk-side` | NK walking on the spot, from the side | Short video |
+| 20 | `town` | A bright town street seen from the side, with an empty road | Wide background |
+| 21 | `town-vehicles` | A bus, a motorcycle with a rider, and a bicycle with a rider, from the side | Sheet |
+| 22 | `clouds` | Two banks of dark blue cloud, one for the left and one for the right | Sheet |
 | 19 | `street-side` | The same street seen from the side, shops first and then the hedge, no people | Wide background |
 
-**Made so far:** `nk-coat-back`, `road`, `gate-closed`, `lock-close`, `gate-open` and `hall-dusty`. **First now**, for the interactive opening: `nk-walk-back`, `nk-side`, `nk-walk-side`, `nk-faces`, `street-side` and `road-people`. After them come `bolt-pieces` (it replaces `bolt-off`, which is not used), `gadgets-bolt`, `family-photo` and `old-pictures-1`. The empty photo frame is a separate picture that Unity places on the wall of `hall-dusty`. The battery, phone, tablet, laptop and awake Bolt already exist. The blue coat is the navy blazer.
+**Made so far:** `nk-coat-back`, `road`, `gate-closed`, `lock-close`, `gate-open` and `hall-dusty`. **First now**, for the interactive opening: `nk-walk-back`, `nk-side`, `nk-walk-side`, `nk-faces`, `street-side`, `road-people`, `town`, `town-vehicles` and `clouds`. After them come `bolt-pieces` (it replaces `bolt-off`, which is not used), `gadgets-bolt`, `family-photo` and `old-pictures-1`. The empty photo frame is a separate picture that Unity places on the wall of `hall-dusty`. The battery, phone, tablet, laptop and awake Bolt already exist. The blue coat is the navy blazer.
 
 ## Level 1: the gate lock (build this first)
 
@@ -605,6 +633,7 @@ Xcode 26 or later is needed to put the game on an iPhone ([Unity requirements](h
 | 2026-12-22 | The story starts with NK finding a closed mansion and Bolt switched off | Naveen |
 | 2026-12-22 | After playing on a phone: NK must walk naturally, think and be curious, the road needs people, and the player interacts with the story | Naveen |
 | 2026-12-22 | The camera moves like a film: side, front, zoom in, zoom out and fades | Naveen |
+| 2026-12-22 | The game opens with clouds parting, dim light turning bright, and NK coming into a busy town with a bus, a motorcycle and their sounds | Naveen |
 | 2026-12-22 | Bolt is found in pieces around the hall: head, body, arms and legs in different places | Naveen |
 | 2026-12-22 | Mrs. Finch's children are Oliver and Lucy (Naveen left the names to Claude) | Claude |
 | 2026-12-22 | Tara is a mischievous schoolgirl who loves AI and building robots; two friends (Mahi and Manav), Chicky the cat and daily activities are in the story | Naveen |
@@ -629,3 +658,4 @@ Xcode 26 or later is needed to put the game on an iPhone ([Unity requirements](h
 - **2026-12-22:** Bolt is now found in pieces, and levels 2 to 4 put him together. Named Mrs. Finch's children Oliver and Lucy.
 - **2026-12-22:** Naveen played level 1 on a phone. Wrote the interactive opening from the road to the lock.
 - **2026-12-22:** Turned the opening into six film shots, with NK's walk made from short videos.
+- **2026-12-22:** Added the cloud and town intro, with a list of sounds.
