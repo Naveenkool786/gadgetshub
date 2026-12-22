@@ -727,7 +727,7 @@ There is no "coming soon" button, no empty room and no word like "demo" or "beta
 | Part | What we know | What to do |
 |---|---|---|
 | **Temporary Mac voices** | Apple's [macOS licence](https://www.apple.com/legal/sla/docs/macOS27.pdf) allows them only for personal, non-commercial use | **Replace every one before sending the game to Apple** |
-| **HeyGen voices** | Its [voice terms](https://www.heygen.com/voice-terms) say commercial use depends on the plan, and the free plan gives no extra rights. Games are not mentioned. | Check the plan before the final voices are made, and keep the receipt |
+| **HeyGen voices** | On the paid Creator, Pro and Business plans, the [terms](https://www.heygen.com/terms) say we own the output and may use it commercially. The free plan does not allow this. The terms do not mention games, neither allowing nor forbidding them (read 2026-12-22). | Make every final voice while on a paid plan, keep the invoice and the date of each file, and never say a person recorded them: "Voices made with HeyGen AI" goes in the credits. Do not clone or use the voice of anyone under 18. |
 | **A cloned voice** | Needs the speaker's permission, and the speaker must be 18 or older | Only an adult who has agreed. Child characters use an adult voice made lighter. |
 | **Gemini pictures and videos** | Google [does not claim ownership](https://policies.google.com/terms) of what it makes, and says not to pretend a person made it | Say "Pictures made with Google Gemini" in the credits |
 | **Gemini's visible mark** | It can be switched off in Gemini under Settings, Media Watermark, in most countries ([Google](https://support.google.com/gemini/answer/17405358?hl=en)) | Switch it off for new pictures |
