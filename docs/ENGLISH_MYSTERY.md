@@ -2,7 +2,7 @@
 
 GadgetsHub, rebuilt in Unity for the iPhone, starting with a garden in which a child listens to a visitor in English, makes the item they asked for, repairs a garden and solves a gentle mystery.
 
-**Status:** first garden picture made, waiting for Naveen to approve the look. No Unity project exists yet.
+**Status:** Naveen did not like the first garden picture, so the look is being reworked. No Unity project exists yet.
 
 ## The idea
 
@@ -154,7 +154,7 @@ PlayerHub's fighting could affect the age rating and whether the Kids Category s
 One step at a time. Each ends with something Naveen can try before the next one starts.
 
 - [x] **0. Plan:** this file
-- [ ] **1a. One picture:** the garden gate with Tara, Bolt and Mrs. Finch. Made on 2026-12-22 and saved as [`garden-look-1.png`](garden-look-1.png); waiting for Naveen's approval
+- [ ] **1a. One picture:** the garden gate with Tara, Bolt and Mrs. Finch. Made on 2026-12-22 and saved as [`garden-look-1.png`](garden-look-1.png). Naveen did not like it, so a second version is needed
 - [ ] **1b. Empty Unity project:** created on Naveen's Mac, set up for iPhone, and opening on the phone
 - [ ] **1c. First playable:** one visitor, ten words, the first clue, running as an app on Naveen's iPhone
 - [ ] **2. Rewards and saving:** orders pay coins and stars, and progress is remembered
@@ -207,3 +207,4 @@ All characters, items and story are original. Gardenscapes and Garden Getaway ar
 - **2026-12-22:** Changed the plan to App Store only and checked Apple's current rules for children's apps.
 - **2026-12-22:** Added Hindi as the help language.
 - **2026-12-22:** Changed the plan to a Unity rebuild and made the first garden picture.
+- **2026-12-22:** Naveen did not like the first garden picture. Asked what to change before making the second.
