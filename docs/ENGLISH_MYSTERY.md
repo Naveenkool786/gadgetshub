@@ -118,24 +118,11 @@ Every room also has **NK's new idea**: NK does not only repair the old gadget, b
 
 **The lock [Naveen].** NK comes near the gate, and the camera moves in on the lock. When the child taps the lock, the puzzle opens, with our gadgets on the board. When the puzzle is finished, NK gets the key and the lock opens.
 
-**How it plays, step by step (details proposed)**
-
-1. The lock fills the screen and gives a small shake, so the child knows to tap it.
-2. The child taps. The lock's round front slides open and the merging board is inside. A little brass speaker crackles, and a friendly voice says, "Hello! Can you mend things?"
-3. The voice gives three short orders. This is also where the child learns how to play, so a hand shows the first merge.
-
-| Order | Merge | What the child learns |
-|---|---|---|
-| "Phone, please." | None: drag a phone to the lock | Listen, then give the item |
-| "Tablet, please." | phone + phone = tablet | Merge two matching gadgets |
-| "Laptop, please." | tablet + tablet = laptop | Merge twice |
-
-4. After the laptop, the lock plays a happy tune, a tiny drawer pops out, and inside is a big **iron key**.
-5. The child drags the key into the lock and turns it. The voice says, "Open the gate!" The chain drops, the lock opens, and the gate swings wide. Then one side falls off its hinge.
+The full design, ready to build, is in **Level 1: the gate lock** below.
 
 **Why it fits the story.** Mrs. Finch made this lock herself. It does not keep people out: it opens for anyone who can mend things. In ten years, nobody has tried. The voice is the same one heard later on the tape recorder, so it is the first hint of who she is.
 
-**Two different keys.** The iron key opens the gate. The small gold key found in room 2 is the one that fits nothing until the last room.
+**Two different keys.** An iron key opens the gate. It uses the key picture we already have, coloured dark grey in Unity. The small gold key found in room 2 is the one that fits nothing until the last room.
 
 **English and Hindi.** road सड़क, gate गेट, lock ताला, key चाबी, phone फ़ोन, tablet टैबलेट, laptop लैपटॉप, open खोलो.
 
@@ -306,7 +293,7 @@ All in the 2D cartoon style of the approved showroom scene. "Have" means Naveen 
 
 ### New pictures for the opening
 
-These cover everything from the road to Bolt waking up, in the order to make them.
+These cover everything from the road to Bolt waking up, with the three gate pictures made first.
 
 | # | Name | What it shows | Kind |
 |---|---|---|---|
@@ -324,9 +311,80 @@ These cover everything from the road to Bolt waking up, in the order to make the
 | 12 | `hall-restored` | The same hall, clean, warm and bright | Background |
 | 13 | `lock-close` | The gate lock filling the screen, with a small brass speaker and a closed drawer | Background |
 | 14 | `gate-open` | The same gate standing open, one side off its hinge | Background |
-| 15 | `lock-parts` | The iron key, the lock shut, the lock open | Gadget sheet |
 
-Pictures 1 to 6 and 13 to 15 are enough for a first playable opening, and their prompts are written. The battery, phone, tablet, laptop and awake Bolt already exist. The blue coat is the navy blazer.
+The gate comes first: `gate-closed`, `lock-close` and `gate-open` are enough for level 1. With pictures 1 to 6 they make the whole playable opening, and the prompts for all eight are written. The battery, phone, tablet, laptop and awake Bolt already exist. The blue coat is the navy blazer.
+
+## Level 1: the gate lock (build this first)
+
+Naveen's idea: the camera focuses on the lock, a tap opens the puzzle with our gadgets, and finishing it gives the key that opens the lock. The numbers and lines below are proposed. It should take a new player about two minutes.
+
+### What the child sees
+
+| Step | Picture | What happens |
+|---|---|---|
+| 1 | `gate-closed` | NK stands at the gate. The camera moves in on the lock over about two seconds. |
+| 2 | `lock-close` | The lock gives a small shake every three seconds until it is tapped. |
+| 3 | `lock-close` with the board on top | The tap plays a click, and the merging board opens out of the lock's round plate. |
+| 4 | the same | Three orders, one after another. |
+| 5 | the same, board closed | The key pops up from the lock with a sparkle. The child drags it to the keyhole and it turns. |
+| 6 | `gate-open` | A clunk, the chain falls, and the gate is open. NK walks in, and the hall loads. |
+
+### The board
+
+The same board as today's game: 5 squares wide, 4 high. Every item is fixed, not random, so the first level always works. Squares are written as column, row, from the top left.
+
+| Order | On the board when it starts | What the child does |
+|---|---|---|
+| **1. Phone** | phone (3,2), lamp (2,3), bell (4,3) | Drags the phone to the lock. No merging. |
+| **2. Tablet** | lamp and bell stay; phones appear at (2,2) and (4,2) | Merges the two phones into a tablet, and drags it to the lock |
+| **3. Laptop** | lamp and bell stay; the parts box appears at (3,1) and gives one phone for each tap, four in all | Makes two tablets, merges them into a laptop, and drags it to the lock |
+
+- **Merges used:** phone + phone = tablet, and tablet + tablet = laptop. Nothing else merges in this level.
+- **The lamp and bell** are there so the child has to listen. They cannot be used up.
+- **It cannot get stuck:** four phones make exactly one laptop. If a needed item is ever missing, the parts box gives another phone.
+- **Hand hint:** a hand shows the drag in order 1 straight away, and the first merge in order 2. After that it appears only after eight seconds without a move.
+
+### What is said
+
+The voice comes from the little speaker in the lock. The words appear on screen only as described under "If the child needs help".
+
+| When | English | Hindi help |
+|---|---|---|
+| The board opens | "Hello! Can you mend things?" | नमस्ते! क्या आप चीज़ें ठीक कर सकते हैं? |
+| Order 1 | "Phone, please." | फ़ोन दीजिए। |
+| Order 2 | "Tablet, please." | टैबलेट दीजिए। |
+| Merge hint | "Put two phones together." | दो फ़ोन एक साथ मिलाइए। |
+| Order 3 | "Laptop, please." | लैपटॉप दीजिए। |
+| Right item | "A phone! Thank you!" (or tablet, or laptop) | फ़ोन! धन्यवाद! |
+| Wrong item | "Not this one. Listen again." | यह नहीं। फिर से सुनिए। |
+| The key appears | "Well done! Here is your key." | शाबाश! यह रही आपकी चाबी। |
+| The key turns | "Open the gate!" | गेट खोलिए! |
+
+Tapping any item says its name: phone फ़ोन, tablet टैबलेट, laptop लैपटॉप, lamp लैंप, bell घंटी, key चाबी, lock ताला, gate गेट.
+
+### If the child needs help
+
+- **Hear it again:** a speaker button repeats the order at any time.
+- **Hindi button:** says and shows the Hindi line. It costs nothing.
+- **Wrong item:** it slides back to its square. The first miss repeats the order slowly, the second shows the English words, and the third shows the picture with the Hindi word.
+- There is no timer, no score and no way to lose.
+
+### How the key appears
+
+After the laptop, the board folds away. The lock plays three happy notes and shakes, and the iron key rises out of it, grows to about a third of the screen height and says its name: "Key." It waits for the child. When the child drags it near the keyhole, it snaps in and turns by itself.
+
+### Pictures
+
+- **New, in this order:** `gate-closed`, `lock-close`, `gate-open`.
+- **Already made:** phone, tablet, laptop, key and parts box (`gadgets-2`), lamp and bell (`gadgets-1`). NK from behind (`nk-coat-back`) can be added later; until then NK is simply not shown.
+
+### It is finished when
+
+- Tapping the lock opens the board, and the three orders can be completed by touch.
+- Giving a wrong item never loses it, and the level can always be finished.
+- The key appears only after the third order, and the gate opens only after the key turns.
+- Voice, repeat and Hindi work on every line, and the level can be played with the sound off.
+- The order and merge rules have automatic tests.
 
 ## How the English grows
 
@@ -353,8 +411,9 @@ One step at a time. Naveen sees the steps before anything is built, and tries ea
 - [x] **0. Plan and empty Unity project**
 - [x] **1. First playable order:** three orders, merging, Hindi help and the key, in 3D
 - [ ] **2. The story:** Naveen approves or changes the last details, including NK's own story
-- [ ] **3. Change to 2D:** put the 2D showroom, characters and gadgets into the game (this becomes room 2)
-- [ ] **4. Opening and room 1:** the road, the gate lock puzzle, the dusty hall, and three levels to wake Bolt
+- [ ] **3a. Level 1, the gate lock:** Naveen wants this first
+- [ ] **3b. Change the showroom to 2D:** put the 2D showroom, characters and gadgets into the game (this becomes room 2)
+- [ ] **4. Opening and room 1:** the road, the dusty hall, and three levels to wake Bolt
 - [ ] **5. Join them up:** rewards, saving, Mrs. Finch's arrival and the clue book
 - [ ] **6. Rooms 3 to 7:** one room at a time, each playable before the next is drawn
 - [ ] **7. The daily loop:** morning, school, mansion and evening, built once Tara has joined in room 5
