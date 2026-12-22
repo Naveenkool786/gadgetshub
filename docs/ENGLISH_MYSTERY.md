@@ -686,7 +686,7 @@ There is no "coming soon" button, no empty room and no word like "demo" or "beta
 
 ### Steps
 
-Each step ends with Naveen trying it on the iPhone. Naveen reads the full chapters 2 and 3 before they are built.
+Each step ends with Naveen trying it on the iPhone. Naveen has agreed to chapters 2 and 3. They are built after chapter 1.
 
 1. **Finish chapter 1:** the opening, waking Bolt, the ending and the mending table
 2. **Try it with a child,** and change what is confusing or boring
@@ -756,7 +756,7 @@ This is a reading of the public terms, not legal advice.
 
 ## Chapter 2: The Lady with the Radio (levels 5 to 9)
 
-Naveen said yes to chapters 1 to 3 on 2026-12-22. The lines, levels and pictures below are proposed. It takes about 15 to 20 minutes. NK wears the apron from here on.
+**Naveen agreed to chapters 2 and 3 on 2026-12-22,** after reading a summary. The exact lines and levels can still change when they are tried. It takes about 15 to 20 minutes. NK wears the apron from here on.
 
 **It is about one question:** who is this old lady, and how does she know this house so well? The child notices four small things before anyone says them aloud. Each becomes a clue card.
 
@@ -925,7 +925,7 @@ Xcode 26 or later is needed to put the game on an iPhone ([Unity requirements](h
 | 2026-12-22 | Yes to the opening story: intro, empty road, boy in the hedge, answering light, and the talking lock | Naveen |
 | 2026-12-22 | Endless mending at Bolt's workbench after the chapter ends | Naveen agreed |
 | 2026-12-22 | No hurry: build a few chapters that follow Apple's rules, then renew the Apple membership when it is time. Replaces the New Year aim. | Naveen |
-| 2026-12-22 | Yes to chapters 1 to 3 for the first release: Bolt, Mrs. Finch, Tara | Naveen |
+| 2026-12-22 | Yes to chapters 1 to 3 for the first release: Bolt, Mrs. Finch, Tara, and to the stories of chapters 2 and 3 | Naveen |
 | 2026-12-22 | The hint pack is sold only in a parents' area, after a grown-up check | Naveen |
 | 2026-12-22 | Bolt is found in pieces around the hall: head, body, arms and legs in different places | Naveen |
 | 2026-12-22 | Mrs. Finch's children are Oliver and Lucy (Naveen left the names to Claude) | Claude |
