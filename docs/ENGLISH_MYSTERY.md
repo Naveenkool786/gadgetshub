@@ -657,7 +657,7 @@ Naveen decided on 2026-12-22 to aim for a first chapter in the App Store by New 
 
 This is a real ending: the light is explained, Bolt is mended and the house is open. The beep and the cat are Tara and Chicky, for chapter 2.
 
-**Play again: the mending table.** After the ending, the child can sit at Bolt's workbench and mend as many orders as they like, with every item from levels 1 to 4 in a new order each time. It reuses the same board and pictures. It matters because Apple can refuse a game with too little to do ([guideline 4.2](https://developer.apple.com/app-store/review/guidelines/)).
+**Play again: the mending table (Naveen agreed, 2026-12-22).** It is built after the opening and levels 2 to 4. After the ending, the child can sit at Bolt's workbench and mend as many orders as they like, with every item from levels 1 to 4 in a new order each time. It reuses the same board and pictures. It matters because Apple can refuse a game with too little to do ([guideline 4.2](https://developer.apple.com/app-store/review/guidelines/)).
 
 ### In this version, and later
 
@@ -783,6 +783,7 @@ Xcode 26 or later is needed to put the game on an iPhone ([Unity requirements](h
 | 2026-12-22 | The game opens with clouds parting, dim light turning bright, and NK coming into a busy town with a bus, a motorcycle and their sounds. The 15-second version is agreed. | Naveen |
 | 2026-12-22 | A wrong tap gives a little earthquake and a vibration; a hint costs 1 star; 10 hints cost $1 | Naveen |
 | 2026-12-22 | Yes to the opening story: intro, empty road, boy in the hedge, answering light, and the talking lock | Naveen |
+| 2026-12-22 | Endless mending at Bolt's workbench after the chapter ends | Naveen agreed |
 | 2026-12-22 | Aim for a first chapter in the App Store by New Year: opening, gate and waking Bolt | Naveen |
 | 2026-12-22 | The hint pack is sold only in a parents' area, after a grown-up check | Naveen |
 | 2026-12-22 | Bolt is found in pieces around the hall: head, body, arms and legs in different places | Naveen |
