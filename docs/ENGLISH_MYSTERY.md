@@ -63,7 +63,7 @@ NK's past and family are the fictional background of a game character.
 
 **How it runs through the game (proposed)**
 
-- **Opening:** before NK touches the lock, his phone rings. "Papa, did you find something new today?" He looks at the mansion. "I think I just did."
+- **Opening:** just after the gate opens, NK's phone rings. "Papa, did you find something new today?" He looks at the mansion. "I think I just did."
 - **Every evening:** a short video call home. The child in the story asks what was mended today, and the player answers with one of the day's English words.
 - **With Mrs. Finch:** she stopped after one terrible night, and he kept going after many. He shows her the paper planes, and she decides to open the next door.
 - **With Tara:** her first robot fails at school and she wants to quit. NK gives her one of his "no" letters to fold.
@@ -143,7 +143,7 @@ It takes about 90 seconds after a 15-second intro, and comes before the lock puz
 
 **The intro: out of the clouds** (about 15 seconds, before shot 1)
 
-Naveen's idea: something mysterious, clouds opening to the left and right, a dim light that slowly turns bright, and NK coming into a town with a bus, a motorcycle and all their sounds **[Naveen]**. The details are proposed.
+Naveen's idea: something mysterious, clouds opening to the left and right, a dim light that slowly turns bright, and NK coming into a town with a bus, a motorcycle and all their sounds **[Naveen]**. Naveen agreed to this 15-second intro on 2026-12-22. The tapping and the exact words are proposed.
 
 | Seconds | What we see | What we hear | The child |
 |---|---|---|---|
@@ -481,10 +481,10 @@ These cover everything from the road to Bolt waking up, with the three gate pict
 | 16 | `nk-walk-back` | NK walking on the spot, from behind | Short video |
 | 17 | `nk-side` | NK standing, from the side | Character |
 | 18 | `nk-walk-side` | NK walking on the spot, from the side | Short video |
+| 19 | `street-side` | The same street seen from the side, shops first and then the hedge, no people | Wide background |
 | 20 | `town` | A bright town street seen from the side, with an empty road | Wide background |
 | 21 | `town-vehicles` | A bus, a motorcycle with a rider, and a bicycle with a rider, from the side | Sheet |
 | 22 | `clouds` | Two banks of dark blue cloud, one for the left and one for the right | Sheet |
-| 19 | `street-side` | The same street seen from the side, shops first and then the hedge, no people | Wide background |
 
 **Made so far:** `nk-coat-back`, `road`, `gate-closed`, `lock-close`, `gate-open` and `hall-dusty`. **First now**, for the interactive opening: `nk-walk-back`, `nk-side`, `nk-walk-side`, `nk-faces`, `street-side`, `road-people`, `town`, `town-vehicles` and `clouds`. After them come `bolt-pieces` (it replaces `bolt-off`, which is not used), `gadgets-bolt`, `family-photo` and `old-pictures-1`. The empty photo frame is a separate picture that Unity places on the wall of `hall-dusty`. The battery, phone, tablet, laptop and awake Bolt already exist. The blue coat is the navy blazer.
 
@@ -633,7 +633,7 @@ Xcode 26 or later is needed to put the game on an iPhone ([Unity requirements](h
 | 2026-12-22 | The story starts with NK finding a closed mansion and Bolt switched off | Naveen |
 | 2026-12-22 | After playing on a phone: NK must walk naturally, think and be curious, the road needs people, and the player interacts with the story | Naveen |
 | 2026-12-22 | The camera moves like a film: side, front, zoom in, zoom out and fades | Naveen |
-| 2026-12-22 | The game opens with clouds parting, dim light turning bright, and NK coming into a busy town with a bus, a motorcycle and their sounds | Naveen |
+| 2026-12-22 | The game opens with clouds parting, dim light turning bright, and NK coming into a busy town with a bus, a motorcycle and their sounds. The 15-second version is agreed. | Naveen |
 | 2026-12-22 | Bolt is found in pieces around the hall: head, body, arms and legs in different places | Naveen |
 | 2026-12-22 | Mrs. Finch's children are Oliver and Lucy (Naveen left the names to Claude) | Claude |
 | 2026-12-22 | Tara is a mischievous schoolgirl who loves AI and building robots; two friends (Mahi and Manav), Chicky the cat and daily activities are in the story | Naveen |
