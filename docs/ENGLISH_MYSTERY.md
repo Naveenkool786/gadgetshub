@@ -340,7 +340,7 @@ All in the 2D cartoon style of the approved showroom scene. "Have" means Naveen 
 | Daily loop | Tara's bedroom, classroom, school gate, market, Bolt in uniform, teacher, about 8 school things | all characters |
 | 7. Robot workshop | room dusty and restored, 6 new gadgets, Pip, radio with its back open, Bolt's first drawing | radio, key |
 | NK's family | NK's wife and little child on a video call, the same two at the grand opening, the robot drawing, a paper plane | |
-| Mystery pictures | `family-photo` (one whole picture, torn into pieces in Unity), `old-pictures-1` (Hall, Showroom, Sound, Light), `old-pictures-2` (the other three) | |
+| Mystery pictures | `family-photo` (one whole picture, torn into pieces in Unity), `old-pictures-1` (the empty frame for the hall wall, and the pictures for Hall, Showroom, Sound and Light), `old-pictures-2` (the other three) | |
 | Ending | the Heart, mansion lit up with the crowd, the new family photo | all characters |
 
 ### New pictures for the opening
@@ -365,7 +365,7 @@ These cover everything from the road to Bolt waking up, with the three gate pict
 | 14 | `gate-open` | The same gate standing open, one side off its hinge | Background |
 | 15 | `family-photo` | The whole family on the mansion steps, many years ago | Clue picture |
 
-The gate comes first: `gate-closed`, `lock-close` and `gate-open` are enough for level 1. With pictures 1 to 6 they make the whole playable opening, and the prompts for all eight are written. The battery, phone, tablet, laptop and awake Bolt already exist. The blue coat is the navy blazer.
+**Made so far:** `nk-coat-back`, `road`, `gate-closed`, `lock-close`, `gate-open` and `hall-dusty`. Next are `bolt-off`, `gadgets-bolt`, `family-photo` and `old-pictures-1`. The empty photo frame is a separate picture that Unity places on the wall of `hall-dusty`. The battery, phone, tablet, laptop and awake Bolt already exist. The blue coat is the navy blazer.
 
 ## Level 1: the gate lock (build this first)
 
