@@ -598,7 +598,7 @@ Stars are for hints. Coins are for repairing and decorating. Asking for Hindi or
 - The pack always gives exactly 10 hints. Nothing is random.
 - No pop-up, countdown or character ever asks a child to buy.
 
-**Open for Naveen:** whether the pack goes in the parents' area of a Kids Category app (recommended).
+**Decided by Naveen (2026-12-22):** the pack is sold in the parents' area, behind the parental gate.
 
 **It is finished when** wrong taps shake and vibrate once, a hint takes exactly 1 star and only when it shows something, the free help above costs nothing, a child with 0 stars can still finish every level, and the star rules have automatic tests.
 
@@ -678,6 +678,7 @@ Xcode 26 or later is needed to put the game on an iPhone ([Unity requirements](h
 | 2026-12-22 | The camera moves like a film: side, front, zoom in, zoom out and fades | Naveen |
 | 2026-12-22 | The game opens with clouds parting, dim light turning bright, and NK coming into a busy town with a bus, a motorcycle and their sounds. The 15-second version is agreed. | Naveen |
 | 2026-12-22 | A wrong tap gives a little earthquake and a vibration; a hint costs 1 star; 10 hints cost $1 | Naveen |
+| 2026-12-22 | The hint pack is sold only in a parents' area, after a grown-up check | Naveen |
 | 2026-12-22 | Bolt is found in pieces around the hall: head, body, arms and legs in different places | Naveen |
 | 2026-12-22 | Mrs. Finch's children are Oliver and Lucy (Naveen left the names to Claude) | Claude |
 | 2026-12-22 | Tara is a mischievous schoolgirl who loves AI and building robots; two friends (Mahi and Manav), Chicky the cat and daily activities are in the story | Naveen |
