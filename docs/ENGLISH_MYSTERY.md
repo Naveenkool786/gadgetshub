@@ -642,7 +642,7 @@ Naveen decided on 2026-12-22: **no hurry**. We build a few chapters that follow 
 | **2. The Lady with the Radio** | The showroom, Mrs. Finch, the gold key and the first piece of the torn photo (levels 5 to 9) | Who whispers "Wake up"? An old alarm clock. | Why does Mrs. Finch know this house so well? |
 | **3. The Girl Who Followed the Signal** | Tara, Chicky and the phone room (about 5 levels) | Who has been beeping? | Who took the photo apart, and why? |
 
-Together that is about 40 to 60 minutes of story, plus the mending table. Rooms with sound, light, computers and robots, the school days, and Mahi and Manav come as later chapters.
+Together that is about 40 to 60 minutes of story, plus 46 workshop levels between the story levels and the mending table. Rooms with sound, light, computers and robots, the school days, and Mahi and Manav come as later chapters.
 
 Chapters 2 and 3 are written in full below, after the steps. Tara gets in through the side wall after Chicky, from an idea Naveen began on a call.
 
@@ -665,7 +665,7 @@ This is a real ending: the light is explained, Bolt is mended and the house is o
 |---|---|
 | Chapters 1 to 3 and the mending table | The other rooms, school days, Mahi and Manav |
 | Stars and hints, all earned in the game | The hint pack for $1 |
-| Free download, and one payment that unlocks the story after chapter 1 | |
+| Free download with 10 levels, and one pack of 50 levels for $2.99 | The pack of 100 levels |
 | The story light, from morning to night | The full daily loop |
 | A clue book with words, clues and the first photo pieces | The whole family photo |
 | iPhone only, held sideways | iPad |
@@ -673,17 +673,38 @@ This is a real ending: the light is explained, Bolt is mended and the house is o
 
 There is no "coming soon" button, no empty room and no word like "demo" or "beta", because Apple wants a finished app.
 
-### Free to download, then one unlock
+### Free to download, then level packs
 
-**Naveen decided on 2026-12-22:** the game is free to download, and unlocking costs money: 1.99, 2.99 or 4.99 dollars **[Naveen]**. The rest of this part is proposed. Nothing about payments is built yet.
+**Naveen decided on 2026-12-22 [Naveen]:** the game is free to download. **$2.99 unlocks 50 levels.** After those, another purchase unlocks 100 levels, and so on. Everything else in this part is proposed. Nothing about payments is built yet.
 
-| Free for everyone | One payment, proposed at $2.99 |
-|---|---|
-| Intro, opening and all of chapter 1, with its ending | Chapters 2 and 3 |
-| The mending table with everything from chapter 1 | The mending table with the new gadgets |
-| Hindi help, repeats, stars and hints | Later chapters of this story, when they are ready |
+| Part | Levels | Price | What it has |
+|---|---|---|---|
+| **Free** | 1 to 10 | Free | Chapter 1: 4 story levels and 6 workshop levels, with the full ending |
+| **Pack 1** | 11 to 60 (50 levels) | $2.99 | Chapters 2 and 3: 10 story levels and 40 workshop levels |
+| **Pack 2**, a later update | 61 to 160 (100 levels) | Naveen chooses later | The sound, light and classroom chapters, and more workshop levels |
 
-It is one payment for ever. No subscription, no ads, no hint pack and nothing else to buy in the first release.
+Each pack is one payment for ever. No subscription, no ads and no hint pack in the first release. The mending table stays free with everything the child has unlocked.
+
+**A pack is sold only when all its levels are finished.** The parent pays for 50 levels, so 50 must be in the game that day. The next pack appears in the shop only when it is complete.
+
+**Story levels and workshop levels.** The story in this plan has 14 levels up to the end of chapter 3. The other 46 are **workshop levels** between them: a neighbour comes in with something broken, and the child mends it. They use the same board, pictures and words, so they need almost no new pictures. They are also where the English sticks, because each word comes back in a new sentence a few levels later.
+
+So that 40 workshop levels do not feel the same, there are six kinds, and the same kind never comes twice in a row:
+
+| Kind | What the child does | Example |
+|---|---|---|
+| **Neighbour's order** | Merges and gives one to three items | "I need headphones." |
+| **Find it** | Listens, and taps the right place in the room | "Look behind the radio." |
+| **Who said it?** | Hears a voice and gives the item to the right person | "The old man needs a lamp." |
+| **How many?** | Gives the right number, from chapter 3 | "Three phones, please." |
+| **Fix the mix-up** | Bolt has brought the wrong thing. The child says no, and gives the right one. | "Not a bell. A radio!" |
+| **Busy evening** | Three neighbours, one after another, with no clock | A mix of the above |
+
+Every fifth level gives a small reward: a wall picture to wipe clean, a new colour for the room, or something funny Bolt does. A story level comes after about four workshop levels, so the mystery always moves on.
+
+**How levels are made.** Levels are written as data: the kind, the order, the starting board and the words. A test plays every level automatically and checks that it can be finished. Naveen and a child try them, and boring ones are changed or removed.
+
+The level numbers 1 to 14 used in the chapters are **story numbers**. The numbers the child sees are set when the workshop levels are placed between them.
 
 **What the child sees at the end of chapter 1.** The ending plays in full first: the hall is golden, the town sees the light, the notebook page appears, and far away something beeps. Then we are back in the warm hall with Bolt, and the child can choose:
 
@@ -698,16 +719,18 @@ It is one payment for ever. No subscription, no ads, no hint pack and nothing el
 - The game never opens the offer by itself and never repeats it. The door simply stays there.
 - Going back is always one tap
 
-**What the parent sees, behind the gate.** One calm page: the words the child has learned so far, what chapters 2 and 3 contain and how long they take, "One payment. No subscription. No ads.", the price as Apple shows it in the family's own currency, **Unlock the story**, and **Restore Purchases**.
+**What the parent sees, behind the gate.** One calm page: the words the child has learned so far, "50 new levels: chapters 2 and 3", "One payment. No subscription. No ads.", the price as Apple shows it in the family's own currency, **Unlock 50 levels**, and **Restore Purchases**. It also says that later packs are separate, so nobody is surprised.
+
+**At the end of a pack** the same calm door is used again, and only when the next pack exists. Until then the child has a full ending, the story again and the mending table.
 
 **After paying,** the page says "Thank you. The door is open." The child taps the door, and chapter 2 begins. It stays open without the internet.
 
 **What Apple requires** ([review guidelines](https://developer.apple.com/app-store/review/guidelines/), read 2026-12-22)
 
-- Unlocking levels must use Apple's own In-App Purchase (3.1.1). This one is a "non-consumable": bought once, kept for ever.
+- Unlocking levels must use Apple's own In-App Purchase (3.1.1). Each pack is a "non-consumable": bought once, kept for ever.
 - It must be possible to restore it, for example on a new phone (3.1.1). That is the Restore Purchases button.
 - In the Kids Category it must be behind a parental gate (1.3).
-- The store description and pictures must say clearly which chapters cost extra (2.3.2).
+- The store description and pictures must say clearly which levels cost extra (2.3.2).
 - The purchase must work when Apple tests the app, and Apple must be able to find it (2.1).
 - With Ask to Buy, a parent may approve later, so the door opens when Apple confirms.
 
@@ -735,6 +758,7 @@ Each step ends with Naveen trying it on the iPhone. Naveen has agreed to chapter
 2. **Try it with a child,** and change what is confusing or boring
 3. **Chapter 2:** pictures, showroom, Mrs. Finch
 4. **Chapter 3:** pictures, phone room, Tara and Chicky
+   - The workshop levels are made together with each chapter: 6 for chapter 1, 20 for chapter 2, 20 for chapter 3.
 5. **Final voices, sounds and Hindi check** for all three
 6. **Apple membership, agreement, bank and tax: about one month before sending.** Renewing can get stuck and only Apple can fix that, so this must not wait until the last week.
 7. **Store page, privacy page, last tests, and sending it to Apple**
@@ -755,7 +779,7 @@ A first version for children can be sent back with questions. If that happens, w
 - [ ] Choose the store name (see the draft below) and check it is free, by creating the app there
 - [ ] Choose a public contact email for support and privacy questions
 - [ ] Answer whether they are a "trader" under the EU's Digital Services Act. A trader's address and contact details are shown publicly in the EU. Selling something makes "trader" more likely, so check this carefully. If it is unclear, launch outside the EU first. Apple does not accept a new app for the EU without this answer.
-- [ ] **Choose the unlock price:** 1.99, 2.99 or 4.99 dollars (proposed: 2.99). It can be changed later.
+- [x] **Choose the price of pack 1:** $2.99 for 50 levels. It can be changed later.
 - [ ] **To be paid by Apple,** once the membership is active. Only the Account Holder can do this:
   - Accept the [Paid Apps agreement](https://www.developer.apple.com/help/app-store-connect/manage-agreements/sign-and-update-agreements) in App Store Connect, under Business. It cannot be undone.
   - Add a bank account in their own name
@@ -802,7 +826,7 @@ This is a reading of the public terms, not legal advice.
 
 - **Name** (30 characters at most): GadgetsHub: English Mystery
 - **Subtitle** (30 at most): Mend a robot, learn English
-- **Description:** "Who turned on the light in the old house? Help NK open the gate, find a robot in pieces and wake him up. Listen to real English sentences, tap, drag and merge gadgets, and solve the mystery. Hindi help is always one tap away. Chapter 1 is free. One payment, made by a parent, unlocks chapters 2 and 3. No subscription. No ads."
+- **Description:** "Who turned on the light in the old house? Help NK open the gate, find a robot in pieces and wake him up. Listen to real English sentences, tap, drag and merge gadgets, and solve the mystery. Hindi help is always one tap away. The first 10 levels are free. One payment, made by a parent, unlocks 50 more. No subscription. No ads."
 - The sign in the game stays **GADGET$HUB**. The store name uses plain letters, so people can find it by typing.
 
 ## Chapter 2: The Lady with the Radio (levels 5 to 9)
@@ -977,7 +1001,7 @@ Xcode 26 or later is needed to put the game on an iPhone ([Unity requirements](h
 | 2026-12-22 | Endless mending at Bolt's workbench after the chapter ends | Naveen agreed |
 | 2026-12-22 | No hurry: build a few chapters that follow Apple's rules, then renew the Apple membership when it is time. Replaces the New Year aim. | Naveen |
 | 2026-12-22 | Yes to chapters 1 to 3 for the first release: Bolt, Mrs. Finch, Tara, and to the stories of chapters 2 and 3 | Naveen |
-| 2026-12-22 | Free to download, and a paid unlock at 1.99, 2.99 or 4.99 dollars | Naveen |
+| 2026-12-22 | Free to download. $2.99 unlocks 50 levels, then another purchase unlocks 100, and so on. | Naveen |
 | 2026-12-22 | The hint pack is sold only in a parents' area, after a grown-up check | Naveen |
 | 2026-12-22 | Bolt is found in pieces around the hall: head, body, arms and legs in different places | Naveen |
 | 2026-12-22 | Mrs. Finch's children are Oliver and Lucy (Naveen left the names to Claude) | Claude |
@@ -1009,3 +1033,4 @@ Xcode 26 or later is needed to put the game on an iPhone ([Unity requirements](h
 - **2026-12-22:** Dropped the New Year date. Proposed chapters 1 to 3 for the first release and brought five story pictures back.
 - **2026-12-22:** Wrote chapters 2 and 3 in full, and moved the phone room up to third.
 - **2026-12-22:** Added the free download with one paid unlock after chapter 1, and what selling needs.
+- **2026-12-22:** Changed the unlock to level packs: 10 free, 50 for $2.99, then 100 more later.
