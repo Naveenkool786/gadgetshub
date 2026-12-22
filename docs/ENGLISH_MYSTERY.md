@@ -166,7 +166,7 @@ Naveen's idea: something mysterious, clouds opening to the left and right, a dim
 
 Every sound must be recorded for us or have a licence that allows use in a paid app. No sound is loud or sudden.
 
-**Part 1: the town and the old road** (shots 1 to 3, afternoon turning to evening)
+**Part 1: the town and the old road** (shots 1 to 5, afternoon turning to evening)
 
 | # | What happens | Who | English | The child |
 | --- | --- | --- | --- | --- |
@@ -178,7 +178,7 @@ Every sound must be recorded for us or have a licence that allows use in a paid 
 | 5 | The answer to "Who lives there?" | Boy | "Nobody! It closed ten years ago!" |  |
 | 6 | The boy runs home, comes back for his ball, and runs home again. | NK thinks | "A closed house with lights? I want to see!" | Taps the road, and NK walks on |
 
-**Part 2: the light in the house** (shots 4 and 5, early evening)
+**Part 2: the light in the house** (shots 6 to 8, early evening)
 
 | # | What happens | Who | English | The child |
 | --- | --- | --- | --- | --- |
@@ -189,7 +189,7 @@ Every sound must be recorded for us or have a licence that allows use in a paid 
 | 10 | NK is at the gate now. He takes out his phone and turns on its light. | NK | "Let's say hello. One, two!" | Taps the phone twice, and it flashes twice |
 | 11 | Everything is quiet. Then the window flashes back: **one, two**. | NK | "It said hello!" | Clue card 1: **a light that answers** |
 
-**Part 3: at the gate** (shots 5 and 6)
+**Part 3: at the gate** (shots 8 and 9)
 
 Three things glow. The child looks at them in any order.
 
@@ -212,22 +212,36 @@ When all three are done, the lock speaks:
 
 **English in the opening.** Greetings, and four question words that a detective needs: who, what, where, why.
 
-**The six shots, like a film [Naveen: side, front, zoom in, zoom out, fades]**
+**The shots, like a film [Naveen: side, front, zoom in, zoom out, fades, and a camera that turns round NK]**
 
-The camera ideas are Naveen's. The six shots are part of the opening Naveen said yes to. The numbers under "Script" are the lines above. The camera moves for a few seconds, then holds still whenever the child has to tap or choose.
+Naveen wants the camera to start on NK's shoes from behind, rise slowly until we see all of him, then come round from the right to his face while he stops and looks around, and go back again **[Naveen]**. That needs real film, so there are now two kinds of shot:
 
-| Shot | View of NK | Picture behind | Camera | Script | Change to the next shot |
-|---|---|---|---|---|---|
-| 1 | **Side**, walking past the shops and neighbours | `town` | Moves along with him, so the town slides past. Stops for the flower seller. | 1 | Soft fade |
-| 2 | **Back**, walking up the old road | `road` | Follows slowly behind him, while the town sounds stop one by one | 2 | Cut when the lamp flickers |
-| 3 | **Front**, close; he stops and looks round, then up | `road`, blurred | Slow zoom in on his face for the thought. Moves to the hedge for the boy, then close again as NK looks up. | 3 to 6 | Cut to what he sees |
-| 4 | Only his thought bubbles | `gate-closed`, moved in on the house | Slow zoom towards the blinking window | 7 to 9 | Quick fade to black |
-| 5 | **Back**, small in front of the big gate | `gate-closed` | Zooms out to the whole gate and house. Moves to the sign, the lamp or the lock when tapped, and back out. | 10, 11, then the three taps | Fast zoom towards the lock |
-| 6 | His face in a small corner bubble | `lock-close` | Zooms in on the lock, with a tiny shake when it speaks | 12 to 15 | The tap opens the puzzle |
+- **Film clips,** made as short Gemini videos. The child only watches, for a few seconds.
+- **Playable shots,** built in Unity from pictures. The camera still slides and zooms, and holds still when the child taps or chooses.
+
+| Shot | Kind | What we see | Script | Change to the next shot |
+|---|---|---|---|---|
+| 1 | Playable | `town`: NK walks past the shops, seen from the **side**. The camera moves along with him and stops for the flower seller. | 1 | Soft fade |
+| 2 | Playable | `road`: NK walks up the old road, seen from **behind**. The town sounds stop one by one. The lamp flickers, and the last people hurry home. | 2 | Fade to black. Silence. Then one footstep. |
+| 3 | **Film: `film-1`** | His shoes, from **behind**, on the empty street. The camera rises slowly to his full body. He starts to turn his head. | Only his steps | None: the next clip starts on the same frame |
+| 4 | **Film: `film-2a`** | He steps to the left. The camera comes round from the right, past his **side**, to his **face**. He stops and looks around. | Ends on 3: "Where is everybody?" | The last frame stays, and the thought bubble opens |
+| 5 | Playable | `road`, moved in on the hedge: the boy | 3 to 6 | Soft fade |
+| 6 | **Film: `film-2b`** | His face. He looks up, curious. The camera goes round and **back**: the empty street, and the old house far away. | None | The last frame stays |
+| 7 | Playable | `gate-closed`, moved in on the house: slow zoom towards the window that lights up | 7 to 9 | Quick fade to black |
+| 8 | Playable | `gate-closed`: zooms out to the whole gate, with NK small in front, from **behind**. Moves to the sign, the lamp or the lock when tapped. | 10, 11, then the three taps | Fast zoom towards the lock |
+| 9 | Playable | `lock-close`, with NK's face in a small corner bubble | 12 to 15 | The tap opens the puzzle |
+
+**Rules for the film clips**
+
+- The child is never only watching for more than about 20 seconds in a row.
+- A tap shows a small skip button from the second time the story is played.
+- The clip's own sound is not used. Steps, wind and leaves are added in Unity, so they match the rest.
+- The last frame is held while Unity fades to the playable picture, so nothing jumps.
+- If a clip is missing or does not work, the same moment is shown with pictures: `nk-walk-back`, then `nk-faces`. The game can be built and tested before the clips are ready.
 
 **How NK walks: like a person, not like a robot [Naveen]**
 
-- **First choice: video.** Two short clips of NK walking on the spot, `nk-walk-back` and `nk-walk-side`. Unity cuts out the background and repeats one full walk (left step and right step), so every small movement of the shoulders, arms and jacket is there.
+- **In the parts the child plays: video.** Two short clips of NK walking on the spot, `nk-walk-back` and `nk-walk-side`. Unity cuts out the background and repeats one full walk (left step and right step), so every small movement of the shoulders, arms and jacket is there.
 - **If video is not possible:** one sheet of walking poses, `nk-walk-poses`, drawn in a single picture so the sizes match.
 - His speed over the ground must match his feet, so they do not slide. He gets smaller as he walks up the road.
 - He slows down before he stops, then breathes, blinks and shifts a little. He never freezes, and never starts or stops at once.
@@ -754,7 +768,9 @@ The level numbers 1 to 14 used in the chapters are **story numbers**. The number
 
 **Made:** `bolt-pieces`.
 
-**First, the nine that build the game:** `nk-walk-back` (video), `gadgets-bolt`, `nk-side`, `nk-walk-side` (video), `nk-faces`, `road-people`, `town`, `town-vehicles`, `clouds`.
+**First, the film clips:** `film-1`, `film-2a`, `film-2b`.
+
+**Then the nine that build the game:** `nk-walk-back` (video), `gadgets-bolt`, `nk-side`, `nk-walk-side` (video), `nk-faces`, `road-people`, `town`, `town-vehicles`, `clouds`.
 
 **Then five that make the story better,** back in the plan now that there is no hurry: `family-photo`, `old-pictures-1` (with the empty frame), `hall-restored`, `memory-1`, `tara-signal`.
 
@@ -1006,6 +1022,7 @@ Xcode 26 or later is needed to put the game on an iPhone ([Unity requirements](h
 | 2026-12-22 | The story starts with NK finding a closed mansion and Bolt switched off | Naveen |
 | 2026-12-22 | After playing on a phone: NK must walk naturally, think and be curious, the road needs people, and the player interacts with the story | Naveen |
 | 2026-12-22 | The camera moves like a film: side, front, zoom in, zoom out and fades | Naveen |
+| 2026-12-22 | The opening uses film clips: from NK's shoes up to his full body, then round him to his face and back | Naveen |
 | 2026-12-22 | The game opens with clouds parting, dim light turning bright, and NK coming into a busy town with a bus, a motorcycle and their sounds. The 15-second version is agreed. | Naveen |
 | 2026-12-22 | A wrong tap gives a little earthquake and a vibration; a hint costs 1 star; 10 hints cost $1 | Naveen |
 | 2026-12-22 | Yes to the opening story: intro, empty road, boy in the hedge, answering light, and the talking lock | Naveen |
@@ -1046,3 +1063,4 @@ Xcode 26 or later is needed to put the game on an iPhone ([Unity requirements](h
 - **2026-12-22:** Added the free download with one paid unlock after chapter 1, and what selling needs.
 - **2026-12-22:** Changed the unlock to level packs: 10 free, 50 for $2.99, then 100 more later.
 - **2026-12-22:** Changed the game to English only and moved the Hindi lines to their own file.
+- **2026-12-22:** Added film clips to the opening, between the parts the child plays.
