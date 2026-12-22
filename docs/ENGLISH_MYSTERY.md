@@ -685,10 +685,11 @@ There is no "coming soon" button, no empty room and no word like "demo" or "beta
 | Day | Work |
 |---|---|
 | 22 to 23 December | Pictures and videos, level 1 voices, opening approved |
-| 24 December | Levels 2 to 4 |
+| 23 December | Naveen joins the Apple Developer Program |
+| 24 December | Levels 2 to 4. If Apple has not confirmed the membership 24 hours after payment, contact Apple. |
 | 25 to 26 December | Intro, opening, ending, mending table, remaining voices and sounds |
 | 27 December | Try everything on a real iPhone, fix, take the store pictures |
-| 28 December | Send to Apple |
+| 28 December | Send to Apple, if the membership is active by then. Building and testing do not wait for it. |
 
 **New Year is a hope, not a promise.** Apple says it reviews 90% of apps in under 48 hours in normal weeks, but in earlier years it warned of slower reviews around Christmas, and a first version for children can be sent back with questions ([report on holiday review times](https://applescoop.org/story/app-store-review-holiday-slowdown-2026-dates-developers), read 2026-12-22). If it is refused, we fix it and send it again.
 
@@ -696,7 +697,12 @@ There is no "coming soon" button, no empty room and no word like "demo" or "beta
 
 **Only Naveen can do these**
 
-- [ ] Confirm that the Apple Developer Program membership is paid and active, and choose which account and seller name the game appears under. The seller name is public.
+- [ ] **Join the Apple Developer Program: planned for 23 December.** It is not active yet, and nothing can be sent to Apple without it. It costs 99 USD a year.
+  - **Have ready:** an Apple Account with two-factor authentication and up-to-date name, address and phone; a government photo ID; and the person's own bank card. Using someone else's card causes a delay.
+  - **How:** the Apple Developer app, on one device from start to finish. In India, joining is only possible in the app. Through the app the membership renews every year until it is cancelled.
+  - **Individual or company:** an individual is faster, and the App Store shows the person's legal name as the seller. A company also needs a D-U-N-S Number and a check by Apple before it can pay.
+  - **How long:** Apple gives no promise. If no confirmation comes within 24 hours of paying, contact Apple with the Enrollment ID. Some developers report waits of weeks, so join as early as possible.
+  - Sources, read 2026-12-22: [joining](https://developer.apple.com/help/account/membership/program-enrollment/), [joining in the app](https://developer.apple.com/support/app-account), [after paying](https://developer.apple.com/support/purchase-activation), [developers' reports of delays](https://developer.apple.com/forums/thread/822540)
 - [ ] Sign in to App Store Connect and accept any waiting agreements
 - [ ] Choose the store name (see the draft below) and check it is free, by creating the app there
 - [ ] Choose a public contact email for support and privacy questions
