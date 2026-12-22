@@ -75,9 +75,9 @@ NK's past and family are the fictional background of a game character.
 |---|---|---|
 | Hall | A battery that says when it needs charging | Bolt, and anyone who forgets |
 | Showroom | A scanner that looks at a broken gadget and shows how to mend it | People who would throw it away |
-| Sound | A radio that reads stories aloud in English or Hindi | Grandparents and small children |
+| Sound | A radio that reads stories aloud | Grandparents and small children |
 | Light | Street lamps that learn when people walk home | Everyone on the dark road |
-| Phones | A phone that translates between English and Hindi | Neighbours who speak different languages |
+| Phones | A phone that translates between languages | Neighbours who speak different languages |
 | Computers | A patient homework helper that gives hints, not answers | Mahi, Manav and their class |
 | Robots | A helper robot that carries and mends things | Anyone who needs a hand |
 
@@ -126,11 +126,11 @@ The full design, ready to build, is in **Level 1: the gate lock** below.
 
 **Two different keys.** An iron key opens the gate. It uses the key picture we already have, coloured dark grey in Unity. The small gold key found in room 2 is the one that fits nothing until the last room.
 
-**English and Hindi.** road सड़क, gate गेट, lock ताला, key चाबी, phone फ़ोन, tablet टैबलेट, laptop लैपटॉप, open खोलो.
+**English words.** road, gate, lock, key, phone, tablet, laptop, open.
 
 #### The interactive opening
 
-It takes about 90 seconds after a 15-second intro, and comes before the lock puzzle. The wish for thoughts, pop-ups and taps is Naveen's, after playing the first version on a phone **[Naveen]**. **Naveen said yes to this opening story on 2026-12-22.** The Hindi lines still need a check by a Hindi speaker.
+It takes about 90 seconds after a 15-second intro, and comes before the lock puzzle. The wish for thoughts, pop-ups and taps is Naveen's, after playing the first version on a phone **[Naveen]**. **Naveen said yes to this opening story on 2026-12-22.**
 
 **How it plays**
 
@@ -139,7 +139,7 @@ It takes about 90 seconds after a 15-second intro, and comes before the lock puz
 - **Tap to look:** something in the picture glows softly. The child taps it, and NK looks at it.
 - **Choose what NK says:** two speech bubbles. Tapping one says it aloud. Both answers are right, and each gets its own reply.
 - **Clue card:** a small card pops up and flies into NK's notebook.
-- **Help:** every line has the Hindi button and the repeat button. If the child does nothing for six seconds, the next thing to tap wobbles. The story waits and never fails. A skip button appears from the second time.
+- **Help:** every line has a repeat button. The first tap says it again, the second says it slowly. If the child does nothing for six seconds, the next thing to tap wobbles. The story waits and never fails. A skip button appears from the second time.
 
 **The intro: out of the clouds** (about 15 seconds, before shot 1)
 
@@ -150,12 +150,12 @@ Naveen's idea: something mysterious, clouds opening to the left and right, a dim
 | 0 to 4 | Dark blue clouds fill the screen. Far behind them one small warm light blinks: once, twice. | Soft wind, three slow music notes, a quiet electric hum with each blink | Taps the light, or waits. The clouds then open. |
 | 4 to 7 | The clouds slide to the left and to the right. The light grows, and the sign **GADGET$HUB** glows and fades. | A rising chime. A voice whispers the name. | |
 | 7 to 12 | The light becomes a bright, busy town. A motorcycle rides past, a bicycle comes the other way, people walk. The bus arrives and stops. | All the town sounds, one after another | Can tap the bus, motorcycle or bicycle: it makes its sound and says its name |
-| 12 to 15 | The bus drives away, and NK is standing there with his bag. It is his first day in this town. | NK: "Hello, new town!" नमस्ते, नए शहर! | |
+| 12 to 15 | The bus drives away, and NK is standing there with his bag. It is his first day in this town. | NK: "Hello, new town!" | |
 | Then | NK walks through the town (shot 1), then turns into the old road (shot 2). There the sounds stop one by one, until only his steps are left. | Motorcycle gone, bus gone, voices gone, birds gone | Shot 1 begins |
 
 **Why it is mysterious.** The town is loud and bright, and one street away it is quiet. The small light in the clouds is the same light that later blinks in the mansion window, in the same rhythm. The child has already seen it, and NK has not.
 
-**Words:** town शहर, bus बस, motorcycle मोटरसाइकिल, bicycle साइकिल, light रोशनी, cloud बादल.
+**Words:** town, bus, motorcycle, bicycle, light, cloud
 
 **Sounds needed**
 
@@ -168,49 +168,49 @@ Every sound must be recorded for us or have a licence that allows use in a paid 
 
 **Part 1: the town and the old road** (shots 1 to 3, afternoon turning to evening)
 
-| # | What happens | Who | English | Hindi help | The child |
-|---|---|---|---|---|---|
-| 1 | NK walks through the busy town. People walk past, and a flower seller waves. | Flower seller | "Good afternoon!" | नमस्ते! | Chooses NK's answer: **"Good afternoon!"** or **"Hello! Nice flowers!"** नमस्ते! सुंदर फूल! |
-| 2 | NK turns into the old road, and it gets quieter. The last two or three people are there. The street lamp flickers, and everyone looks up at the mansion. | Old man | "Oh! Time to go home!" | अरे! घर जाने का समय! | Watches the people hurry off. Three doors close: click, click, click. |
-| 3 | The road is empty. NK stops and looks left and right. | NK thinks | "Where is everybody?" | सब लोग कहाँ गए? | Taps the hedge, which is shaking |
-| 4 | A boy with a ball peeps out from behind it. | Boy | "Don't go there! It's haunted!" | वहाँ मत जाओ! वह भूतिया है! | Chooses NK's question: **"Why?"** क्यों? or **"Who lives there?"** वहाँ कौन रहता है? |
-| 5 | The answer to "Why?" | Boy | "The lights go on. But nobody is home!" | बत्तियाँ जलती हैं, पर घर में कोई नहीं है! | |
-| 5 | The answer to "Who lives there?" | Boy | "Nobody! It closed ten years ago!" | कोई नहीं! वह दस साल पहले बंद हो गया! | |
-| 6 | The boy runs home, comes back for his ball, and runs home again. | NK thinks | "A closed house with lights? I want to see!" | बंद घर में बत्तियाँ? मुझे देखना है! | Taps the road, and NK walks on |
+| # | What happens | Who | English | The child |
+| --- | --- | --- | --- | --- |
+| 1 | NK walks through the busy town. People walk past, and a flower seller waves. | Flower seller | "Good afternoon!" | Chooses NK's answer: **"Good afternoon!"** or **"Hello! Nice flowers!"** |
+| 2 | NK turns into the old road, and it gets quieter. The last two or three people are there. The street lamp flickers, and everyone looks up at the mansion. | Old man | "Oh! Time to go home!" | Watches the people hurry off. Three doors close: click, click, click. |
+| 3 | The road is empty. NK stops and looks left and right. | NK thinks | "Where is everybody?" | Taps the hedge, which is shaking |
+| 4 | A boy with a ball peeps out from behind it. | Boy | "Don't go there! It's haunted!" | Chooses NK's question: **"Why?"** or **"Who lives there?"** |
+| 5 | The answer to "Why?" | Boy | "The lights go on. But nobody is home!" |  |
+| 5 | The answer to "Who lives there?" | Boy | "Nobody! It closed ten years ago!" |  |
+| 6 | The boy runs home, comes back for his ball, and runs home again. | NK thinks | "A closed house with lights? I want to see!" | Taps the road, and NK walks on |
 
 **Part 2: the light in the house** (shots 4 and 5, early evening)
 
-| # | What happens | Who | English | Hindi help | The child |
-|---|---|---|---|---|---|
-| 7 | NK looks up at the old house behind the trees. It is dark. Then one window lights up. | NK thinks | "A light! Who is in there?" | रोशनी! अंदर कौन है? | Taps the window |
-| 8 | The camera moves close to the window. The light goes out, and then on again. | NK thinks | "What is it?" | यह क्या है? | Chooses NK's guess: **"A ghost?"** भूत? or **"A person?"** कोई इंसान? |
-| 9 | The answer to "A ghost?" | NK | "No. Ghosts don't need electricity!" | नहीं। भूतों को बिजली नहीं चाहिए! | |
-| 9 | The answer to "A person?" | NK | "But the boy said nobody is there!" | पर लड़के ने कहा, वहाँ कोई नहीं है! | |
-| 10 | NK is at the gate now. He takes out his phone and turns on its light. | NK | "Let's say hello. One, two!" | चलो नमस्ते कहें। एक, दो! | Taps the phone twice, and it flashes twice |
-| 11 | Everything is quiet. Then the window flashes back: **one, two**. | NK | "It said hello!" | उसने नमस्ते कहा! | Clue card 1: **a light that answers** |
+| # | What happens | Who | English | The child |
+| --- | --- | --- | --- | --- |
+| 7 | NK looks up at the old house behind the trees. It is dark. Then one window lights up. | NK thinks | "A light! Who is in there?" | Taps the window |
+| 8 | The camera moves close to the window. The light goes out, and then on again. | NK thinks | "What is it?" | Chooses NK's guess: **"A ghost?"** or **"A person?"** |
+| 9 | The answer to "A ghost?" | NK | "No. Ghosts don't need electricity!" |  |
+| 9 | The answer to "A person?" | NK | "But the boy said nobody is there!" |  |
+| 10 | NK is at the gate now. He takes out his phone and turns on its light. | NK | "Let's say hello. One, two!" | Taps the phone twice, and it flashes twice |
+| 11 | Everything is quiet. Then the window flashes back: **one, two**. | NK | "It said hello!" | Clue card 1: **a light that answers** |
 
 **Part 3: at the gate** (shots 5 and 6)
 
 Three things glow. The child looks at them in any order.
 
-| Tap | What happens | English | Hindi help |
-|---|---|---|---|
-| The wooden sign | NK wipes off the dust, and one word appears: CLOSED | "Closed. But why?" | बंद है। पर क्यों? |
-| The lamp on the pillar | It flickers on when NK comes close, and off when he steps back. On, off, on, off: NK does a small dance with it. | "This lamp can see me!" | यह लैंप मुझे देख सकता है! |
-| The lock and chain | The lock shakes by itself, and NK jumps | "Did the lock move?" | क्या ताला हिला? |
+| Tap | What happens | English |
+| --- | --- | --- |
+| The wooden sign | NK wipes off the dust, and one word appears: CLOSED | "Closed. But why?" |
+| The lamp on the pillar | It flickers on when NK comes close, and off when he steps back. On, off, on, off: NK does a small dance with it. | "This lamp can see me!" |
+| The lock and chain | The lock shakes by itself, and NK jumps | "Did the lock move?" |
 
 When all three are done, the lock speaks:
 
-| # | Who | English | Hindi help | The child |
-|---|---|---|---|---|
-| 12 | The lock | "Hello? Is somebody there?" | नमस्ते? क्या कोई है? | Chooses: **"Yes! I am NK."** हाँ! मैं NK हूँ। or **"Who are you?"** आप कौन हैं? |
-| 13 | The lock | "Nice to meet you, NK!" or "I am a lock. A very bored lock!" | आपसे मिलकर अच्छा लगा, NK! / मैं एक ताला हूँ। बहुत ऊबा हुआ ताला! | |
-| 14 | The lock | "Can you mend things?" | क्या आप चीज़ें ठीक कर सकते हैं? | |
-| 15 | NK | "Yes, I can!" | हाँ, मैं कर सकता हूँ! | **Taps the lock, and level 1 begins** |
+| # | Who | English | The child |
+| --- | --- | --- | --- |
+| 12 | The lock | "Hello? Is somebody there?" | Chooses: **"Yes! I am NK."** or **"Who are you?"** |
+| 13 | The lock | "Nice to meet you, NK!" or "I am a lock. A very bored lock!" |  |
+| 14 | The lock | "Can you mend things?" |  |
+| 15 | NK | "Yes, I can!" | **Taps the lock, and level 1 begins** |
 
 **The clue that pays off later.** The window light is not a person. It is the old gadgets inside, woken for a moment by the Heart's spare battery. In room 1, NK finds the lamp in the window, and it flashes twice again: "It was you!"
 
-**English in the opening.** Greetings, and four question words that a detective needs: who कौन, what क्या, where कहाँ, why क्यों.
+**English in the opening.** Greetings, and four question words that a detective needs: who, what, where, why.
 
 **The six shots, like a film [Naveen: side, front, zoom in, zoom out, fades]**
 
@@ -234,7 +234,7 @@ The camera ideas are Naveen's. The six shots are part of the opening Naveen said
 - He reacts before he speaks: he looks first, then the thought appears.
 - Two or three townspeople are always moving in shots 1 and 2, at different speeds, until the lamp flickers.
 
-**It is finished when** every choice leads on, nothing can get stuck, both languages work on every line, and a child who only taps the glowing things reaches the lock.
+**It is finished when** every choice leads on, nothing can get stuck, repeat and slow speech work on every line, and a child who only taps the glowing things reaches the lock.
 
 ### Room 1: the entrance hall (levels 2 to 4)
 
@@ -252,7 +252,7 @@ The camera ideas are Naveen's. The six shots are part of the opening Naveen said
 
 A wrong tap gives the little earthquake, and something small and funny happens with it, such as a clock that sneezes dust, and the voice repeats the clue. The shake and hint rules are in **Wrong taps, stars and hints**. The parts are safe to find and always look like toy parts, never like something hurt.
 
-**English and Hindi.** head सिर, body शरीर, arm बाँह, leg टाँग, eye आँख; wire तार, battery बैटरी, screw पेंच, screwdriver पेचकस, bulb बल्ब; under के नीचे, behind के पीछे, on पर, in में, next to के बगल में.
+**English words.** head, body, arm, leg, eye; wire, battery, screw, screwdriver, bulb; under, behind, on, in, next to.
 
 **Bolt wakes.** "Good morning! Is it still Tuesday?" His first memory is only a pair of hands and a laugh: **"She has kind hands."** Whose hands?
 
@@ -278,7 +278,7 @@ Chapter 3, written in full under **Chapter 3: The Girl Who Followed the Signal**
 
 **The clue. Photo piece 2** is inside an old letter from Grabb & Co. that says "Sell us the Heart." It shows a girl with a telephone: her daughter, Lucy. Bolt remembers a man's hand and a voice: **"Keep this safe, Bolt."**
 
-**NK's new idea.** A phone that translates between English and Hindi, so all the neighbours can talk to each other.
+**NK's new idea.** A phone that translates between languages, so all the neighbours can talk to each other.
 
 ### Room 4: the sound hub
 
@@ -288,11 +288,11 @@ Chapter 3, written in full under **Chapter 3: The Girl Who Followed the Signal**
 
 **Merge goal.** bell → drum → piano, and button → microphone → speaker. Orders have four words: "A loud drum, please."
 
-**English and Hindi.** drum ढोल, piano पियानो, button बटन, microphone माइक, speaker स्पीकर, loud तेज़, quiet धीमा.
+**English words.** drum, piano, button, microphone, speaker, loud, quiet.
 
 **The clue. Photo piece 3** is inside the piano: a smiling man singing. "That is my Harold," says Mrs. Finch. Her radio now plays Harold's favourite tune, but its back is locked. NK tries the gold key in the door instead, and it does not fit. Bolt remembers: **"Harold sang here every evening."**
 
-**NK's new idea.** A radio that reads stories aloud in English or Hindi for the whole street.
+**NK's new idea.** A radio that reads stories aloud for the whole street.
 
 ### Room 5: the light hub
 
@@ -302,7 +302,7 @@ Chapter 3, written in full under **Chapter 3: The Girl Who Followed the Signal**
 
 **Merge goal.** candle → torch → lantern, and bulb → star → moon. Orders have six words: "Can I have a red lantern?"
 
-**English and Hindi.** candle मोमबत्ती, torch टॉर्च, lantern लालटेन, star तारा, moon चाँद, red लाल, blue नीला, green हरा, yellow पीला.
+**English words.** candle, torch, lantern, star, moon, red, blue, green, yellow.
 
 **The clue. Photo piece 4** is behind the painted moon: a boy with a lantern. Her son, Oliver. Bolt remembers: **"There was a storm. Some men came to the gate. She said no."**
 
@@ -320,7 +320,7 @@ The old computer asks for a password. Mahi types "fiends" by mistake. Mrs. Finch
 
 **Merge goal.** mouse → keyboard → computer, and paper → printer → book. Orders have nine words: "Put the small book next to the big printer."
 
-**English and Hindi.** mouse माउस, keyboard कीबोर्ड, computer कंप्यूटर, paper काग़ज़, printer प्रिंटर, book किताब, big बड़ा, small छोटा, next to के पास.
+**English words.** mouse, keyboard, computer, paper, printer, book, big, small, next to.
 
 **The clue. Photo piece 5** is under the keyboard: Bolt, brand new. The computer prints Harold's last note: "Six pieces. Bolt knows five. Rose has the sixth." Mrs. Finch says she has nothing. Bolt remembers: **"Harold tore the photo to keep it safe."**
 
@@ -334,7 +334,7 @@ The old computer asks for a password. Mahi types "fiends" by mistake. Mrs. Finch
 
 **Merge goal.** wheel → motor → car, and spring → leg → robot dog. Orders use action words: "Please help the robot pick up the small box."
 
-**English and Hindi.** wheel पहिया, motor मोटर, car कार, spring स्प्रिंग, leg पैर, dog कुत्ता, open खोलो, push धक्का दो, pick up उठाओ.
+**English words.** wheel, motor, car, spring, leg, dog, open, push, pick up.
 
 **The clue.** Bolt's memory is whole: **"She made me to help people."** The kind hands were hers.
 
@@ -364,7 +364,7 @@ Naveen's idea: in the mansion, NK finds old pictures of Mrs. Finch's husband and
 | 5 | 6. Classroom | Bolt, brand new | Who is missing from the middle? |
 | 6 | 7. Workshop | Mrs. Finch, laughing | None. The photo is whole. |
 
-After each room the child drags the new piece into the frame in the hall. This small puzzle repeats the family words: photo फ़ोटो, family परिवार, husband पति, son बेटा, daughter बेटी, mother माँ, father पिता, "This is my son." यह मेरा बेटा है।
+After each room the child drags the new piece into the frame in the hall. This small puzzle repeats the family words: photo, family, husband, son, daughter, mother, father, "This is my son."
 
 **2. One old picture on the wall of each room.** It is dusty. The child wipes it with a finger, and something small and curious appears.
 
@@ -386,12 +386,12 @@ After each room the child drags the new piece into the frame in the hall. This s
 
 Naveen wants daily activities in the story **[Naveen]**. The proposal is a game day in four short parts, about ten minutes in all. From room 2 the child sees short "meanwhile, at school" scenes with Tara, without knowing who she is. From room 5, when she joins, the whole day can be played.
 
-| Part of the day | What the child does | Everyday English | With Hindi help |
-|---|---|---|---|
-| **Morning** | Packs Tara's school bag from a spoken list, takes Chicky out of it, and greets people | "Good morning!", cat, breakfast, school bag, water bottle, "Don't forget your pencil." | सुप्रभात, बिल्ली, नाश्ता, स्कूल बैग, पानी की बोतल, पेंसिल |
-| **School** | Helps Tara, Manav and Mahi with a small class project, which goes wrong in a funny way | teacher, notebook, scissors, glue, friend, "May I come in?" | शिक्षक, कॉपी, कैंची, गोंद, दोस्त, क्या मैं अंदर आ सकती हूँ? |
-| **Afternoon** | Goes to the mansion, takes orders, merges gadgets and repairs a room | The words of the current room | As listed for each room |
-| **Evening** | Joins NK's video call home, hears one of Bolt's memories and gets a clue for tomorrow | family, dinner, homework, moon, "Good night.", "See you tomorrow." | परिवार, रात का खाना, गृहकार्य, चाँद, शुभ रात्रि, कल मिलेंगे |
+| Part of the day | What the child does | Everyday English |
+| --- | --- | --- |
+| **Morning** | Packs Tara's school bag from a spoken list, takes Chicky out of it, and greets people | "Good morning!", cat, breakfast, school bag, water bottle, "Don't forget your pencil." |
+| **School** | Helps Tara, Manav and Mahi with a small class project, which goes wrong in a funny way | teacher, notebook, scissors, glue, friend, "May I come in?" |
+| **Afternoon** | Goes to the mansion, takes orders, merges gadgets and repairs a room | The words of the current room |
+| **Evening** | Joins NK's video call home, hears one of Bolt's memories and gets a clue for tomorrow | family, dinner, homework, moon, "Good night.", "See you tomorrow." |
 
 **One week of mischief.** Each day's joke also gives the team something useful.
 
@@ -417,12 +417,12 @@ Naveen wants daily activities in the story **[Naveen]**. The proposal is a game 
 
 The light changes across the whole game: morning, afternoon, evening and night **[Naveen]**. It follows the game day above, not the clock on the phone, so a child who plays at bedtime still sees every part.
 
-| Light | When in the game day | How it looks | Everyday English, with Hindi help |
+| Light | When in the game day | How it looks | Everyday English |
 |---|---|---|---|
-| **Morning** | Packing the school bag | Soft yellow, long light shadows | "Good morning!" सुप्रभात |
-| **Afternoon** | School, then arriving at the mansion | Bright and clear, short shadows | "Good afternoon!" नमस्ते |
-| **Evening** | Orders and repairs finishing, NK's call home | Orange and pink, lamps switch on | "Good evening!" शुभ संध्या |
-| **Night** | Bolt's memory and tomorrow's clue | Deep blue, warm windows, moon and stars | "Good night." शुभ रात्रि |
+| **Morning** | Packing the school bag | Soft yellow, long light shadows | "Good morning!" |
+| **Afternoon** | School, then arriving at the mansion | Bright and clear, short shadows | "Good afternoon!" |
+| **Evening** | Orders and repairs finishing, NK's call home | Orange and pink, lamps switch on | "Good evening!" |
+| **Night** | Bolt's memory and tomorrow's clue | Deep blue, warm windows, moon and stars | "Good night." |
 
 **The opening is one journey into evening:** the road is in late afternoon, the gate in early evening, and the dusty hall at nightfall. Bolt waking up is the first warm light in the house. The next game day starts in the morning.
 
@@ -514,25 +514,25 @@ The same board as today's game: 5 squares wide, 4 high. Every item is fixed, not
 
 The voice comes from the little speaker in the lock. The words appear on screen only as described under "If the child needs help".
 
-| When | English | Hindi help |
-|---|---|---|
-| The board opens | "Good! Show me." | बहुत अच्छा! मुझे दिखाइए। |
-| Order 1 | "Phone, please." | फ़ोन दीजिए। |
-| Order 2 | "Tablet, please." | टैबलेट दीजिए। |
-| Merge hint | "Put two phones together." | दो फ़ोन एक साथ मिलाइए। |
-| Order 3 | "Laptop, please." | लैपटॉप दीजिए। |
-| Right item | "A phone! Thank you!" (or tablet, or laptop) | फ़ोन! धन्यवाद! |
-| Wrong item | "Not this one. Listen again." | यह नहीं। फिर से सुनिए। |
-| The key appears | "Well done! Here is your key." | शाबाश! यह रही आपकी चाबी। |
-| The key turns | "Open the gate!" | गेट खोलिए! |
+| When | English |
+| --- | --- |
+| The board opens | "Good! Show me." |
+| Order 1 | "Phone, please." |
+| Order 2 | "Tablet, please." |
+| Merge hint | "Put two phones together." |
+| Order 3 | "Laptop, please." |
+| Right item | "A phone! Thank you!" (or tablet, or laptop) |
+| Wrong item | "Not this one. Listen again." |
+| The key appears | "Well done! Here is your key." |
+| The key turns | "Open the gate!" |
 
-Tapping any item says its name: phone फ़ोन, tablet टैबलेट, laptop लैपटॉप, lamp लैंप, bell घंटी, key चाबी, lock ताला, gate गेट.
+Tapping any item says its name: phone, tablet, laptop, lamp, bell, key, lock, gate
 
 ### If the child needs help
 
 - **Hear it again:** a speaker button repeats the order at any time.
-- **Hindi button:** says and shows the Hindi line. It costs nothing.
-- **Wrong item:** it slides back to its square. The first miss repeats the order slowly, the second shows the English words, and the third shows the picture with the Hindi word.
+- **Slow button:** a second tap says the line slowly, one word at a time, and each word lights up. It costs nothing.
+- **Wrong item:** it slides back to its square. The first miss repeats the order slowly, the second shows the English words, and the third shows a picture of the item and a hand pointing to it.
 - There is no timer, no score and no way to lose.
 
 ### How the key appears
@@ -549,7 +549,7 @@ After the laptop, the board folds away. The lock plays three happy notes and sha
 - Tapping the lock opens the board, and the three orders can be completed by touch.
 - Giving a wrong item never loses it, and the level can always be finished.
 - The key appears only after the third order, and the gate opens only after the key turns.
-- Voice, repeat and Hindi work on every line, and the level can be played with the sound off.
+- Voice, repeat and slow speech work on every line, and the level can be played with the sound off.
 - The order and merge rules have automatic tests.
 
 ## Wrong taps, stars and hints
@@ -563,7 +563,7 @@ Naveen's rules **[Naveen]**: a tap on something that cannot be tapped shakes the
 **What is always free**
 
 - Hearing the line again, slowly or normally
-- The English words on screen, and the Hindi help
+- The English words on screen, and the picture of the item after three misses
 - All help in the opening and in level 1, including the wobble after six seconds and the hand, because the child is still learning how to play
 
 **What a hint does, from level 2.** It shows the exact next step: the right place wobbles and lights up, or a hand shows the right merge. From level 2 this replaces the free wobble. The button always shows the price, 1 star.
@@ -579,12 +579,12 @@ Naveen's rules **[Naveen]**: a tap on something that cannot be tapped shakes the
 | Finishes a level for the first time | 1 more |
 | Finds a clue | 1 |
 
-Stars are for hints. Coins are for repairing and decorating. Asking for Hindi or a repeat never costs a star.
+Stars are for hints. Coins are for repairing and decorating. Hearing a line again, normally or slowly, never costs a star.
 
 **The hint pack: 10 hints for $1.** It is an Apple In-App Purchase, built later with the App Store step, not in the opening. Apple's rules, read 2026-12-22, mean:
 
 - In the Kids Category, purchases must be in a separate area behind a **parental gate**, a task only an adult can do, such as a sum ([guideline 1.3](https://developer.apple.com/app-store/review/guidelines/), [Apple on kids' apps](https://developer.apple.com/kids/)). So the pack is in "For parents", and the child never sees a price or a "buy" button during play.
-- The gate has a spoken line, because some children cannot read yet: "Please ask a grown-up." कृपया किसी बड़े से पूछिए।
+- The gate has a spoken line, because some children cannot read yet: "Please ask a grown-up."
 - With **Ask to Buy**, a parent may approve later, so the hints arrive when Apple confirms the purchase.
 - Bought hints may never expire ([guideline 3.1.1](https://developer.apple.com/app-store/review/guidelines/)). They are counted separately from stars, and stars are used first. We also need to keep them safe if the family changes phone.
 - The pack always gives exactly 10 hints. Nothing is random.
@@ -605,19 +605,31 @@ Stars are for hints. Coins are for repairing and decorating. Asking for Hindi or
 | 6 and 7 | 9 words | "Put the small book next to the big printer." | Size, place and actions |
 
 - The child hears the order first. Tapping any item says its name.
-- A wrong item costs nothing. The first miss repeats the order slowly, the second shows the written words, and the third shows the picture with the Hindi word.
+- A wrong item costs nothing. The first miss repeats the order slowly, the second shows the written words, and the third shows a picture of the item and a hand pointing to it.
 - Missed words come back in later orders. There are no timers or lives in the orders.
 
-## English plus Hindi
+## English only
 
-Naveen chose English plus Hindi. This plan reads that as: children learn English, and Hindi helps when they are stuck. A Hindi button says and shows the word or sentence, and costs nothing. Each room above lists its words with the Hindi. A Hindi speaker should check every line before release.
+**Naveen decided on 2026-12-22 to start with English only [Naveen],** because English with Hindi below it is confusing. The screen shows one language at a time, and it is English. This replaces the earlier choice of English plus Hindi.
+
+**How a child who does not know the word finds out,** in this order:
+
+1. **Hear it again,** as often as they like
+2. **Hear it slowly,** one word at a time, with each word lighting up
+3. **Tap any item** and hear its name
+4. **See it:** a small picture of the item appears beside the words
+5. **Be shown:** a hand points to the item, or shows the merge
+
+The story also helps without words: people point, look at things and show with their faces what they mean. New words always appear first with the thing itself on screen.
+
+**For later.** The Hindi lines written so far are kept in [HINDI_LINES.md](HINDI_LINES.md). They could become a setting that is switched off at first. They are not in the game or the store page.
 
 ## All the steps
 
 One step at a time. Naveen sees the steps before anything is built, and tries each result.
 
 - [x] **0. Plan and empty Unity project**
-- [x] **1. First playable order:** three orders, merging, Hindi help and the key, in 3D
+- [x] **1. First playable order:** three orders, merging, help and the key, in 3D
 - [ ] **2. The story:** Naveen approves or changes the last details, including NK's own story
 - [ ] **3a. Level 1, the gate lock:** Naveen wants this first
 - [ ] **3a+. The interactive opening:** the road, the light and the gate, with thoughts, taps and choices, after Naveen has seen the steps
@@ -652,7 +664,7 @@ Chapters 2 and 3 are written in full below, after the steps. Tara gets in throug
 2. **The light in the window.** Bolt leads NK to the little lamp that blinked at him. It flashes twice. NK says, "It was you!" The first mystery is solved, and the clue card gets a gold star.
 3. **Light the hall.** The child taps five old lamps, one after another. Each lights one part of the dusty hall and says one word learned in this chapter. Then the dust flies away and we see the hall as it used to be, clean and golden (`hall-restored`). In the new light, NK sees the big empty frame with its torn corner: "Who was here?"
 4. **The town sees it.** We are back at the gate at night, with the whole house glowing. The boy from the hedge peeps in: "Is it still haunted?" Bolt waves from the door. "No. It is open!"
-5. **The child's page.** NK's notebook shows the words learned, each with its picture, sound and Hindi, and the title "Robot Mender".
+5. **The child's page.** NK's notebook shows the words learned, each with its picture and sound, and the title "Robot Mender".
 6. **The last small mystery.** Everything is quiet. Bolt says, "Somebody has kind hands. But who?" We see his only memory (`memory-1`). His antenna blinks. Far away, in a dark bedroom full of wires, a lunch-box receiver answers: beep, beep (`tara-signal`). A cat's tail swishes. The end of chapter 1.
 
 This is a real ending: the light is explained, Bolt is mended and the house is open. The beep and the cat are Tara and Chicky, who arrive in chapter 3.
@@ -710,7 +722,7 @@ The level numbers 1 to 14 used in the chapters are **story numbers**. The number
 
 - **The mending table**, free, as often as they like
 - **Play the story again**, free
-- **The big door.** Light comes from under it. Bolt says, "This door needs a grown-up." इस दरवाज़े के लिए किसी बड़े की ज़रूरत है। Tapping it opens the parental gate.
+- **The big door.** Light comes from under it. Bolt says, "This door needs a grown-up." Tapping it opens the parental gate.
 
 **No pressure on the child:**
 
@@ -759,7 +771,7 @@ Each step ends with Naveen trying it on the iPhone. Naveen has agreed to chapter
 3. **Chapter 2:** pictures, showroom, Mrs. Finch
 4. **Chapter 3:** pictures, phone room, Tara and Chicky
    - The workshop levels are made together with each chapter: 6 for chapter 1, 20 for chapter 2, 20 for chapter 3.
-5. **Final voices, sounds and Hindi check** for all three
+5. **Final voices and sounds** for all three
 6. **Apple membership, agreement, bank and tax: about one month before sending.** Renewing can get stuck and only Apple can fix that, so this must not wait until the last week.
 7. **Store page, privacy page, last tests, and sending it to Apple**
 
@@ -789,7 +801,6 @@ A first version for children can be sent back with questions. If that happens, w
 - [ ] Confirm the Kids Category and the age band. Apple's bands are 5 and under, 6 to 8, and 9 to 11; proposed: **6 to 8**. Once Apple approves an app as "Made for Kids", this cannot be changed.
 - [ ] Read and approve the privacy policy and the answers about privacy and age rating
 - [ ] Play all the chapters on the iPhone, and if possible watch one child play it
-- [ ] Ask one Hindi speaker to check every Hindi line
 - [ ] Say yes to sending it to Apple
 
 **Claude prepares these**
@@ -798,7 +809,7 @@ A first version for children can be sent back with questions. If that happens, w
 - [ ] **No data from the payment tool:** use Apple's own purchase system, and check that the Unity purchase package sends nothing to anyone else
 - [ ] **Icon:** 1024 × 1024, Bolt's face with one eye lit, no letters
 - [ ] **Store pictures:** 5 landscape iPhone pictures at 2796 × 1290, from the real game, no transparency ([sizes](https://developer.apple.com/help/app-store-connect/reference/app-information/screenshot-specifications))
-- [ ] **Texts:** name, subtitle, description and keywords, in English and Hindi
+- [ ] **Texts:** name, subtitle, description and keywords, in English
 - [ ] **Privacy policy page** on the web, plus a support page. A privacy policy link is required.
 - [ ] **Privacy answers:** "Data not collected", only if the final build really sends nothing. Check this by watching the app's network traffic.
 - [ ] **No tracking:** Unity analytics, ads, crash reports and cloud services off, and no third-party tracking code
@@ -818,7 +829,7 @@ A first version for children can be sent back with questions. If that happens, w
 | **Gemini pictures and videos** | Google [does not claim ownership](https://policies.google.com/terms) of what it makes, and says not to pretend a person made it | Say "Pictures made with Google Gemini" in the credits |
 | **Gemini's visible mark** | It can be switched off in Gemini under Settings, Media Watermark, in most countries ([Google](https://support.google.com/gemini/answer/17405358?hl=en)) | Switch it off for new pictures |
 | **Sounds and music** | None chosen yet | Use only sounds with a written licence for paid apps, and keep a list with the source of each |
-| **Hindi and English fonts** | Must allow use inside an app | Use an open font and keep its licence file |
+| **Fonts** | Must allow use inside an app | Use an open font and keep its licence file |
 
 This is a reading of the public terms, not legal advice.
 
@@ -826,7 +837,7 @@ This is a reading of the public terms, not legal advice.
 
 - **Name** (30 characters at most): GadgetsHub: English Mystery
 - **Subtitle** (30 at most): Mend a robot, learn English
-- **Description:** "Who turned on the light in the old house? Help NK open the gate, find a robot in pieces and wake him up. Listen to real English sentences, tap, drag and merge gadgets, and solve the mystery. Hindi help is always one tap away. The first 10 levels are free. One payment, made by a parent, unlocks 50 more. No subscription. No ads."
+- **Description:** "Who turned on the light in the old house? Help NK open the gate, find a robot in pieces and wake him up. Listen to real English sentences, tap, drag and merge gadgets, and solve the mystery. Every sentence can be heard again, as slowly as you like. The first 10 levels are free. One payment, made by a parent, unlocks 50 more. No subscription. No ads."
 - The sign in the game stays **GADGET$HUB**. The store name uses plain letters, so people can find it by typing.
 
 ## Chapter 2: The Lady with the Radio (levels 5 to 9)
@@ -854,21 +865,21 @@ This is a reading of the public terms, not legal advice.
 
 ### What they say
 
-| When | Who | English | Hindi help | The child |
-|---|---|---|---|---|
-| 5 | Shelf | "Wake up, Bolt. Wake up, Bolt." | उठो, बोल्ट। उठो, बोल्ट। | Taps the place the voice comes from |
-| 5 | Bolt | "I am awake! Good clock. Bad timing." | मैं जाग गया! अच्छी घड़ी। ग़लत समय। | |
-| 6 | Mrs. Finch | "Are you good at mending things?" | क्या आप चीज़ें ठीक करने में अच्छे हैं? | Chooses: **"Yes, I am!"** हाँ, हूँ! or **"I am still learning."** मैं अभी सीख रहा हूँ। |
-| 6 | Mrs. Finch | "Good. Show me." or "The best answer. Show me." | अच्छा। मुझे दिखाइए। / सबसे अच्छा जवाब। मुझे दिखाइए। | |
-| 6 | Bolt | "Have we met?" | क्या हम पहले मिले हैं? | |
-| 6 | Mrs. Finch | "I don't think so, dear." She looks away. | मुझे नहीं लगता, बेटा। | |
-| 7 | NK | "Can I mend your radio?" | क्या मैं आपका रेडियो ठीक करूँ? | |
-| 7 | Mrs. Finch | "Not this one. Not yet." | यह नहीं। अभी नहीं। | Taps the radio: it has a tiny keyhole at the back |
-| 8 | NK | "A key! What does it open?" | एक चाबी! इससे क्या खुलता है? | Tries it in three doors. It fits none of them. |
-| 8 | NK | "Who lived here?" | यहाँ कौन रहता था? | Drags the photo piece into the big frame in the hall |
-| 9 | Old man | "It is really open!" | यह सच में खुल गया! | Gives each visitor the mended gadget |
-| 9 | Mrs. Finch | "Good night, NK. Good night... Bolt." | शुभ रात्रि, NK। शुभ रात्रि... बोल्ट। | |
-| 9 | Bolt | "I never told her my name." | मैंने उन्हें अपना नाम कभी नहीं बताया। | |
+| When | Who | English | The child |
+| --- | --- | --- | --- |
+| 5 | Shelf | "Wake up, Bolt. Wake up, Bolt." | Taps the place the voice comes from |
+| 5 | Bolt | "I am awake! Good clock. Bad timing." |  |
+| 6 | Mrs. Finch | "Are you good at mending things?" | Chooses: **"Yes, I am!"** or **"I am still learning."** |
+| 6 | Mrs. Finch | "Good. Show me." or "The best answer. Show me." |  |
+| 6 | Bolt | "Have we met?" |  |
+| 6 | Mrs. Finch | "I don't think so, dear." She looks away. |  |
+| 7 | NK | "Can I mend your radio?" |  |
+| 7 | Mrs. Finch | "Not this one. Not yet." | Taps the radio: it has a tiny keyhole at the back |
+| 8 | NK | "A key! What does it open?" | Tries it in three doors. It fits none of them. |
+| 8 | NK | "Who lived here?" | Drags the photo piece into the big frame in the hall |
+| 9 | Old man | "It is really open!" | Gives each visitor the mended gadget |
+| 9 | Mrs. Finch | "Good night, NK. Good night... Bolt." |  |
+| 9 | Bolt | "I never told her my name." |  |
 
 **A hint the child can enjoy:** her voice is the voice from the gate lock and the tape recorder. Nobody in the game says so yet. A child who notices is right.
 
@@ -880,7 +891,7 @@ This is a reading of the public terms, not legal advice.
 
 **The end of chapter 2.** The sign lights up, and the whole road can see it. Mrs. Finch says good night. After Bolt's last line, a cat's tail goes past the window. Beep, beep.
 
-**Words:** lamp लैंप, robot रोबोट, bell घंटी, radio रेडियो, headphones हेडफ़ोन, phone फ़ोन, tablet टैबलेट, laptop लैपटॉप, clock घड़ी, shelf अलमारी, sign बोर्ड, "I need..." मुझे ... चाहिए।
+**Words:** lamp, robot, bell, radio, headphones, phone, tablet, laptop, clock, shelf, sign, "I need..."
 
 ## Chapter 3: The Girl Who Followed the Signal (levels 10 to 14)
 
@@ -894,26 +905,26 @@ About 15 to 20 minutes. It is faster and funnier than chapter 2, until the quiet
 | **13. Bolt's missing chip** | The chip fits Bolt. The screen on his chest needs power, so they build a television to show his memory. | "I need one television." "I need five letters." | photo → camera → television |
 | **14. The number on the wall** | In an old letter they find **photo piece 2**: a girl with a telephone. Mrs. Finch sits down. This was her house. | "I need one telephone." Then the child dials. | letter → telephone |
 
-**Numbers.** The words one to five are the new skill: एक, दो, तीन, चार, पाँच. The child gives the right number of things, and hears each one counted.
+**Numbers.** The words one to five are the new skill. The child gives the right number of things, and hears each one counted.
 
 ### What they say
 
-| When | Who | English | Hindi help | The child |
-|---|---|---|---|---|
-| 10 | NK | "Which phone is it?" | कौन सा फ़ोन है? | Taps the ringing phone that shakes |
-| 10 | Voice | "Finally! Is Bolt awake?" *Click.* | आख़िरकार! क्या बोल्ट जाग गया? | |
-| 11 | Tara | "Chicky! Come back!" | चिकी! वापस आओ! | Taps the gap in the side wall |
-| 11 | Tara | "Hello! I am Tara. I love robots!" | नमस्ते! मैं तारा हूँ। मुझे रोबोट बहुत पसंद हैं! | Chooses: **"Hello, Tara!"** नमस्ते, तारा! or **"How did you find us?"** तुमने हमें कैसे ढूँढा? |
-| 11 | Tara | "My radio said: Bolt is awake!" | मेरे रेडियो ने कहा: बोल्ट जाग गया! | |
-| 11 | NK | "Do they know at home that you are here?" | क्या घर पर सबको पता है कि तुम यहाँ हो? | Tara phones home first. Then the story goes on. |
-| 11 | NK | "And next time, use the gate!" | और अगली बार गेट से आना! | |
-| 12 | Tara | "Can he dance? Can he cook? Can he fly?" | क्या यह नाच सकता है? खाना बना सकता है? उड़ सकता है? | Taps a question, and Bolt tries it |
-| 12 | Bolt | "I can fall down." He does. | मैं गिर सकता हूँ। | |
-| 13 | Tara | "I found this in the grass. Is it yours?" | मुझे यह घास में मिला। क्या यह तुम्हारा है? | Drags the chip to Bolt |
-| 13 | A man's voice, in the memory | "Keep this safe, Bolt." | इसे सँभालकर रखना, बोल्ट। | Watches a man's hand give Bolt a torn piece of a photo |
-| 14 | Mrs. Finch | "That is my Lucy. That is my daughter." | यह मेरी लूसी है। यह मेरी बेटी है। | |
-| 14 | Mrs. Finch | "This was my home." | यह मेरा घर था। | The four clue cards from chapter 2 turn over, one by one |
-| 14 | NK | "My family is far away too. Call her." | मेरा परिवार भी दूर है। उन्हें फ़ोन कीजिए। | |
+| When | Who | English | The child |
+| --- | --- | --- | --- |
+| 10 | NK | "Which phone is it?" | Taps the ringing phone that shakes |
+| 10 | Voice | "Finally! Is Bolt awake?" *Click.* |  |
+| 11 | Tara | "Chicky! Come back!" | Taps the gap in the side wall |
+| 11 | Tara | "Hello! I am Tara. I love robots!" | Chooses: **"Hello, Tara!"** or **"How did you find us?"** |
+| 11 | Tara | "My radio said: Bolt is awake!" |  |
+| 11 | NK | "Do they know at home that you are here?" | Tara phones home first. Then the story goes on. |
+| 11 | NK | "And next time, use the gate!" |  |
+| 12 | Tara | "Can he dance? Can he cook? Can he fly?" | Taps a question, and Bolt tries it |
+| 12 | Bolt | "I can fall down." He does. |  |
+| 13 | Tara | "I found this in the grass. Is it yours?" | Drags the chip to Bolt |
+| 13 | A man's voice, in the memory | "Keep this safe, Bolt." | Watches a man's hand give Bolt a torn piece of a photo |
+| 14 | Mrs. Finch | "That is my Lucy. That is my daughter." |  |
+| 14 | Mrs. Finch | "This was my home." | The four clue cards from chapter 2 turn over, one by one |
+| 14 | NK | "My family is far away too. Call her." |  |
 
 ### Dialling the number
 
@@ -925,20 +936,20 @@ It rings, and rings, and nobody answers. "She is busy," says Mrs. Finch. She put
 
 Then one old phone rings. Everyone looks at it. The child taps it.
 
-| Who | English | Hindi help |
-|---|---|---|
-| A woman's voice | "Hello? ...Mum?" | हैलो? ...माँ? |
-| Mrs. Finch | "Hello, Lucy." | हैलो, लूसी। |
+| Who | English |
+| --- | --- |
+| A woman's voice | "Hello? ...Mum?" |
+| Mrs. Finch | "Hello, Lucy." |
 
-We see the house from the road at night, with every window gold, and the sound of two people talking and laughing. In the hall, two pieces are in the big frame, and four are missing. Bolt looks at it. "Who tore it?" किसने फाड़ा? The end of chapter 3.
+We see the house from the road at night, with every window gold, and the sound of two people talking and laughing. In the hall, two pieces are in the big frame, and four are missing. Bolt looks at it. "Who tore it?" The end of chapter 3.
 
 **Why this is a good place to stop.** The beeping is explained, the lady's secret is told, and mother and daughter are talking again. One question stays open: who tore the photo, and why?
 
 **The daily parts.** Tara visits in the afternoon, after school, with her school bag. The light in the room moves from afternoon to evening to night during the chapter.
 
-**NK's new idea.** A phone that translates between English and Hindi, so all the neighbours can talk to each other.
+**NK's new idea.** A phone that translates between languages, so all the neighbours can talk to each other.
 
-**Words:** letter चिट्ठी, telephone टेलीफ़ोन, photo फ़ोटो, camera कैमरा, television टीवी, home घर, daughter बेटी, mum माँ, and the numbers one to five.
+**Words:** letter, telephone, photo, camera, television, home, daughter, mum, and the numbers one to five.
 
 ### Pictures for chapters 2 and 3
 
@@ -975,8 +986,7 @@ Xcode 26 or later is needed to put the game on an iPhone ([Unity requirements](h
 
 - Unity 6.7 LTS, with 2D cartoon pictures and the phone held sideways.
 - Keep merge and order rules in plain C#, separate from scenes, so they can be tested without running the game.
-- Keep words, orders and story lines as data, with English and Hindi tables.
-- Hindi letters join and change shape. Check early that Unity shows words such as घंटी and हेडफ़ोन correctly with the chosen font.
+- Keep words, orders and story lines as data, in tables by language, so another language can be added later.
 - Use recorded voice files, so they work offline and sound the same on every phone. Voices need their own on/off setting.
 - This repository is public, so bought assets must not be committed to it.
 
@@ -987,7 +997,8 @@ Xcode 26 or later is needed to put the game on an iPhone ([Unity requirements](h
 | 2026-12-22 | Build it step by step, not all at once | Naveen |
 | 2026-12-22 | It should feel like Gardenscapes and Garden Getaway | Naveen |
 | 2026-12-22 | App Store only, no web version first | Naveen |
-| 2026-12-22 | English plus Hindi | Naveen |
+| 2026-12-22 | English plus Hindi (replaced the same day) | Naveen |
+| 2026-12-22 | Start with English only, because two languages on screen are confusing | Naveen |
 | 2026-12-22 | Rebuild in Unity, and work on the look directly there | Naveen |
 | 2026-12-22 | The game is GadgetsHub, not a garden | Naveen |
 | 2026-12-22 | The whole game is a 2D cartoon in the style of Naveen's pictures | Naveen |
@@ -1010,7 +1021,7 @@ Xcode 26 or later is needed to put the game on an iPhone ([Unity requirements](h
 | 2026-12-22 | The gate lock is the first puzzle; finishing it gives the key that opens the gate | Naveen |
 | 2026-12-22 | The light changes through the day across the whole game: morning, afternoon, evening and night | Naveen |
 | 2026-12-22 | Old pictures in the rooms, with Mrs. Finch's husband and children, and a torn photo | Naveen |
-| 2026-12-22 | Age 6 to 9, Hindi as the help language, and all story details not marked [Naveen] | Proposed by Claude, not yet confirmed |
+| 2026-12-22 | Age 6 to 9, and all story details not marked [Naveen] | Proposed by Claude, not yet confirmed |
 
 ## Progress log
 
@@ -1034,3 +1045,4 @@ Xcode 26 or later is needed to put the game on an iPhone ([Unity requirements](h
 - **2026-12-22:** Wrote chapters 2 and 3 in full, and moved the phone room up to third.
 - **2026-12-22:** Added the free download with one paid unlock after chapter 1, and what selling needs.
 - **2026-12-22:** Changed the unlock to level packs: 10 free, 50 for $2.99, then 100 more later.
+- **2026-12-22:** Changed the game to English only and moved the Hindi lines to their own file.
