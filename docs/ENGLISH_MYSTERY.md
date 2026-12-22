@@ -89,9 +89,9 @@ These are part of the story. The game itself does not need a live AI service, so
 
 **Her cleverest idea.** In the cellar she built **the Heart**, a machine that ran the whole mansion from wind and sun, and let every gadget talk to every other gadget. She also built Bolt, to greet visitors and look after the Heart.
 
-**Why it closed.** A greedy company, Grabb & Co., wanted to buy the Heart and lock it away so that nobody else could use it. Rose said no, because she wanted to give the plans to everyone. One stormy night the company's men came to the gate. Harold tore the plans into six pages, hid them, and told only Bolt where they were. Then lightning struck. The Heart stopped, Bolt fell silent and his memory broke.
+**Why it closed.** A greedy company, Grabb & Co., wanted to buy the Heart and lock it away so that nobody else could use it. Rose said no, because she wanted to give the plans to everyone. One stormy night the company's men came to the gate. Harold drew the plan for the Heart on the back of the family photo, tore the photo into six pieces, hid them in six places, and told only Bolt where they were. Then lightning struck. The Heart stopped, Bolt fell silent and his memory broke.
 
-Harold was old and unwell, and he passed away that winter before he could explain. Rose thought the plans were gone for ever. Without Harold and Bolt the house felt too quiet, so she locked the gate. It has been closed for ten years **[Naveen: about a decade]**.
+Harold was old and unwell, and he passed away that winter before he could explain. Rose found only an empty frame. She thought the plan was gone for ever, and never knew why the photo had been taken. Without Harold and Bolt the house felt too quiet, so she locked the gate. Her son and daughter had grown up and lived in other cities, and it hurt her too much to talk about the house, so she stopped answering their letters. It has been closed for ten years **[Naveen: about a decade]**.
 
 **Why people say it is haunted [Naveen: they do].** The Heart has a tiny spare battery. Every evening at closing time it wakes a few gadgets, and they try to wake Bolt. Each "ghost" turns out to be something silly.
 
@@ -100,14 +100,14 @@ Harold was old and unwell, and he passed away that winter before he could explai
 1. The voice in the gate lock and on the old tape recorder is hers.
 2. The mansion is hers, and she built Bolt.
 3. She has come to the gate every week for ten years, with Harold's broken radio in her basket.
-4. The last page was inside that radio all the time. She has been carrying the answer herself.
+4. The last piece of the photo was inside that radio all the time. She has been carrying the answer herself.
 
 **Grabb & Co. is never seen.** It appears only as a name on old letters, so there is no villain to be afraid of.
 
 ### Three threads that run through every room
 
 - **Bolt's memories.** Each repaired room gives one memory back, as a picture in the clue book with one spoken English sentence.
-- **The six pages.** Each page is one piece of the plan for the Heart.
+- **The torn family photo [Naveen].** One piece is hidden in each room from 2 to 7. The front shows her family, and the back is part of the plan for the Heart.
 - **The gold key.** It is found early, and NK tries it in every door. It never fits, which becomes a running joke, until the last room.
 
 Every room also has **NK's new idea**: NK does not only repair the old gadget, but improves it **[Naveen: NK leads the renewal]**. The child then picks one of three designs.
@@ -128,7 +128,7 @@ The full design, ready to build, is in **Level 1: the gate lock** below.
 
 ### Room 1: the entrance hall (levels 2 to 4)
 
-**What happens.** Dust, covered furniture, old gadgets and family pictures **[Naveen]**. Something white floats towards NK: it is a vacuum cleaner under a bed sheet. Behind it sits Bolt, switched off, with parts missing **[Naveen]**. On the workbench an old tape recorder clicks on, and a woman's voice says, "Battery, please." Someone recorded instructions for mending him.
+**What happens.** Dust, covered furniture, old gadgets and family pictures **[Naveen]**. The biggest frame is empty, with only one torn corner left inside. Something white floats towards NK: it is a vacuum cleaner under a bed sheet. Behind it sits Bolt, switched off, with parts missing **[Naveen]**. On the workbench an old tape recorder clicks on, and a woman's voice says, "Battery, please." Someone recorded instructions for mending him.
 
 **Merge goal [Naveen: 2 to 3 levels build Bolt].**
 
@@ -156,7 +156,7 @@ The full design, ready to build, is in **Level 1: the gate lock** below.
 
 **English and Hindi.** lamp लैंप, robot रोबोट, bell घंटी, radio रेडियो, headphones हेडफ़ोन, phone फ़ोन, tablet टैबलेट, laptop लैपटॉप, key चाबी.
 
-**The clue.** Under the boxes is the **gold key**, and behind the shelf is **page 1**. Bolt remembers: **"Many people came here. They were happy."**
+**The clue.** Under the boxes is the **gold key**, and behind the shelf is **photo piece 1**: a front door, and somebody's shoes. Bolt remembers: **"Many people came here. They were happy."**
 
 **NK's new idea.** A scanner that looks at a broken gadget and shows how to mend it, so nothing is thrown away. NK paints a new sign over the old one: **GADGET$HUB**.
 
@@ -170,7 +170,7 @@ The full design, ready to build, is in **Level 1: the gate lock** below.
 
 **English and Hindi.** drum ढोल, piano पियानो, button बटन, microphone माइक, speaker स्पीकर, loud तेज़, quiet धीमा.
 
-**The clue. Page 2** is inside the piano. Her radio now plays Harold's favourite tune, but its back is locked. NK tries the gold key in the door instead, and it does not fit. Bolt remembers: **"Harold sang here every evening."**
+**The clue. Photo piece 2** is inside the piano: a smiling man singing. "That is my Harold," says Mrs. Finch. Her radio now plays Harold's favourite tune, but its back is locked. NK tries the gold key in the door instead, and it does not fit. Bolt remembers: **"Harold sang here every evening."**
 
 **NK's new idea.** A radio that reads stories aloud in English or Hindi for the whole street.
 
@@ -184,7 +184,7 @@ The full design, ready to build, is in **Level 1: the gate lock** below.
 
 **English and Hindi.** candle मोमबत्ती, torch टॉर्च, lantern लालटेन, star तारा, moon चाँद, red लाल, blue नीला, green हरा, yellow पीला.
 
-**The clue. Page 3** is behind the painted moon. Bolt remembers: **"There was a storm. All the lights went out."**
+**The clue. Photo piece 3** is behind the painted moon: a boy with a lantern. Her son. Bolt remembers: **"There was a storm. All the lights went out."**
 
 **NK's new idea.** Street lamps that charge in the sun and learn when people walk home. People stop crossing to the other side.
 
@@ -198,7 +198,7 @@ The full design, ready to build, is in **Level 1: the gate lock** below.
 
 **English and Hindi.** letter चिट्ठी, telephone टेलीफ़ोन, photo फ़ोटो, camera कैमरा, television टीवी, and the numbers one to five: एक, दो, तीन, चार, पाँच.
 
-**The clue. Page 4** is in an old letter from Grabb & Co.: "Sell us the Heart." Bolt remembers: **"Some men wanted to take it. She said no."**
+**The clue. Photo piece 4** is inside an old letter from Grabb & Co. that says "Sell us the Heart." It shows a girl with a telephone: her daughter. NK says, "My family is far away too. Call them." Mrs. Finch picks up the phone for the first time in ten years. Bolt remembers: **"Some men wanted to take it. She said no."**
 
 **NK's new idea.** A phone that translates between English and Hindi, so all the neighbours can talk to each other.
 
@@ -216,13 +216,13 @@ The old computer asks for a password. Mahi types "fiends" by mistake. Mrs. Finch
 
 **English and Hindi.** mouse माउस, keyboard कीबोर्ड, computer कंप्यूटर, paper काग़ज़, printer प्रिंटर, book किताब, big बड़ा, small छोटा, next to के पास.
 
-**The clue.** The computer prints **page 5** and Harold's last note: "Six pages. Bolt knows five. Rose has the sixth." Mrs. Finch says she has nothing. Bolt remembers: **"Harold hid the pages. He was not afraid."**
+**The clue. Photo piece 5** is under the keyboard: Bolt, brand new. The computer prints Harold's last note: "Six pieces. Bolt knows five. Rose has the sixth." Mrs. Finch says she has nothing. Bolt remembers: **"Harold tore the photo to keep it safe."**
 
 **NK's new idea.** A patient homework helper that gives hints, not answers.
 
 ### Room 7: the robot workshop
 
-**What happens.** This is where Bolt was made. His first drawing is on the wall, signed by Rose, who drew his smile in crayon. They have five pages, and the Heart needs six. NK, out of ideas, spins the gold key on the table. It rolls to a stop beside Mrs. Finch's basket. The key fits **the back of the radio**. Inside is page 6, and Harold's voice: "Rose, I knew you would mend it one day. Now open the gate."
+**What happens.** This is where Bolt was made. His first drawing is on the wall, signed by Rose, who drew his smile in crayon. They have five pieces of the photo, and one hole in the middle. NK, out of ideas, spins the gold key on the table. It rolls to a stop beside Mrs. Finch's basket. The key fits **the back of the radio**. Inside is **photo piece 6**, Mrs. Finch herself, laughing. "So I was the missing piece," she says. Then the radio plays Harold's voice: "Rose, I knew you would mend it one day. Now open the gate."
 
 **The ghost.** A knocking cupboard: Pip, a small robot dog who only wanted to be let out. Pip becomes the child's first pet.
 
@@ -236,11 +236,45 @@ The old computer asks for a password. Mahi types "fiends" by mistake. Mrs. Finch
 
 ### Ending: the Heart and the grand opening
 
-All six pages go into the Heart. The mansion lights up one room at a time, the way the child designed it. Mrs. Finch gives the plans away to everyone, as she always wanted, and hands Tara the classroom key: "It needs a new teacher." The people from the road come in through the gate, and the boy from the opening asks, "Is it still haunted?" Every gadget says hello at once. NK's wife and little child are there too, at last. Over the door the big sign lights up: **GADGET$HUB**.
+The child puts the six pieces together. The family is whole on the front, and the plan is whole on the back. The Heart starts. The mansion lights up one room at a time, the way the child designed it. Mrs. Finch gives the plans away to everyone, as she always wanted, and hands Tara the classroom key: "It needs a new teacher." The people from the road come in through the gate, and the boy from the opening asks, "Is it still haunted?" Every gadget says hello at once. NK's wife and little child are there too, at last. So are Mrs. Finch's son and daughter, and everyone stands on the steps for a new family photo. Over the door the big sign lights up: **GADGET$HUB**.
 
 **Last playable part.** One friendly order from each visitor, using words from every room.
 
 **More hubs later [Naveen: more hubs inside].** Two doors stay locked, ready for parts of today's game: the **garage** (Transport World) and the **games room** (PlayerHub).
+
+### The mystery pictures
+
+Naveen's idea: in the mansion, NK finds old pictures of Mrs. Finch's husband and children, and a photo that is torn **[Naveen]**. How it works below is proposed.
+
+**1. The torn family photo: the main mystery.** The child sees an empty frame in the hall and wonders who tore the photo, and why. It looks as if somebody was angry. The truth is the opposite: Harold tore it to protect the family's work.
+
+| Piece | Room | What it shows | The question it leaves |
+|---|---|---|---|
+| Corner | 1. Hall | The words "Our family" on the empty frame | Whose family? |
+| 1 | 2. Showroom | The mansion's front door and somebody's shoes | Who lived here? |
+| 2 | 3. Sound | Harold, singing | Where is he now? |
+| 3 | 4. Light | A boy with a lantern | Who is the boy? |
+| 4 | 5. Phones | A girl with a telephone | Where did the children go? |
+| 5 | 6. Classroom | Bolt, brand new | Who is missing from the middle? |
+| 6 | 7. Workshop | Mrs. Finch, laughing | None. The photo is whole. |
+
+After each room the child drags the new piece into the frame in the hall. This small puzzle repeats the family words: photo फ़ोटो, family परिवार, husband पति, son बेटा, daughter बेटी, mother माँ, father पिता, "This is my son." यह मेरा बेटा है।
+
+**2. One old picture on the wall of each room.** It is dusty. The child wipes it with a finger, and something small and curious appears.
+
+| Room | The picture | The curious detail |
+|---|---|---|
+| Hall | Harold at the front door | He is wearing a small gold key round his neck |
+| Showroom | A long queue of people with broken gadgets | One of them carries the lunch-box radio Tara copies years later |
+| Sound | Harold and Rose dancing | The radio beside them is the one in her basket |
+| Light | The two children making shadow animals | Their shadow is exactly the shape of Bolt |
+| Phones | The daughter asleep with a telephone in her arms | The number on the wall behind her is the one Mrs. Finch dials |
+| Classroom | A class of children with one robot | One boy looks just like the boy on the road: it is his grandfather |
+| Workshop | A painting that was never finished | There are empty places in it, and NK's team fits them |
+
+**3. A little funny, never scary.** Eyes do not move and faces do not change. When a picture seems to move, Chicky is behind it.
+
+**Mrs. Finch's children.** A son and a daughter, now grown up **[Naveen: her kids]**. Their names are still open.
 
 ### Every day: school and the mansion
 
@@ -299,14 +333,15 @@ All in the 2D cartoon style of the approved showroom scene. "Have" means Naveen 
 | Opening | See the list below | |
 | 1. Entrance hall | See the list below | `gadgets-1` (battery), `bolt-hello` |
 | 2. Showroom | dusty showroom with a blank sign, alarm clock | `background`, `gadgets-1`, `gadgets-2`, `naveen-apron`, `finch-wait` |
-| 3. Sound hub | room dusty and restored, 5 new gadgets, drummer toy, Harold and Rose memory | bell |
+| 3. Sound hub | room dusty and restored, 5 new gadgets, drummer toy, happy memory of Harold and Rose | bell |
 | 4. Light hub | room dark and restored, 5 new gadgets, painted wall with the lost door, storm memory | bulb from the opening set |
 | 5. Phone hub | room dusty and restored, 5 new gadgets, `tara-school` (uniform, school bag, lunch-box receiver), Chicky, old letter | `tara-hello`, phone |
 | 6. Hidden classroom | turning bookcase, room dusty and restored, 6 new gadgets, robot mouse, Harold's note, Manav, Mahi | `tara-hello` |
 | Daily loop | Tara's bedroom, classroom, school gate, market, Bolt in uniform, teacher, about 8 school things | all characters |
 | 7. Robot workshop | room dusty and restored, 6 new gadgets, Pip, radio with its back open, Bolt's first drawing | radio, key |
 | NK's family | NK's wife and little child on a video call, the same two at the grand opening, the robot drawing, a paper plane | |
-| Ending | the Heart, mansion lit up with the crowd | all characters |
+| Mystery pictures | `family-photo` (one whole picture, torn into pieces in Unity), `old-pictures-1` (Hall, Showroom, Sound, Light), `old-pictures-2` (the other three) | |
+| Ending | the Heart, mansion lit up with the crowd, the new family photo | all characters |
 
 ### New pictures for the opening
 
@@ -328,6 +363,7 @@ These cover everything from the road to Bolt waking up, with the three gate pict
 | 12 | `hall-restored` | The same hall, clean, warm and bright | Background |
 | 13 | `lock-close` | The gate lock filling the screen, with a small brass speaker and a closed drawer | Background |
 | 14 | `gate-open` | The same gate standing open, one side off its hinge | Background |
+| 15 | `family-photo` | The whole family on the mansion steps, many years ago | Clue picture |
 
 The gate comes first: `gate-closed`, `lock-close` and `gate-open` are enough for level 1. With pictures 1 to 6 they make the whole playable opening, and the prompts for all eight are written. The battery, phone, tablet, laptop and awake Bolt already exist. The blue coat is the navy blazer.
 
@@ -477,6 +513,7 @@ Xcode 26 or later is needed to put the game on an iPhone ([Unity requirements](h
 | 2026-12-22 | The character NK gets a fictional past and family, and builds AI gadgets for the community | Naveen |
 | 2026-12-22 | The gate lock is the first puzzle; finishing it gives the key that opens the gate | Naveen |
 | 2026-12-22 | The light changes through the day across the whole game: morning, afternoon, evening and night | Naveen |
+| 2026-12-22 | Old pictures in the rooms, with Mrs. Finch's husband and children, and a torn photo | Naveen |
 | 2026-12-22 | Age 6 to 9, Hindi as the help language, and all story details not marked [Naveen] | Proposed by Claude, not yet confirmed |
 
 ## Progress log
@@ -490,3 +527,4 @@ Xcode 26 or later is needed to put the game on an iPhone ([Unity requirements](h
 - **2026-12-22:** Wrote the prompts for the first six opening pictures.
 - **2026-12-22:** Made the gate lock the first puzzle, with an iron key as the reward.
 - **2026-12-22:** Added changing light through the game day.
+- **2026-12-22:** Replaced the hidden plan pages with a torn family photo, and added an old picture to every room.
