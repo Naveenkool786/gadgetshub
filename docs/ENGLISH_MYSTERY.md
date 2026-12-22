@@ -304,7 +304,7 @@ These cover everything from the road to Bolt waking up, in the order to make the
 | 11 | `tara-signal` | A dark bedroom full of wires, a girl's hand on a glowing receiver made from a lunch box, a cat's tail beside it, no face | Clue picture |
 | 12 | `hall-restored` | The same hall, clean, warm and bright | Background |
 
-Pictures 1 to 6 are enough for a first playable opening. The battery and awake Bolt already exist. "Blue coat" is taken to mean the navy blazer in the picture list, unless a longer coat is wanted.
+Pictures 1 to 6 are enough for a first playable opening. The battery and awake Bolt already exist. The blue coat is the navy blazer. Prompts for pictures 1 to 6 are written.
 
 ## How the English grows
 
@@ -387,3 +387,4 @@ Xcode 26 or later is needed to put the game on an iPhone ([Unity requirements](h
 - **2026-12-22:** Replaced "The Light at Midnight" with Naveen's mansion story, written room by room.
 - **2026-12-22:** Tara is no longer Mrs. Finch's granddaughter. Added her school, two friends, Chicky the cat, the hidden classroom and the daily loop.
 - **2026-12-22:** Added a fictional background and AI gadgets for the character NK.
+- **2026-12-22:** Wrote the prompts for the first six opening pictures.
