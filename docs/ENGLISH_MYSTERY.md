@@ -685,7 +685,7 @@ There is no "coming soon" button, no empty room and no word like "demo" or "beta
 | Day | Work |
 |---|---|
 | 22 to 23 December | Pictures and videos, level 1 voices, opening approved |
-| 23 December | Naveen joins the Apple Developer Program |
+| 23 December | Apple Developer membership checked, and renewed if needed |
 | 24 December | Levels 2 to 4. If Apple has not confirmed the membership 24 hours after payment, contact Apple. |
 | 25 to 26 December | Intro, opening, ending, mending table, remaining voices and sounds |
 | 27 December | Try everything on a real iPhone, fix, take the store pictures |
@@ -697,7 +697,7 @@ There is no "coming soon" button, no empty room and no word like "demo" or "beta
 
 **Only Naveen can do these**
 
-- [ ] **Join the Apple Developer Program: planned for 23 December.** It is not active yet, and nothing can be sent to Apple without it. It costs 99 USD a year.
+- [ ] **An active Apple Developer Program membership.** Nothing can be sent to Apple without it. Apple says the account already has a membership, so first check its expiry date under [Membership details](https://developer.apple.com/account/?view=membership). If it has expired, [renew it](https://developer.apple.com/help/account/membership/renewal) instead of joining again. It costs 99 USD a year. The steps below are only for a new membership.
   - **Have ready:** an Apple Account with two-factor authentication and up-to-date name, address and phone; a government photo ID; and the person's own bank card. Using someone else's card causes a delay.
   - **How:** the Apple Developer app, on one device from start to finish. In India, joining is only possible in the app. Through the app the membership renews every year until it is cancelled.
   - **Individual or company:** an individual is faster, and the App Store shows the person's legal name as the seller. A company also needs a D-U-N-S Number and a check by Apple before it can pay.
