@@ -674,7 +674,9 @@ There is no "coming soon" button, no empty room and no word like "demo" or "beta
 
 ### Pictures for chapter 1
 
-**First, the ten that build the game:** `bolt-pieces`, `gadgets-bolt`, `nk-walk-back` (video), `nk-side`, `nk-walk-side` (video), `nk-faces`, `road-people`, `town`, `town-vehicles`, `clouds`.
+**Made:** `bolt-pieces`.
+
+**First, the nine that build the game:** `gadgets-bolt`, `nk-walk-back` (video), `nk-side`, `nk-walk-side` (video), `nk-faces`, `road-people`, `town`, `town-vehicles`, `clouds`.
 
 **Then five that make the story better,** back in the plan now that there is no hurry: `family-photo`, `old-pictures-1` (with the empty frame), `hall-restored`, `memory-1`, `tara-signal`.
 
