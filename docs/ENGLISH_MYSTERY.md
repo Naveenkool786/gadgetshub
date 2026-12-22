@@ -1,12 +1,12 @@
 # GadgetsHub in Unity: English mystery plan and progress
 
-GadgetsHub, rebuilt in Unity for the iPhone. A child listens to a customer in English, makes the gadget they asked for, repairs Tara's showroom and solves a gentle mystery.
+GadgetsHub, rebuilt in Unity for the iPhone. A child listens to a customer in English, makes the gadget they asked for, and helps NK, Bolt, Mrs. Finch and Tara bring a closed mansion back to life.
 
-**Status:** being started in Unity on Naveen's Mac. The setting is GadgetsHub's own gadget world, not a garden.
+**Status:** the mansion story is written and waiting for Naveen's yes. A first 3D version is playable in Unity; the whole game is changing to a 2D cartoon, and the first 2D pictures are ready.
 
 ## The idea
 
-Tara's Smartphone Gallery is dusty and closed, and nobody knows why. Customers start coming back, and each one asks for something in spoken English. Every repair makes the showroom shine again and uncovers a clue.
+NK finds a mansion that has been closed for ten years and a robot who cannot remember why. Each request comes in spoken English. Every repaired room becomes a hub, wakes one of Bolt's memories and uncovers a clue.
 
 | Part | What the child does |
 |---|---|
@@ -21,8 +21,8 @@ Gardenscapes and Garden Getaway are the reference for feel and polish, not for t
 
 | From the reference games | In GadgetsHub |
 |---|---|
-| A rich place fills the whole screen | The showroom fills the screen: warm lamps, glass, glowing gadgets, busy shelves |
-| Lifelike, friendly characters talk to you | Tara and Bolt greet the child and help |
+| A rich place fills the whole screen | Each mansion room fills the screen: warm lamps, dust, glowing gadgets, busy shelves |
+| Friendly characters talk to you | NK, Bolt, Mrs. Finch and Tara talk to the child, in the 2D cartoon style of Naveen's pictures |
 | Orders sit above a merge board | A customer's portrait and spoken order sit above a board of gadgets |
 | Broken places are restored with a glow | Dusty, broken corners become bright and modern while the child watches |
 | Three designs to choose from | The same, as in today's gallery |
@@ -34,29 +34,218 @@ Left out: timers, limited offers, paid boosters and crowded event buttons, becau
 
 **Assumption, to be confirmed by Naveen:** children of about 6 to 9 who are beginners in English.
 
-## The mystery: The Light at Midnight
+## The story: the mansion that would not sleep
 
-Every night, a light comes on inside the closed gallery. Bolt says he saw nothing, but his memory of the night is missing.
+Lines marked **[Naveen]** come from Naveen. Everything else is Claude's proposal until Naveen says yes. The tone is mysterious and funny, never scary.
 
-| Gallery repair | Clue the child finds |
-|---|---|
-| 1. Clear the space | A small key under the boxes |
-| 2. Glass display tables | Tiny wheel marks in the dust, too small to be Bolt's |
-| 3. Comparison bar | A torn photo of Bolt with half of another robot |
-| 4. Featured product stand | A note: "Look behind the wall." |
-| 5. New lights | The light shows the outline of a hidden door |
-| 6. Makeover | The key opens the door |
+### Who is who
 
-**The answer:** behind the door is a small workshop, and Pip, Bolt's little sister robot. She was locked in by accident when the shop closed, and she has been switching on the light to ask for help. Pip becomes the child's first pet. There is no crime and nothing frightening.
+| Character | Who they are | What they want |
+|---|---|---|
+| **NK** | An engineer and entrepreneur in a blue coat **[Naveen]**. Cannot walk past a broken thing. | To find out what this place was, then make it work in a new way |
+| **Bolt** | A robot found switched off, with parts missing and a broken memory **[Naveen]**. Brave, but frightened of feather dusters. | To remember who he is |
+| **Mrs. Finch** | About 70, very clever, with a family and secrets **[Naveen]**. She built the place. | To know what happened on its last night |
+| **Tara** | A curious teenage girl who joins later, after Bolt's signal reaches her **[Naveen]**. | To find out who is calling her phone |
+
+**The child** plays as the team's helper: listening, merging the right parts and choosing how each room looks.
+
+### What really happened (the secret the child uncovers)
+
+**How she made it work.** As a girl, Rose Finch mended her neighbours' radios at the kitchen table. When she grew up, she and her husband Harold opened their family home to everyone. People brought something broken and went home with it working. If they had no money, they paid with a story. Each success opened another room: sound, light, phones, computers, robots.
+
+**Her cleverest idea.** In the cellar she built **the Heart**, a machine that ran the whole mansion from wind and sun, and let every gadget talk to every other gadget. She also built Bolt, to greet visitors and look after the Heart.
+
+**Why it closed.** A greedy company, Grabb & Co., wanted to buy the Heart and lock it away so that nobody else could use it. Rose said no, because she wanted to give the plans to everyone. One stormy night the company's men came to the gate. Harold tore the plans into six pages, hid them, and told only Bolt where they were. Then lightning struck. The Heart stopped, Bolt fell silent and his memory broke.
+
+Harold was old and unwell, and he passed away that winter before he could explain. Rose thought the plans were gone for ever. Without Harold and Bolt the house felt too quiet, so she locked the gate. It has been closed for ten years **[Naveen: about a decade]**.
+
+**Why people say it is haunted [Naveen: they do].** The Heart has a tiny spare battery. Every evening at closing time it wakes a few gadgets, and they try to wake Bolt. Each "ghost" turns out to be something silly.
+
+**Mrs. Finch's four secrets,** in the order the child learns them:
+
+1. The voice on the old tape recorder is hers.
+2. The mansion is hers, and she built Bolt.
+3. She has come to the gate every week for ten years, with Harold's broken radio in her basket.
+4. The last page was inside that radio all the time. She has been carrying the answer herself.
+
+**Grabb & Co. is never seen.** It appears only as a name on old letters, so there is no villain to be afraid of.
+
+### Three threads that run through every room
+
+- **Bolt's memories.** Each repaired room gives one memory back, as a picture in the clue book with one spoken English sentence.
+- **The six pages.** Each page is one piece of the plan for the Heart.
+- **The gold key.** It is found early, and NK tries it in every door. It never fits, which becomes a running joke, until the last room.
+
+Every room also has **NK's new idea**: NK does not only repair the old gadget, but improves it **[Naveen: NK leads the renewal]**. The child then picks one of three designs.
+
+### Opening: the road and the gate
+
+**What happens.** We follow NK from behind, in the blue coat, walking along a road with other people **[Naveen]**. Everyone crosses to the other side when they reach a big rusty gate. A boy whispers, "It's haunted!" A light blinks in an upstairs window. NK stops, smiles and says, "Ghosts don't need electricity." The gate creaks open by itself, then falls off its hinge.
+
+**To play.** The child taps the light in the window, then the gate. There is no merging yet.
+
+**English and Hindi.** road सड़क, gate गेट, house घर, light लाइट.
+
+### Room 1: the entrance hall (levels 1 to 3)
+
+**What happens.** Dust, covered furniture, old gadgets and family pictures **[Naveen]**. Something white floats towards NK: it is a vacuum cleaner under a bed sheet. Behind it sits Bolt, switched off, with parts missing **[Naveen]**. On the workbench an old tape recorder clicks on, and a woman's voice says, "Battery, please." Someone recorded instructions for mending him.
+
+**Merge goal [Naveen: the first 2 to 3 levels build Bolt].**
+
+| Level | The voice says | Merge | Words on the board |
+|---|---|---|---|
+| 1 | "Battery, please." | wire + wire = battery | 2 |
+| 2 | "Two hands, please." | screw + screw = hand | 4 |
+| 3 | "Two blue eyes, please." | bulb + bulb = eye | 6 |
+
+**English and Hindi.** wire तार, battery बैटरी, screw पेंच, hand हाथ, bulb बल्ब, eye आँख.
+
+**Bolt wakes.** "Good morning! Is it still Tuesday?" His first memory is only a pair of hands and a laugh: **"She has kind hands."** Whose hands?
+
+**The signal.** As his antenna lights up, a message flies out over the town. In a bedroom far away an old phone, dead for ten years, lights up: **"BOLT IS AWAKE."** We see only a girl's hand reach for it **[Naveen: Bolt's assembly signals Tara]**.
+
+**NK's new idea.** Bolt gets a rechargeable battery, so he will never need a wire again.
+
+### Room 2: the showroom (levels 4 to 8)
+
+**What happens.** Bolt leads NK to a big room full of empty shelves. An old lady in a straw hat is at the door with a broken radio in her basket **[Naveen: she arrives a few stages in]**. She says only, "Are you any good at mending things?" and tests them with three orders. Bolt stares at her. "Have we met?" She looks away.
+
+**The ghost.** Whispering behind the shelf. It is a talking alarm clock that has been saying "Wake up, Bolt" for ten years.
+
+**Merge goal.** This is the part already playable in Unity: battery → lamp → robot, bell → radio → headphones, phone → tablet → laptop. Orders have two words: "Lamp, please."
+
+**English and Hindi.** lamp लैंप, robot रोबोट, bell घंटी, radio रेडियो, headphones हेडफ़ोन, phone फ़ोन, tablet टैबलेट, laptop लैपटॉप, key चाबी.
+
+**The clue.** Under the boxes is the **gold key**, and behind the shelf is **page 1**. Bolt remembers: **"Many people came here. They were happy."**
+
+**NK's new idea.** Mend it, don't throw it away: every gadget on the shelf is an old one made new. NK paints a new sign over the old one: **GADGET$HUB**.
+
+### Room 3: the sound hub
+
+**What happens.** Mrs. Finch knows where the light switch is without looking. Bolt notices. Her voice on the tape recorder says, "Well done," and she says it at the same moment. She sits down and tells them: this was her house, and she built Bolt.
+
+**The ghost.** Footsteps in the wall: a wind-up drummer toy walking in circles.
+
+**Merge goal.** bell → drum → piano, and button → microphone → speaker. Orders have four words: "A loud drum, please."
+
+**English and Hindi.** drum ढोल, piano पियानो, button बटन, microphone माइक, speaker स्पीकर, loud तेज़, quiet धीमा.
+
+**The clue. Page 2** is inside the piano. Her radio now plays Harold's favourite tune, but its back is locked. NK tries the gold key in the door instead, and it does not fit. Bolt remembers: **"Harold sang here every evening."**
+
+**NK's new idea.** The old radios play stories in English and Hindi for the whole street.
+
+### Room 4: the light hub
+
+**What happens.** The upstairs window from the opening. The room is completely dark, and Bolt says he is not scared, from behind NK. As each lamp comes on, a painted wall appears: the mansion on its busiest day, with Rose, Harold, Bolt and a very small girl.
+
+**The ghost.** The blinking light seen from the road: a desk lamp saying hello in dots and dashes.
+
+**Merge goal.** candle → torch → lantern, and bulb → star → moon. Orders have six words: "Can I have a red lantern?"
+
+**English and Hindi.** candle मोमबत्ती, torch टॉर्च, lantern लालटेन, star तारा, moon चाँद, red लाल, blue नीला, green हरा, yellow पीला.
+
+**The clue. Page 3** is behind the painted moon. Bolt remembers: **"There was a storm. All the lights went out."**
+
+**NK's new idea.** Lamps that charge in the sun by day and light the road at night. People stop crossing to the other side.
+
+### Room 5: the phone hub (Tara arrives)
+
+**What happens.** Every phone rings at once. NK picks one up, and a girl says, "Stop calling me! Who is Bolt?" She is standing at the front door with the old phone in her hand. Tara has followed the signal **[Naveen: she comes later]**. She has dreamed of a white robot all her life and thought she had made him up. Mrs. Finch drops her basket.
+
+**Tara's link to the family. Proposed: she is Mrs. Finch's granddaughter,** and the small girl on the painted wall. She was five when the gate closed. Her family moved away, and it hurt Mrs. Finch too much to speak about the mansion. The phone was a present from Harold. *If Naveen prefers no family link, Tara bought the old phone at a market and the small girl is a visitor.*
+
+**The ghost.** The ringing: the phones were calling Tara because hers was the only one that still answered.
+
+**Merge goal.** letter → telephone → phone, and photo → camera → television. Orders have six words: "Can I have three phones, please?"
+
+**English and Hindi.** letter चिट्ठी, telephone टेलीफ़ोन, photo फ़ोटो, camera कैमरा, television टीवी, and the numbers one to five: एक, दो, तीन, चार, पाँच.
+
+**The clue. Page 4** is in an old letter from Grabb & Co.: "Sell us the Heart." Bolt remembers: **"Some men wanted to take it. She said no."**
+
+**NK's new idea.** A video wall, so people far away can show a broken thing and learn how to mend it.
+
+### Room 6: the computer hub
+
+**What happens.** Tara takes the lead, because she is the best at computers. The old computer asks for a password. Everybody guesses, and Bolt tries "password". Mrs. Finch says it quietly: it is Tara's name.
+
+**The ghost.** A keyboard typing by itself: a robot mouse running over the keys.
+
+**Merge goal.** mouse → keyboard → computer, and paper → printer → book. Orders have nine words: "Put the small book next to the big printer."
+
+**English and Hindi.** mouse माउस, keyboard कीबोर्ड, computer कंप्यूटर, paper काग़ज़, printer प्रिंटर, book किताब, big बड़ा, small छोटा, next to के पास.
+
+**The clue.** The computer prints **page 5** and Harold's last note: "Six pages. Bolt knows five. Rose has the sixth." Mrs. Finch says she has nothing. Bolt remembers: **"Harold hid the pages. He was not afraid."**
+
+**NK's new idea.** A free class where children teach their grandparents to use a computer.
+
+### Room 7: the robot workshop
+
+**What happens.** This is where Bolt was made. His first drawing is on the wall, signed by Rose and by a five-year-old who gave him his smile. They have five pages, and the Heart needs six. NK, out of ideas, spins the gold key on the table. It rolls to a stop beside Mrs. Finch's basket. The key fits **the back of the radio**. Inside is page 6, and Harold's voice: "Rose, I knew you would mend it one day. Now open the gate."
+
+**The ghost.** A knocking cupboard: Pip, a small robot dog who only wanted to be let out. Pip becomes the child's first pet.
+
+**Merge goal.** wheel → motor → car, and spring → leg → robot dog. Orders use action words: "Please help the robot pick up the small box."
+
+**English and Hindi.** wheel पहिया, motor मोटर, car कार, spring स्प्रिंग, leg पैर, dog कुत्ता, open खोलो, push धक्का दो, pick up उठाओ.
+
+**The clue.** Bolt's memory is whole: **"She made me to help people."** The kind hands were hers.
+
+**NK's new idea.** A robot that helps anyone mend things, built from Rose's plans.
+
+### Ending: the Heart and the grand opening
+
+All six pages go into the Heart. The mansion lights up one room at a time, the way the child designed it. Mrs. Finch gives the plans away to everyone, as she always wanted. The people from the road come in through the gate, and the boy from the opening asks, "Is it still haunted?" Every gadget says hello at once. Over the door the big sign lights up: **GADGET$HUB**.
+
+**Last playable part.** One friendly order from each visitor, using words from every room.
+
+**More hubs later [Naveen: more hubs inside].** Two doors stay locked, ready for parts of today's game: the **garage** (Transport World) and the **games room** (PlayerHub).
+
+### Pictures each room needs
+
+All in the 2D cartoon style of the approved showroom scene. "Have" means Naveen has already made it.
+
+| Room | New pictures | Have |
+|---|---|---|
+| Opening | See the list below | |
+| 1. Entrance hall | See the list below | `gadgets-1` (battery), `bolt-hello` |
+| 2. Showroom | dusty showroom with a blank sign, alarm clock | `background`, `gadgets-1`, `gadgets-2`, `naveen-apron`, `finch-wait` |
+| 3. Sound hub | room dusty and restored, 5 new gadgets, drummer toy, Harold and Rose memory | bell |
+| 4. Light hub | room dark and restored, 5 new gadgets, painted wall, storm memory | bulb from the opening set |
+| 5. Phone hub | room dusty and restored, 5 new gadgets, Tara surprised at the door, old letter | `tara-hello`, phone |
+| 6. Computer hub | room dusty and restored, 6 new gadgets, robot mouse, Harold's note | |
+| 7. Robot workshop | room dusty and restored, 6 new gadgets, Pip, radio with its back open, Bolt's first drawing | radio, key |
+| Ending | the Heart, mansion lit up with the crowd | all characters |
+
+### New pictures for the opening
+
+These cover everything from the road to Bolt waking up, in the order to make them.
+
+| # | Name | What it shows | Kind |
+|---|---|---|---|
+| 1 | `nk-coat-back` | NK walking, seen from behind, in the blue coat | Character |
+| 2 | `road` | A friendly town road with a tall hedge, and the mansion roof far away | Background |
+| 3 | `gate-closed` | The big rusty gate, with the dark mansion behind it and one lit window | Background |
+| 4 | `hall-dusty` | The dark entrance hall: covered furniture, old gadgets, family pictures, a workbench with a tape recorder | Background |
+| 5 | `bolt-off` | Bolt sitting on the floor, switched off: no light in the face, eyes and hands missing | Character |
+| 6 | `gadgets-bolt` | wire, screw, robot hand, bulb, blue robot eye | Gadget sheet |
+| 7 | `nk-coat-front` | NK in the blue coat, facing us, curious | Character |
+| 8 | `road-people` | Four people walking, one of them a small boy pointing | Character sheet |
+| 9 | `ghost-vacuum` | A vacuum cleaner under a white bed sheet, looking silly | Character |
+| 10 | `memory-1` | An old photo: two kind hands holding a screwdriver, no face | Clue picture |
+| 11 | `tara-phone` | A dark bedroom, a girl's hand reaching for a glowing old phone, no face | Clue picture |
+| 12 | `hall-restored` | The same hall, clean, warm and bright | Background |
+
+Pictures 1 to 6 are enough for a first playable opening. The battery and awake Bolt already exist. "Blue coat" is taken to mean the navy blazer from Naveen's own pictures, unless Naveen wants a longer coat.
 
 ## How the English grows
 
-| Chapter | Example order | New skill |
-|---|---|---|
-| 1 | "Lamp, please." (2 words) | Names of things |
-| 2 | "A red lamp, please." (4) | Colours |
-| 3 | "Can I have two lamps, please?" (6) | Numbers and plurals |
-| 4 | "I'd like the small lamp next to the phone." (9) | Size and place |
+| Rooms | Length of an order | Example | New skill |
+|---|---|---|---|
+| 1 and 2 | 2 to 4 words | "Lamp, please." | Names of things |
+| 3 | 4 words | "A loud drum, please." | Loud and quiet |
+| 4 | 6 words | "Can I have a red lantern?" | Colours |
+| 5 | 6 words | "Can I have three phones, please?" | Numbers and plurals |
+| 6 and 7 | 9 words | "Put the small book next to the big printer." | Size, place and actions |
 
 - The child hears the order first. Tapping any item says its name.
 - A wrong item costs nothing. The first miss repeats the order slowly, the second shows the written words, and the third shows the picture with the Hindi word.
@@ -64,52 +253,23 @@ Every night, a light comes on inside the closed gallery. Bolt says he saw nothin
 
 ## English plus Hindi
 
-Naveen chose English plus Hindi. This plan reads that as: children learn English, and Hindi helps when they are stuck. A Hindi button says and shows the word or sentence, and costs nothing. A Hindi speaker should check every line before release.
-
-| English | Hindi | English | Hindi |
-|---|---|---|---|
-| battery | बैटरी | headphones | हेडफ़ोन |
-| lamp | लैंप | phone | फ़ोन |
-| robot | रोबोट | tablet | टैबलेट |
-| bell | घंटी | laptop | लैपटॉप |
-| radio | रेडियो | key | चाबी |
-
-Most of these sound almost the same in both languages, which gives beginners easy early wins.
-
-## Step 1: one customer, ten words
-
-**1a. Empty Unity project** on Naveen's Mac, set up for iPhone.
-
-**1b. The look.** One small showroom scene with Tara, Bolt and the first customer, Mrs. Finch. Nothing else is built until Naveen likes it. The [first drawing](garden-look-1.png) was not liked and showed a garden, so it is not a target.
-
-**1c. The first playable order,** about three minutes long:
-
-- battery + battery = lamp, lamp + lamp = robot
-- bell + bell = radio, radio + radio = headphones
-- phone + phone = tablet, tablet + tablet = laptop
-
-1. Mrs. Finch enters the closed gallery and says "Lamp, please."
-2. The child taps a parts box to put items on a board 5 squares wide and 4 high, then drags matching items together.
-3. The child drags the finished item to Mrs. Finch. She repeats the word: "A lamp! Thank you!"
-4. She asks for a radio, then a laptop.
-5. Something shines under the boxes. It is the **key**, the tenth word and the first clue. Bolt says, "Whose key is this?"
-
-It is finished when the three orders work by touch, a full board never traps the child (any item can go back into the parts box), any order can be heard again, and the merge and order rules have automatic tests. Coins, saving, more customers and music come later.
+Naveen chose English plus Hindi. This plan reads that as: children learn English, and Hindi helps when they are stuck. A Hindi button says and shows the word or sentence, and costs nothing. Each room above lists its words with the Hindi. A Hindi speaker should check every line before release.
 
 ## All the steps
 
-One step at a time. Each ends with something Naveen can try.
+One step at a time. Naveen sees the steps before anything is built, and tries each result.
 
-- [x] **0. Plan:** this file
-- [ ] **1a. Empty Unity project**
-- [ ] **1b. The look:** one showroom scene for Naveen to approve
-- [ ] **1c. First playable:** one customer, ten words, the first clue
-- [ ] **2. Rewards and saving:** orders pay coins and stars, and progress is remembered
-- [ ] **3. The full mystery:** six repairs with three designs each, six clues, a clue book, and Pip as a pet
-- [ ] **4. Chapters 2 to 4:** colours, numbers, places, and missed words coming back
-- [ ] **5. Sound:** better recorded voices, plus quiet music that drops when someone speaks
-- [ ] **6. The rest of GadgetsHub:** match-3 levels, other showrooms, collections, Transport World and PlayerHub, one at a time and only the parts Naveen still wants
-- [ ] **7. App Store:** TestFlight, store page, age rating, privacy answers and submission
+- [x] **0. Plan and empty Unity project**
+- [x] **1. First playable order:** three orders, merging, Hindi help and the key, in 3D
+- [ ] **2. The story:** Naveen approves or changes the mansion story
+- [ ] **3. Change to 2D:** put the 2D showroom, characters and gadgets into the game (this becomes room 2)
+- [ ] **4. Opening and room 1:** the road, the gate, the dusty hall, and three levels to wake Bolt
+- [ ] **5. Join them up:** rewards, saving, Mrs. Finch's arrival and the clue book
+- [ ] **6. Rooms 3 to 7:** one room at a time, each playable before the next is drawn
+- [ ] **7. The ending:** the Heart and the grand opening
+- [ ] **8. Sound:** natural recorded voices, plus quiet music that drops when someone speaks
+- [ ] **9. App Store:** TestFlight, store page, age rating, privacy answers and submission
+- [ ] **Later:** match-3 levels, the garage and the games room, only the parts Naveen still wants
 
 ## App Store only
 
@@ -125,11 +285,11 @@ Xcode 26 or later is needed to put the game on an iPhone ([Unity requirements](h
 
 ## Technical notes
 
-- Unity 6.7 LTS, Universal Render Pipeline, 3D, with a fixed camera held sideways.
+- Unity 6.7 LTS, with 2D cartoon pictures and the phone held sideways.
 - Keep merge and order rules in plain C#, separate from scenes, so they can be tested without running the game.
 - Keep words, orders and story lines as data, with English and Hindi tables.
 - Hindi letters join and change shape. Check early that Unity shows words such as घंटी and हेडफ़ोन correctly with the chosen font.
-- Use recorded voice files from step 1c, so they work offline and sound the same on every phone. Voices need their own on/off setting.
+- Use recorded voice files, so they work offline and sound the same on every phone. Voices need their own on/off setting.
 - This repository is public, so bought assets must not be committed to it.
 
 ## Decisions
@@ -142,10 +302,14 @@ Xcode 26 or later is needed to put the game on an iPhone ([Unity requirements](h
 | 2026-12-22 | English plus Hindi | Naveen |
 | 2026-12-22 | Rebuild in Unity, and work on the look directly there | Naveen |
 | 2026-12-22 | The game is GadgetsHub, not a garden | Naveen |
-| 2026-12-22 | Age 6 to 9, the story, the ten words, and Hindi as the help language | Proposed by Claude, not yet confirmed |
+| 2026-12-22 | The whole game is a 2D cartoon in the style of Naveen's pictures | Naveen |
+| 2026-12-22 | The characters are NK, Tara, Bolt and Mrs. Finch, and the sign reads GADGET$HUB | Naveen |
+| 2026-12-22 | The story starts with NK finding a closed mansion and Bolt switched off | Naveen |
+| 2026-12-22 | Age 6 to 9, Hindi as the help language, and all story details not marked [Naveen] | Proposed by Claude, not yet confirmed |
 
 ## Progress log
 
 - **2026-12-22:** Read the web game's code (it builds and its 94 tests pass), studied the 14 reference screenshots, and wrote this plan.
 - **2026-12-22:** Made one garden drawing. Naveen did not like it.
 - **2026-12-22:** Moved the setting from a garden back to GadgetsHub's own showroom, after Naveen's correction.
+- **2026-12-22:** Replaced "The Light at Midnight" with Naveen's mansion story, written room by room.
