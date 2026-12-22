@@ -742,7 +742,7 @@ The level numbers 1 to 14 used in the chapters are **story numbers**. The number
 
 **Made:** `bolt-pieces`.
 
-**First, the nine that build the game:** `gadgets-bolt`, `nk-walk-back` (video), `nk-side`, `nk-walk-side` (video), `nk-faces`, `road-people`, `town`, `town-vehicles`, `clouds`.
+**First, the nine that build the game:** `nk-walk-back` (video), `gadgets-bolt`, `nk-side`, `nk-walk-side` (video), `nk-faces`, `road-people`, `town`, `town-vehicles`, `clouds`.
 
 **Then five that make the story better,** back in the plan now that there is no hurry: `family-photo`, `old-pictures-1` (with the empty frame), `hall-restored`, `memory-1`, `tara-signal`.
 
