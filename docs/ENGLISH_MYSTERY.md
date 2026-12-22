@@ -97,8 +97,8 @@ Harold was old and unwell, and he passed away that winter before he could explai
 
 **Mrs. Finch's four secrets,** in the order the child learns them:
 
-1. The voice in the gate lock and on the old tape recorder is hers.
-2. The mansion is hers, and she built Bolt.
+1. The mansion was her home, and Lucy is her daughter (room 3).
+2. The voice in the gate lock and on the old tape recorder is hers, and she built Bolt (room 4).
 3. She has come to the gate every week for ten years, with Harold's broken radio in her basket.
 4. The last piece of the photo was inside that radio all the time. She has been carrying the answer herself.
 
@@ -262,21 +262,27 @@ A wrong tap gives the little earthquake, and something small and funny happens w
 
 ### Room 2: the showroom (levels 5 to 9)
 
-**What happens.** Bolt leads NK to a big room full of empty shelves. An old lady in a straw hat is at the door with a broken radio in her basket **[Naveen: she arrives a few stages in]**. She says only, "Are you any good at mending things?" and tests them with three orders. Bolt stares at her. "Have we met?" She looks away.
+Chapter 2, written in full under **Chapter 2: The Lady with the Radio**. In short: a whispering shelf turns out to be an old alarm clock. An old lady in a straw hat arrives with a broken radio in her basket **[Naveen: she arrives a few stages in]**, tests NK, and seems to know the house. The showroom opens again as **GADGET$HUB**.
 
-**The ghost.** Whispering behind the shelf. It is a talking alarm clock that has been saying "Wake up, Bolt" for ten years.
+**Merge goal.** This is the part already playable in Unity: battery → lamp → robot, bell → radio → headphones, phone → tablet → laptop. Orders have two to four words.
 
-**Merge goal.** This is the part already playable in Unity: battery → lamp → robot, bell → radio → headphones, phone → tablet → laptop. Orders have two words: "Lamp, please."
+**The clue.** On the top shelf is the **gold key**, and behind it is **photo piece 1**: a front door, and somebody's shoes. Bolt remembers: **"Many people came here. They were happy."**
 
-**English and Hindi.** lamp लैंप, robot रोबोट, bell घंटी, radio रेडियो, headphones हेडफ़ोन, phone फ़ोन, tablet टैबलेट, laptop लैपटॉप, key चाबी.
+**NK's new idea.** A scanner that looks at a broken gadget and shows how to mend it, so nothing is thrown away.
 
-**The clue.** Under the boxes is the **gold key**, and behind the shelf is **photo piece 1**: a front door, and somebody's shoes. Bolt remembers: **"Many people came here. They were happy."**
+### Room 3: the phone hub, Tara arrives (levels 10 to 14)
 
-**NK's new idea.** A scanner that looks at a broken gadget and shows how to mend it, so nothing is thrown away. NK paints a new sign over the old one: **GADGET$HUB**.
+Chapter 3, written in full under **Chapter 3: The Girl Who Followed the Signal**. In short: every phone rings, because Tara's lunch-box receiver is calling them. Tara climbs in through the side wall after Chicky, and brings Bolt's missing memory chip **[Naveen: she comes later]**. Mrs. Finch tells them that this was her home.
 
-### Room 3: the sound hub
+**Merge goal.** letter → telephone → phone, and photo → camera → television, with the numbers one to five.
 
-**What happens.** Mrs. Finch knows where the light switch is without looking. Bolt notices. Her voice on the tape recorder says, "Well done," and she says it at the same moment. She sits down and tells them: this was her house, and she built Bolt.
+**The clue. Photo piece 2** is inside an old letter from Grabb & Co. that says "Sell us the Heart." It shows a girl with a telephone: her daughter, Lucy. Bolt remembers a man's hand and a voice: **"Keep this safe, Bolt."**
+
+**NK's new idea.** A phone that translates between English and Hindi, so all the neighbours can talk to each other.
+
+### Room 4: the sound hub
+
+**What happens.** The voice on the old tape recorder says, "Well done," and Mrs. Finch says it at the same moment. Everyone turns round. She was the voice in the lock too, and she tells them the rest: she built Bolt.
 
 **The ghost.** Footsteps in the wall: a wind-up drummer toy walking in circles.
 
@@ -284,37 +290,23 @@ A wrong tap gives the little earthquake, and something small and funny happens w
 
 **English and Hindi.** drum ढोल, piano पियानो, button बटन, microphone माइक, speaker स्पीकर, loud तेज़, quiet धीमा.
 
-**The clue. Photo piece 2** is inside the piano: a smiling man singing. "That is my Harold," says Mrs. Finch. Her radio now plays Harold's favourite tune, but its back is locked. NK tries the gold key in the door instead, and it does not fit. Bolt remembers: **"Harold sang here every evening."**
+**The clue. Photo piece 3** is inside the piano: a smiling man singing. "That is my Harold," says Mrs. Finch. Her radio now plays Harold's favourite tune, but its back is locked. NK tries the gold key in the door instead, and it does not fit. Bolt remembers: **"Harold sang here every evening."**
 
 **NK's new idea.** A radio that reads stories aloud in English or Hindi for the whole street.
 
-### Room 4: the light hub
+### Room 5: the light hub
 
-**What happens.** The upstairs window from the opening. The room is completely dark, and Bolt says he is not scared, from behind NK. As each lamp comes on, a painted wall appears: the mansion on its busiest day, with Rose, Harold, Bolt and a crowd of children going through a door. NK counts the doors in the house. That door is not there any more.
+**What happens.** An upstairs room that is completely dark, and Bolt says he is not scared, from behind NK. As each lamp comes on, a painted wall appears: the mansion on its busiest day, with Rose, Harold, Bolt and a crowd of children going through a door. NK counts the doors in the house. That door is not there any more.
 
-**The ghost.** The blinking light seen from the road: a desk lamp saying hello in dots and dashes.
+**The ghost.** A giant shadow walking along the wall: a tiny toy lighthouse that turns round and round.
 
 **Merge goal.** candle → torch → lantern, and bulb → star → moon. Orders have six words: "Can I have a red lantern?"
 
 **English and Hindi.** candle मोमबत्ती, torch टॉर्च, lantern लालटेन, star तारा, moon चाँद, red लाल, blue नीला, green हरा, yellow पीला.
 
-**The clue. Photo piece 3** is behind the painted moon: a boy with a lantern. Her son, Oliver. Bolt remembers: **"There was a storm. All the lights went out."**
+**The clue. Photo piece 4** is behind the painted moon: a boy with a lantern. Her son, Oliver. Bolt remembers: **"There was a storm. Some men came to the gate. She said no."**
 
 **NK's new idea.** Street lamps that charge in the sun and learn when people walk home. People stop crossing to the other side.
-
-### Room 5: the phone hub (Tara arrives)
-
-**What happens.** Every phone rings at once. NK picks one up, and a girl says, "Finally! I have been calling you for days." She is standing at the front door with her lunch-box receiver, and Chicky the cat is asleep in her school bag. Tara has followed the signal **[Naveen: she comes later]**. Within a minute she has opened Bolt's back panel, fixed his squeaky arm and asked eleven questions. Mrs. Finch watches her and smiles for the first time: Tara is just like she was at that age.
-
-**The ghost.** The ringing: Tara's home-made machine was answering Bolt's signal, and it called every phone in the house.
-
-**Merge goal.** letter → telephone → phone, and photo → camera → television. Orders have six words: "Can I have three phones, please?"
-
-**English and Hindi.** letter चिट्ठी, telephone टेलीफ़ोन, photo फ़ोटो, camera कैमरा, television टीवी, and the numbers one to five: एक, दो, तीन, चार, पाँच.
-
-**The clue. Photo piece 4** is inside an old letter from Grabb & Co. that says "Sell us the Heart." It shows a girl with a telephone: her daughter, Lucy. NK says, "My family is far away too. Call them." Mrs. Finch picks up the phone for the first time in ten years. Bolt remembers: **"Some men wanted to take it. She said no."**
-
-**NK's new idea.** A phone that translates between English and Hindi, so all the neighbours can talk to each other.
 
 ### Room 6: the hidden classroom, the computer and AI hub
 
@@ -366,9 +358,9 @@ Naveen's idea: in the mansion, NK finds old pictures of Mrs. Finch's husband and
 |---|---|---|---|
 | Corner | 1. Hall | The words "Our family" on the empty frame | Whose family? |
 | 1 | 2. Showroom | The mansion's front door and somebody's shoes | Who lived here? |
-| 2 | 3. Sound | Harold, singing | Where is he now? |
-| 3 | 4. Light | A boy with a lantern | Who is the boy? |
-| 4 | 5. Phones | A girl with a telephone | Where did the children go? |
+| 2 | 3. Phones | A girl with a telephone: Lucy | Who tore the photo? |
+| 3 | 4. Sound | Harold, singing | Where is he now? |
+| 4 | 5. Light | A boy with a lantern: Oliver | Will he come home too? |
 | 5 | 6. Classroom | Bolt, brand new | Who is missing from the middle? |
 | 6 | 7. Workshop | Mrs. Finch, laughing | None. The photo is whole. |
 
@@ -446,10 +438,10 @@ All in the 2D cartoon style of the approved showroom scene. "Have" means Naveen 
 |---|---|---|
 | Opening | See the list below | |
 | 1. Entrance hall | See the list below | `gadgets-1` (battery), `bolt-hello` |
-| 2. Showroom | dusty showroom with a blank sign, alarm clock | `background`, `gadgets-1`, `gadgets-2`, `naveen-apron`, `finch-wait` |
-| 3. Sound hub | room dusty and restored, 5 new gadgets, drummer toy, happy memory of Harold and Rose | bell |
-| 4. Light hub | room dark and restored, 5 new gadgets, painted wall with the lost door, storm memory | bulb from the opening set |
-| 5. Phone hub | room dusty and restored, 5 new gadgets, `tara-school` (uniform, school bag, lunch-box receiver), Chicky, old letter | `tara-hello`, phone |
+| 2. Showroom | See **Pictures for chapters 2 and 3** | `background`, `gadgets-1`, `gadgets-2`, `naveen-apron`, `finch-wait` |
+| 3. Phone hub | See **Pictures for chapters 2 and 3** | `tara-hello`, phone |
+| 4. Sound hub | room dusty and restored, 5 new gadgets, drummer toy, happy memory of Harold and Rose | bell |
+| 5. Light hub | room dark and restored, 5 new gadgets, painted wall with the lost door, storm memory | bulb from the opening set |
 | 6. Hidden classroom | turning bookcase, room dusty and restored, 6 new gadgets, robot mouse, Harold's note, Manav, Mahi | `tara-hello` |
 | Daily loop | Tara's bedroom, classroom, school gate, market, Bolt in uniform, teacher, about 8 school things | all characters |
 | 7. Robot workshop | room dusty and restored, 6 new gadgets, Pip, radio with its back open, Bolt's first drawing | radio, key |
@@ -607,9 +599,9 @@ Stars are for hints. Coins are for repairing and decorating. Asking for Hindi or
 | Rooms | Length of an order | Example | New skill |
 |---|---|---|---|
 | Gate, 1 and 2 | 2 to 4 words | "Lamp, please." | Names of things |
-| 3 | 4 words | "A loud drum, please." | Loud and quiet |
-| 4 | 6 words | "Can I have a red lantern?" | Colours |
-| 5 | 6 words | "Can I have three phones, please?" | Numbers and plurals |
+| 3 | 3 to 4 words | "Three phones, please." | Numbers and plurals |
+| 4 | 4 words | "A loud drum, please." | Loud and quiet |
+| 5 | 6 words | "Can I have a red lantern?" | Colours |
 | 6 and 7 | 9 words | "Put the small book next to the big printer." | Size, place and actions |
 
 - The child hears the order first. Tapping any item says its name.
@@ -634,7 +626,7 @@ One step at a time. Naveen sees the steps before anything is built, and tries ea
 - [ ] **4. Opening and room 1:** the road, the dusty hall, and three levels to wake Bolt
 - [ ] **5. Join them up:** rewards, saving, Mrs. Finch's arrival and the clue book
 - [ ] **6. Rooms 3 to 7:** one room at a time, each playable before the next is drawn
-- [ ] **7. The daily loop:** morning, school, mansion and evening, with the light changing through the day, built once Tara has joined in room 5
+- [ ] **7. The daily loop:** morning, school, mansion and evening, with the light changing through the day, built after the first release
 - [ ] **8. The ending:** the Heart and the grand opening
 - [ ] **9. Sound:** natural recorded voices, plus quiet music that drops when someone speaks
 - [ ] **10. App Store:** TestFlight, store page, age rating, privacy answers and submission
@@ -642,7 +634,7 @@ One step at a time. Naveen sees the steps before anything is built, and tries ea
 
 ## The first release: chapters 1 to 3
 
-Naveen decided on 2026-12-22: **no hurry**. We build a few chapters that follow Apple's rules, and sort out the Apple membership when it is time **[Naveen]**. This replaces the earlier New Year aim. Which chapters go in is proposed and waits for Naveen's yes.
+Naveen decided on 2026-12-22: **no hurry**. We build a few chapters that follow Apple's rules, and sort out the Apple membership when it is time **[Naveen]**. This replaces the earlier New Year aim. **Naveen said yes to these three chapters and the steps** on the same day.
 
 | Chapter | What it has | Mystery solved | New question at the end |
 |---|---|---|---|
@@ -652,19 +644,7 @@ Naveen decided on 2026-12-22: **no hurry**. We build a few chapters that follow 
 
 Together that is about 40 to 60 minutes of story, plus the mending table. Rooms with sound, light, computers and robots, the school days, and Mahi and Manav come as later chapters.
 
-**Chapter 2** is room 2 as written above. Its merging board already works in Unity, and most of its pictures exist. *Proposed ending:* NK lights the new sign, **GADGET$HUB**, and the first neighbours come in with broken gadgets. Mrs. Finch says goodbye at the door. Without looking, she puts her hand on a hidden light switch and turns off the lamp. NK and Bolt look at each other: how did she know where it was? Outside the window, a cat's tail goes past. Beep, beep.
-
-**Chapter 3** moves the phone room up, from fifth to third, so that Tara arrives sooner. The sound and light rooms follow it.
-
-- *How Tara gets in (proposed, from an idea Naveen began on a call, not confirmed):* Chicky slips through a gap in the side wall, and Tara climbs in after her. In the grass she finds a big computer chip. It is **Bolt's missing memory chip**. That is why he remembers so little.
-- The phones all ring, because her lunch-box receiver is calling them. She fixes Bolt's squeaky arm and puts the chip in, and one clear memory comes back: a man's hand gives him a torn piece of a photo, and a warm voice says, "Keep this safe, Bolt." We do not see who it is.
-- Orders stay short: "Three phones, please." "I need two cameras." The numbers one to five come here.
-- The photo piece in this room is the girl with a telephone. "That is my Lucy," says Mrs. Finch. So now we know: this was her house.
-- *Ending:* NK says, "My family is far away too. Call her." Mrs. Finch dials. It rings and rings, and nobody answers. She puts on her hat to go home. Then one old phone rings. She picks it up. "Hello?" says a woman's voice. "...Mum?"
-
-The four question words from the opening come back at the end: who, what, where and why. Three are answered. "Why" is the next chapters.
-
-If Naveen says yes, the photo pieces, order lengths and room numbers in the story above are updated to match.
+Chapters 2 and 3 are written in full below, after the steps. Tara gets in through the side wall after Chicky, from an idea Naveen began on a call.
 
 ### How chapter 1 ends
 
@@ -700,11 +680,11 @@ There is no "coming soon" button, no empty room and no word like "demo" or "beta
 
 - **Still not needed:** `street-side`, because the side walk happens in `town`.
 - **Shared to save work:** the vacuum cleaner ghost is on the `gadgets-bolt` sheet, and the app icon is made from `bolt-hello`.
-- Prompts for chapters 2 and 3 are written when Naveen has said yes to them and chapter 1 is on the phone.
+- Prompts for chapters 2 and 3 are written when chapter 1 is on the phone.
 
 ### Steps
 
-Each step ends with Naveen trying it on the iPhone. Nothing in chapters 2 and 3 is built before Naveen has said yes to it.
+Each step ends with Naveen trying it on the iPhone. Naveen reads the full chapters 2 and 3 before they are built.
 
 1. **Finish chapter 1:** the opening, waking Bolt, the ending and the mending table
 2. **Try it with a child,** and change what is confusing or boring
@@ -772,6 +752,135 @@ This is a reading of the public terms, not legal advice.
 - **Description:** "Who turned on the light in the old house? Help NK open the gate, find a robot in pieces and wake him up. Listen to real English sentences, tap, drag and merge gadgets, and solve the first mystery. Hindi help is always one tap away. No ads. No purchases. Works offline."
 - The sign in the game stays **GADGET$HUB**. The store name uses plain letters, so people can find it by typing.
 
+## Chapter 2: The Lady with the Radio (levels 5 to 9)
+
+Naveen said yes to chapters 1 to 3 on 2026-12-22. The lines, levels and pictures below are proposed. It takes about 15 to 20 minutes. NK wears the apron from here on.
+
+**It is about one question:** who is this old lady, and how does she know this house so well? The child notices four small things before anyone says them aloud. Each becomes a clue card.
+
+| Level | What happens | Orders | Merge |
+|---|---|---|---|
+| **5. The whispering shelf** | Bolt opens a big door. It is dark, and something whispers: "Wake up, Bolt." The child listens and taps where the sound comes from. It is an alarm clock that has been calling him for ten years. | Bolt: "Lamp, please." | battery + battery = lamp |
+| **6. Three small tests** | An old lady in a straw hat stands at the door with a broken radio in her basket. She gives NK three tests. | "Lamp, please." "Radio, please." "Laptop, please." | battery → lamp, bell → radio, phone → tablet → laptop |
+| **7. Too quiet** | She wants to hear if NK works carefully, so she listens. Bolt keeps looking at her. | "Headphones, please." "Radio, please." | bell → radio → headphones |
+| **8. The top shelf** | Bolt cannot reach the top shelf, so the child mends a little robot that can. It throws down dust, a feather duster (Bolt screams) and **the gold key**. Behind the shelf is **photo piece 1**. | "Robot, please." "I need two lamps." | battery → lamp → robot |
+| **9. Open again** | NK paints the new sign. The people from the road come in with broken things: the flower seller, the old man, the woman in the yellow coat. | "A laptop, please." "I need headphones." "I need a robot." | all three chains |
+
+### The four small things
+
+| Level | What the child sees | Clue card |
+|---|---|---|
+| 6 | She steps over the one floorboard that squeaks. NK steps on it: squeak! | She knows the floor. |
+| 7 | She hums the same three notes that the gate lock played. | She knows the tune. |
+| 8 | She says, "Third shelf, on the left," before anyone has looked. | She knows the shelves. |
+| 9 | At the door, without looking, she puts her hand on a hidden switch and turns off the lamp. | She knows the light. |
+
+### What they say
+
+| When | Who | English | Hindi help | The child |
+|---|---|---|---|---|
+| 5 | Shelf | "Wake up, Bolt. Wake up, Bolt." | उठो, बोल्ट। उठो, बोल्ट। | Taps the place the voice comes from |
+| 5 | Bolt | "I am awake! Good clock. Bad timing." | मैं जाग गया! अच्छी घड़ी। ग़लत समय। | |
+| 6 | Mrs. Finch | "Are you good at mending things?" | क्या आप चीज़ें ठीक करने में अच्छे हैं? | Chooses: **"Yes, I am!"** हाँ, हूँ! or **"I am still learning."** मैं अभी सीख रहा हूँ। |
+| 6 | Mrs. Finch | "Good. Show me." or "The best answer. Show me." | अच्छा। मुझे दिखाइए। / सबसे अच्छा जवाब। मुझे दिखाइए। | |
+| 6 | Bolt | "Have we met?" | क्या हम पहले मिले हैं? | |
+| 6 | Mrs. Finch | "I don't think so, dear." She looks away. | मुझे नहीं लगता, बेटा। | |
+| 7 | NK | "Can I mend your radio?" | क्या मैं आपका रेडियो ठीक करूँ? | |
+| 7 | Mrs. Finch | "Not this one. Not yet." | यह नहीं। अभी नहीं। | Taps the radio: it has a tiny keyhole at the back |
+| 8 | NK | "A key! What does it open?" | एक चाबी! इससे क्या खुलता है? | Tries it in three doors. It fits none of them. |
+| 8 | NK | "Who lived here?" | यहाँ कौन रहता था? | Drags the photo piece into the big frame in the hall |
+| 9 | Old man | "It is really open!" | यह सच में खुल गया! | Gives each visitor the mended gadget |
+| 9 | Mrs. Finch | "Good night, NK. Good night... Bolt." | शुभ रात्रि, NK। शुभ रात्रि... बोल्ट। | |
+| 9 | Bolt | "I never told her my name." | मैंने उन्हें अपना नाम कभी नहीं बताया। | |
+
+**A hint the child can enjoy:** her voice is the voice from the gate lock and the tape recorder. Nobody in the game says so yet. A child who notices is right.
+
+**The wall picture.** The child wipes the dust from a long queue of people with broken gadgets. One carries a lunch-box radio. This matters in chapter 3.
+
+**The room changes.** After each level the child mends one part of the showroom, and picks one of three colours: shelves, lamps, rug, counter, and last the sign **GADGET$HUB**. It is one picture, coloured in Unity, so no extra pictures are needed.
+
+**NK's new idea.** A scanner that looks at a broken gadget and shows how to mend it.
+
+**The end of chapter 2.** The sign lights up, and the whole road can see it. Mrs. Finch says good night. After Bolt's last line, a cat's tail goes past the window. Beep, beep.
+
+**Words:** lamp लैंप, robot रोबोट, bell घंटी, radio रेडियो, headphones हेडफ़ोन, phone फ़ोन, tablet टैबलेट, laptop लैपटॉप, clock घड़ी, shelf अलमारी, sign बोर्ड, "I need..." मुझे ... चाहिए।
+
+## Chapter 3: The Girl Who Followed the Signal (levels 10 to 14)
+
+About 15 to 20 minutes. It is faster and funnier than chapter 2, until the quiet ending.
+
+| Level | What happens | Orders | Merge |
+|---|---|---|---|
+| **10. Every phone rings** | Bolt finds a room full of telephones, and they all ring at once. The child listens for the real one among many. | "Telephone, please." "Two telephones, please." | letter → telephone |
+| **11. Who is in the garden?** | A cat walks in, sits on Bolt's head and falls asleep. From the side wall comes a voice: "Chicky! Chicky!" A girl climbs through the gap after her cat, with leaves in her hair and a big computer chip in her hand. | "One camera, please." "Three phones, please." | photo → camera, letter → telephone → phone |
+| **12. Eleven questions** | Tara talks very fast. She has opened Bolt's back panel before NK can say hello. She mends his squeaky arm, and now his other arm squeaks. | "Four photos, please." "I need two cameras." | photo → camera |
+| **13. Bolt's missing chip** | The chip fits Bolt. The screen on his chest needs power, so they build a television to show his memory. | "I need one television." "I need five letters." | photo → camera → television |
+| **14. The number on the wall** | In an old letter they find **photo piece 2**: a girl with a telephone. Mrs. Finch sits down. This was her house. | "I need one telephone." Then the child dials. | letter → telephone |
+
+**Numbers.** The words one to five are the new skill: एक, दो, तीन, चार, पाँच. The child gives the right number of things, and hears each one counted.
+
+### What they say
+
+| When | Who | English | Hindi help | The child |
+|---|---|---|---|---|
+| 10 | NK | "Which phone is it?" | कौन सा फ़ोन है? | Taps the ringing phone that shakes |
+| 10 | Voice | "Finally! Is Bolt awake?" *Click.* | आख़िरकार! क्या बोल्ट जाग गया? | |
+| 11 | Tara | "Chicky! Come back!" | चिकी! वापस आओ! | Taps the gap in the side wall |
+| 11 | Tara | "Hello! I am Tara. I love robots!" | नमस्ते! मैं तारा हूँ। मुझे रोबोट बहुत पसंद हैं! | Chooses: **"Hello, Tara!"** नमस्ते, तारा! or **"How did you find us?"** तुमने हमें कैसे ढूँढा? |
+| 11 | Tara | "My radio said: Bolt is awake!" | मेरे रेडियो ने कहा: बोल्ट जाग गया! | |
+| 11 | NK | "Do they know at home that you are here?" | क्या घर पर सबको पता है कि तुम यहाँ हो? | Tara phones home first. Then the story goes on. |
+| 11 | NK | "And next time, use the gate!" | और अगली बार गेट से आना! | |
+| 12 | Tara | "Can he dance? Can he cook? Can he fly?" | क्या यह नाच सकता है? खाना बना सकता है? उड़ सकता है? | Taps a question, and Bolt tries it |
+| 12 | Bolt | "I can fall down." He does. | मैं गिर सकता हूँ। | |
+| 13 | Tara | "I found this in the grass. Is it yours?" | मुझे यह घास में मिला। क्या यह तुम्हारा है? | Drags the chip to Bolt |
+| 13 | A man's voice, in the memory | "Keep this safe, Bolt." | इसे सँभालकर रखना, बोल्ट। | Watches a man's hand give Bolt a torn piece of a photo |
+| 14 | Mrs. Finch | "That is my Lucy. That is my daughter." | यह मेरी लूसी है। यह मेरी बेटी है। | |
+| 14 | Mrs. Finch | "This was my home." | यह मेरा घर था। | The four clue cards from chapter 2 turn over, one by one |
+| 14 | NK | "My family is far away too. Call her." | मेरा परिवार भी दूर है। उन्हें फ़ोन कीजिए। | |
+
+### Dialling the number
+
+The child wipes the dusty wall picture: a small girl asleep with a telephone in her arms. Behind her, someone has written a number on the wall. Mrs. Finch reads it aloud, one word at a time: "Three. One. Four. Two. Five." The child taps each number. The number is short on purpose, so that it can never be a real one.
+
+### The end of chapter 3
+
+It rings, and rings, and nobody answers. "She is busy," says Mrs. Finch. She puts on her hat. Tara has nothing to say, for the first time. Chicky sits on Mrs. Finch's foot, so she cannot leave.
+
+Then one old phone rings. Everyone looks at it. The child taps it.
+
+| Who | English | Hindi help |
+|---|---|---|
+| A woman's voice | "Hello? ...Mum?" | हैलो? ...माँ? |
+| Mrs. Finch | "Hello, Lucy." | हैलो, लूसी। |
+
+We see the house from the road at night, with every window gold, and the sound of two people talking and laughing. In the hall, two pieces are in the big frame, and four are missing. Bolt looks at it. "Who tore it?" किसने फाड़ा? The end of chapter 3.
+
+**Why this is a good place to stop.** The beeping is explained, the lady's secret is told, and mother and daughter are talking again. One question stays open: who tore the photo, and why?
+
+**The daily parts.** Tara visits in the afternoon, after school, with her school bag. The light in the room moves from afternoon to evening to night during the chapter.
+
+**NK's new idea.** A phone that translates between English and Hindi, so all the neighbours can talk to each other.
+
+**Words:** letter चिट्ठी, telephone टेलीफ़ोन, photo फ़ोटो, camera कैमरा, television टीवी, home घर, daughter बेटी, mum माँ, and the numbers one to five.
+
+### Pictures for chapters 2 and 3
+
+Eleven new ones. Their prompts are written when chapter 1 is on the phone. `family-photo` and `old-pictures-1` from the chapter 1 list are used here too.
+
+| Chapter | Name | What it shows |
+|---|---|---|
+| 2 | `showroom-dusty` | The showroom, dark, dusty and empty, in the same position as `background` |
+| 2 | `gadgets-3` | Alarm clock, feather duster, paint pot, blank sign, small helper robot, repair scanner |
+| 2 | `finch-faces` | Mrs. Finch four times: testing, looking away, smiling, close to tears |
+| 3 | `phone-room-dusty` | A room full of old telephones, dark and dusty |
+| 3 | `phone-room-restored` | The same room, clean and bright |
+| 3 | `gadgets-phones` | Letter, old telephone, photo, camera, television, computer chip |
+| 3 | `tara-school` | Tara three times: climbing in with leaves in her hair, talking fast, quiet and touched |
+| 3 | `chicky` | The cat three times: walking, asleep, sitting |
+| 3 | `side-wall` | The ivy wall beside the mansion, with a cat-sized gap that a girl can just climb through |
+| 3 | `memory-2` | A man's hand giving a torn piece of a photo to Bolt, no face |
+| 3 | `old-pictures-2` | The wall pictures for the phone room, the classroom and the workshop |
+
 ## App Store only
 
 No web version comes first. Today's web code is the reference for characters, items, levels, prices and rules, but cannot be reused directly.
@@ -814,6 +923,7 @@ Xcode 26 or later is needed to put the game on an iPhone ([Unity requirements](h
 | 2026-12-22 | Yes to the opening story: intro, empty road, boy in the hedge, answering light, and the talking lock | Naveen |
 | 2026-12-22 | Endless mending at Bolt's workbench after the chapter ends | Naveen agreed |
 | 2026-12-22 | No hurry: build a few chapters that follow Apple's rules, then renew the Apple membership when it is time. Replaces the New Year aim. | Naveen |
+| 2026-12-22 | Yes to chapters 1 to 3 for the first release: Bolt, Mrs. Finch, Tara | Naveen |
 | 2026-12-22 | The hint pack is sold only in a parents' area, after a grown-up check | Naveen |
 | 2026-12-22 | Bolt is found in pieces around the hall: head, body, arms and legs in different places | Naveen |
 | 2026-12-22 | Mrs. Finch's children are Oliver and Lucy (Naveen left the names to Claude) | Claude |
@@ -843,3 +953,4 @@ Xcode 26 or later is needed to put the game on an iPhone ([Unity requirements](h
 - **2026-12-22:** Added wrong taps, stars, hints and the hint pack, checked against Apple's rules for children's apps.
 - **2026-12-22:** Planned chapter 1 for the App Store: ending, picture cuts, checklist and licences.
 - **2026-12-22:** Dropped the New Year date. Proposed chapters 1 to 3 for the first release and brought five story pictures back.
+- **2026-12-22:** Wrote chapters 2 and 3 in full, and moved the phone room up to third.
