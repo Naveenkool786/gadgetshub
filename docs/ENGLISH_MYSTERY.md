@@ -43,7 +43,7 @@ Every character and event here is fictional. Lines marked **[Naveen]** are story
 | Character | Who they are | What they want |
 |---|---|---|
 | **NK** | An engineer and entrepreneur in a blue coat, who works remotely and builds AI gadgets for the community **[Naveen]**. Cannot walk past a broken thing. | To build something useful for everyone, and to bring his family there |
-| **Bolt** | A robot found switched off, with parts missing and a broken memory **[Naveen]**. Brave, but frightened of feather dusters. | To remember who he is |
+| **Bolt** | A robot found in pieces, with a broken memory **[Naveen]**. Brave, but frightened of feather dusters. | To remember who he is |
 | **Mrs. Finch** | About 70, very clever, with a family and secrets **[Naveen]**. She built the place. | To know what happened on its last night |
 | **Tara** | A mischievous, mysterious schoolgirl who joins later **[Naveen]**. She dreams of new technology and AI, and is very good at assembling robots and building things **[Naveen]**. | To build something nobody has built before |
 | **Tara's friends** | Funny, clumsy beginners from her school. Tara wants to help them get better, and they end up helping her **[Naveen]**. There are two, one boy and one girl **[Naveen]**. They are **Mahi** and **Manav** **[Naveen]**. | To have an adventure, and a snack |
@@ -91,7 +91,7 @@ These are part of the story. The game itself does not need a live AI service, so
 
 **Why it closed.** A greedy company, Grabb & Co., wanted to buy the Heart and lock it away so that nobody else could use it. Rose said no, because she wanted to give the plans to everyone. One stormy night the company's men came to the gate. Harold drew the plan for the Heart on the back of the family photo, tore the photo into six pieces, hid them in six places, and told only Bolt where they were. Then lightning struck. The Heart stopped, Bolt fell silent and his memory broke.
 
-Harold was old and unwell, and he passed away that winter before he could explain. Rose found only an empty frame. She thought the plan was gone for ever, and never knew why the photo had been taken. Without Harold and Bolt the house felt too quiet, so she locked the gate. Her son and daughter had grown up and lived in other cities, and it hurt her too much to talk about the house, so she stopped answering their letters. It has been closed for ten years **[Naveen: about a decade]**.
+Harold was old and unwell, and he passed away that winter before he could explain. Rose found only an empty frame. She thought the plan was gone for ever, and never knew why the photo had been taken. Without Harold and Bolt the house felt too quiet, so she locked the gate. Her son Oliver and her daughter Lucy had grown up and lived in other cities, and it hurt her too much to talk about the house, so she stopped answering their letters. It has been closed for ten years **[Naveen: about a decade]**.
 
 **Why people say it is haunted [Naveen: they do].** The Heart has a tiny spare battery. Every evening at closing time it wakes a few gadgets, and they try to wake Bolt. Each "ghost" turns out to be something silly.
 
@@ -128,17 +128,21 @@ The full design, ready to build, is in **Level 1: the gate lock** below.
 
 ### Room 1: the entrance hall (levels 2 to 4)
 
-**What happens.** Dust, covered furniture, old gadgets and family pictures **[Naveen]**. The biggest frame is empty, with only one torn corner left inside. Something white floats towards NK: it is a vacuum cleaner under a bed sheet. Behind it sits Bolt, switched off, with parts missing **[Naveen]**. On the workbench an old tape recorder clicks on, and a woman's voice says, "Battery, please." Someone recorded instructions for mending him.
+**What happens.** Dust, covered furniture, old gadgets and family pictures **[Naveen]**. The biggest frame is empty, with only one torn corner left inside. Something white floats towards NK: it is a vacuum cleaner under a bed sheet. It bumps into something round, which rolls to NK's feet: a robot's head, with a dark face. **Bolt is in pieces, all over the hall [Naveen]:** head here, body there, one arm in one place and one leg in another. Every night for ten years the vacuum cleaner has tried to wake him, and has knocked him further apart. On the workbench an old tape recorder clicks on, and a woman's voice says, "Battery, please." Someone recorded instructions for mending him.
+
+**How each level works.** First the child finds the parts: the voice gives a clue, and the child taps the right place in the hall. Then the child merges the item on the order, and NK uses it to fix the parts on. Bolt grows on the workbench where everyone can see him.
 
 **Merge goal [Naveen: 2 to 3 levels build Bolt].**
 
-| Level | The voice says | Merge | Words on the board |
-|---|---|---|---|
-| 2 | "Battery, please." | wire + wire = battery | 2 |
-| 3 | "Two hands, please." | screw + screw = hand | 4 |
-| 4 | "Two blue eyes, please." | bulb + bulb = eye | 6 |
+| Level | Find in the hall | The voice says | Merge | What happens | Words on the board |
+|---|---|---|---|---|---|
+| 2 | His **body**: "Look under the white sheet." | "Battery, please." | wire + wire = battery | The battery goes in, and a small light blinks on his chest | 2 |
+| 3 | Two **arms** and two **legs**: "Look behind the radio." "Look on the stairs." "Look next to the clock." "Look in the box." | "A screwdriver, please." | screw + screw = screwdriver | Arms and legs go on. He stands up, waves, and walks into the wall, because he has no head yet | 4 |
+| 4 | His **head**: the vacuum cleaner has rolled away with it. "Look under the stairs." | "Two blue eyes, please." | bulb + bulb = eye | The head goes on, the eyes light up, and Bolt wakes | 6 |
 
-**English and Hindi.** wire तार, battery बैटरी, screw पेंच, hand हाथ, bulb बल्ब, eye आँख.
+A wrong tap is never punished: something small and funny happens, such as a clock that sneezes dust, and the voice repeats the clue. After two wrong taps the right place wobbles. The parts are safe to find and always look like toy parts, never like something hurt.
+
+**English and Hindi.** head सिर, body शरीर, arm बाँह, leg टाँग, eye आँख; wire तार, battery बैटरी, screw पेंच, screwdriver पेचकस, bulb बल्ब; under के नीचे, behind के पीछे, on पर, in में, next to के बगल में.
 
 **Bolt wakes.** "Good morning! Is it still Tuesday?" His first memory is only a pair of hands and a laugh: **"She has kind hands."** Whose hands?
 
@@ -184,7 +188,7 @@ The full design, ready to build, is in **Level 1: the gate lock** below.
 
 **English and Hindi.** candle मोमबत्ती, torch टॉर्च, lantern लालटेन, star तारा, moon चाँद, red लाल, blue नीला, green हरा, yellow पीला.
 
-**The clue. Photo piece 3** is behind the painted moon: a boy with a lantern. Her son. Bolt remembers: **"There was a storm. All the lights went out."**
+**The clue. Photo piece 3** is behind the painted moon: a boy with a lantern. Her son, Oliver. Bolt remembers: **"There was a storm. All the lights went out."**
 
 **NK's new idea.** Street lamps that charge in the sun and learn when people walk home. People stop crossing to the other side.
 
@@ -198,7 +202,7 @@ The full design, ready to build, is in **Level 1: the gate lock** below.
 
 **English and Hindi.** letter चिट्ठी, telephone टेलीफ़ोन, photo फ़ोटो, camera कैमरा, television टीवी, and the numbers one to five: एक, दो, तीन, चार, पाँच.
 
-**The clue. Photo piece 4** is inside an old letter from Grabb & Co. that says "Sell us the Heart." It shows a girl with a telephone: her daughter. NK says, "My family is far away too. Call them." Mrs. Finch picks up the phone for the first time in ten years. Bolt remembers: **"Some men wanted to take it. She said no."**
+**The clue. Photo piece 4** is inside an old letter from Grabb & Co. that says "Sell us the Heart." It shows a girl with a telephone: her daughter, Lucy. NK says, "My family is far away too. Call them." Mrs. Finch picks up the phone for the first time in ten years. Bolt remembers: **"Some men wanted to take it. She said no."**
 
 **NK's new idea.** A phone that translates between English and Hindi, so all the neighbours can talk to each other.
 
@@ -236,7 +240,7 @@ The old computer asks for a password. Mahi types "fiends" by mistake. Mrs. Finch
 
 ### Ending: the Heart and the grand opening
 
-The child puts the six pieces together. The family is whole on the front, and the plan is whole on the back. The Heart starts. The mansion lights up one room at a time, the way the child designed it. Mrs. Finch gives the plans away to everyone, as she always wanted, and hands Tara the classroom key: "It needs a new teacher." The people from the road come in through the gate, and the boy from the opening asks, "Is it still haunted?" Every gadget says hello at once. NK's wife and little child are there too, at last. So are Mrs. Finch's son and daughter, and everyone stands on the steps for a new family photo. Over the door the big sign lights up: **GADGET$HUB**.
+The child puts the six pieces together. The family is whole on the front, and the plan is whole on the back. The Heart starts. The mansion lights up one room at a time, the way the child designed it. Mrs. Finch gives the plans away to everyone, as she always wanted, and hands Tara the classroom key: "It needs a new teacher." The people from the road come in through the gate, and the boy from the opening asks, "Is it still haunted?" Every gadget says hello at once. NK's wife and little child are there too, at last. So are Oliver and Lucy, and everyone stands on the steps for a new family photo. Over the door the big sign lights up: **GADGET$HUB**.
 
 **Last playable part.** One friendly order from each visitor, using words from every room.
 
@@ -274,7 +278,7 @@ After each room the child drags the new piece into the frame in the hall. This s
 
 **3. A little funny, never scary.** Eyes do not move and faces do not change. When a picture seems to move, Chicky is behind it.
 
-**Mrs. Finch's children.** A son and a daughter, now grown up **[Naveen: her kids]**. Their names are still open.
+**Mrs. Finch's children.** A son and a daughter, now grown up **[Naveen: her kids]**. They are called **Oliver** and **Lucy** Finch.
 
 ### Every day: school and the mansion
 
@@ -353,8 +357,8 @@ These cover everything from the road to Bolt waking up, with the three gate pict
 | 2 | `road` | A friendly town road with a tall hedge, and the mansion roof far away | Background |
 | 3 | `gate-closed` | The big rusty gate, with the dark mansion behind it and one lit window | Background |
 | 4 | `hall-dusty` | The dark entrance hall: covered furniture, old gadgets, family pictures, a workbench with a tape recorder | Background |
-| 5 | `bolt-off` | Bolt sitting on the floor, switched off: no light in the face, eyes and hands missing | Character |
-| 6 | `gadgets-bolt` | wire, screw, robot hand, bulb, blue robot eye | Gadget sheet |
+| 5 | `bolt-pieces` | Bolt in six separate parts at one scale: head with a dark face, body with empty sockets and a battery door, two arms, two legs | Character parts |
+| 6 | `gadgets-bolt` | wire, screw, screwdriver, bulb, blue robot eye | Gadget sheet |
 | 7 | `nk-coat-front` | NK in the blue coat, facing us, curious | Character |
 | 8 | `road-people` | Four people walking, one of them a small boy pointing | Character sheet |
 | 9 | `ghost-vacuum` | A vacuum cleaner under a white bed sheet, looking silly | Character |
@@ -365,7 +369,7 @@ These cover everything from the road to Bolt waking up, with the three gate pict
 | 14 | `gate-open` | The same gate standing open, one side off its hinge | Background |
 | 15 | `family-photo` | The whole family on the mansion steps, many years ago | Clue picture |
 
-**Made so far:** `nk-coat-back`, `road`, `gate-closed`, `lock-close`, `gate-open` and `hall-dusty`. Next are `bolt-off`, `gadgets-bolt`, `family-photo` and `old-pictures-1`. The empty photo frame is a separate picture that Unity places on the wall of `hall-dusty`. The battery, phone, tablet, laptop and awake Bolt already exist. The blue coat is the navy blazer.
+**Made so far:** `nk-coat-back`, `road`, `gate-closed`, `lock-close`, `gate-open` and `hall-dusty`. Next are `bolt-pieces` (it replaces `bolt-off`, which is not used), `gadgets-bolt`, `family-photo` and `old-pictures-1`. The empty photo frame is a separate picture that Unity places on the wall of `hall-dusty`. The battery, phone, tablet, laptop and awake Bolt already exist. The blue coat is the navy blazer.
 
 ## Level 1: the gate lock (build this first)
 
@@ -509,6 +513,8 @@ Xcode 26 or later is needed to put the game on an iPhone ([Unity requirements](h
 | 2026-12-22 | The whole game is a 2D cartoon in the style of Naveen's pictures | Naveen |
 | 2026-12-22 | The characters are NK, Tara, Bolt and Mrs. Finch, and the sign reads GADGET$HUB | Naveen |
 | 2026-12-22 | The story starts with NK finding a closed mansion and Bolt switched off | Naveen |
+| 2026-12-22 | Bolt is found in pieces around the hall: head, body, arms and legs in different places | Naveen |
+| 2026-12-22 | Mrs. Finch's children are Oliver and Lucy (Naveen left the names to Claude) | Claude |
 | 2026-12-22 | Tara is a mischievous schoolgirl who loves AI and building robots; two friends (Mahi and Manav), Chicky the cat and daily activities are in the story | Naveen |
 | 2026-12-22 | The character NK gets a fictional past and family, and builds AI gadgets for the community | Naveen |
 | 2026-12-22 | The gate lock is the first puzzle; finishing it gives the key that opens the gate | Naveen |
@@ -528,3 +534,4 @@ Xcode 26 or later is needed to put the game on an iPhone ([Unity requirements](h
 - **2026-12-22:** Made the gate lock the first puzzle, with an iron key as the reward.
 - **2026-12-22:** Added changing light through the game day.
 - **2026-12-22:** Replaced the hidden plan pages with a torn family photo, and added an old picture to every room.
+- **2026-12-22:** Bolt is now found in pieces, and levels 2 to 4 put him together. Named Mrs. Finch's children Oliver and Lucy.
