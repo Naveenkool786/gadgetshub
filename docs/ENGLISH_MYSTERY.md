@@ -63,7 +63,7 @@ NK's past and family are the fictional background of a game character.
 
 **How it runs through the game (proposed)**
 
-- **Opening:** before NK touches the gate, his phone rings. "Papa, did you find something new today?" He looks at the mansion. "I think I just did."
+- **Opening:** before NK touches the lock, his phone rings. "Papa, did you find something new today?" He looks at the mansion. "I think I just did."
 - **Every evening:** a short video call home. The child in the story asks what was mended today, and the player answers with one of the day's English words.
 - **With Mrs. Finch:** she stopped after one terrible night, and he kept going after many. He shows her the paper planes, and she decides to open the next door.
 - **With Tara:** her first robot fails at school and she wants to quit. NK gives her one of his "no" letters to fold.
@@ -97,7 +97,7 @@ Harold was old and unwell, and he passed away that winter before he could explai
 
 **Mrs. Finch's four secrets,** in the order the child learns them:
 
-1. The voice on the old tape recorder is hers.
+1. The voice in the gate lock and on the old tape recorder is hers.
 2. The mansion is hers, and she built Bolt.
 3. She has come to the gate every week for ten years, with Harold's broken radio in her basket.
 4. The last page was inside that radio all the time. She has been carrying the answer herself.
@@ -112,13 +112,32 @@ Harold was old and unwell, and he passed away that winter before he could explai
 
 Every room also has **NK's new idea**: NK does not only repair the old gadget, but improves it **[Naveen: NK leads the renewal]**. The child then picks one of three designs.
 
-### Opening: the road and the gate
+### Opening: the road and the gate lock (first puzzle)
 
-**What happens.** We follow NK from behind, in the blue coat, walking along a road with other people **[Naveen]**. Everyone crosses to the other side when they reach a big rusty gate. A boy whispers, "It's haunted!" A light blinks in an upstairs window. NK stops, smiles and says, "Ghosts don't need electricity." The gate creaks open by itself, then falls off its hinge.
+**The road.** We follow NK from behind, in the blue coat, walking along a road with other people **[Naveen]**. Everyone crosses to the other side when they reach a big rusty gate. A boy whispers, "It's haunted!" A light blinks in an upstairs window. NK stops, smiles and says, "Ghosts don't need electricity."
 
-**To play.** The child taps the light in the window, then the gate. There is no merging yet.
+**The lock [Naveen].** NK comes near the gate, and the camera moves in on the lock. When the child taps the lock, the puzzle opens, with our gadgets on the board. When the puzzle is finished, NK gets the key and the lock opens.
 
-**English and Hindi.** road सड़क, gate गेट, house घर, light लाइट.
+**How it plays, step by step (details proposed)**
+
+1. The lock fills the screen and gives a small shake, so the child knows to tap it.
+2. The child taps. The lock's round front slides open and the merging board is inside. A little brass speaker crackles, and a friendly voice says, "Hello! Can you mend things?"
+3. The voice gives three short orders. This is also where the child learns how to play, so a hand shows the first merge.
+
+| Order | Merge | What the child learns |
+|---|---|---|
+| "Phone, please." | None: drag a phone to the lock | Listen, then give the item |
+| "Tablet, please." | phone + phone = tablet | Merge two matching gadgets |
+| "Laptop, please." | tablet + tablet = laptop | Merge twice |
+
+4. After the laptop, the lock plays a happy tune, a tiny drawer pops out, and inside is a big **iron key**.
+5. The child drags the key into the lock and turns it. The voice says, "Open the gate!" The chain drops, the lock opens, and the gate swings wide. Then one side falls off its hinge.
+
+**Why it fits the story.** Mrs. Finch made this lock herself. It does not keep people out: it opens for anyone who can mend things. In ten years, nobody has tried. The voice is the same one heard later on the tape recorder, so it is the first hint of who she is.
+
+**Two different keys.** The iron key opens the gate. The small gold key found in room 2 is the one that fits nothing until the last room.
+
+**English and Hindi.** road सड़क, gate गेट, lock ताला, key चाबी, phone फ़ोन, tablet टैबलेट, laptop लैपटॉप, open खोलो.
 
 ### Room 1: the entrance hall (levels 1 to 3)
 
@@ -303,14 +322,17 @@ These cover everything from the road to Bolt waking up, in the order to make the
 | 10 | `memory-1` | An old photo: two kind hands holding a screwdriver, no face | Clue picture |
 | 11 | `tara-signal` | A dark bedroom full of wires, a girl's hand on a glowing receiver made from a lunch box, a cat's tail beside it, no face | Clue picture |
 | 12 | `hall-restored` | The same hall, clean, warm and bright | Background |
+| 13 | `lock-close` | The gate lock filling the screen, with a small brass speaker and a closed drawer | Background |
+| 14 | `gate-open` | The same gate standing open, one side off its hinge | Background |
+| 15 | `lock-parts` | The iron key, the lock shut, the lock open | Gadget sheet |
 
-Pictures 1 to 6 are enough for a first playable opening. The battery and awake Bolt already exist. The blue coat is the navy blazer. Prompts for pictures 1 to 6 are written.
+Pictures 1 to 6 and 13 to 15 are enough for a first playable opening, and their prompts are written. The battery, phone, tablet, laptop and awake Bolt already exist. The blue coat is the navy blazer.
 
 ## How the English grows
 
 | Rooms | Length of an order | Example | New skill |
 |---|---|---|---|
-| 1 and 2 | 2 to 4 words | "Lamp, please." | Names of things |
+| Gate, 1 and 2 | 2 to 4 words | "Lamp, please." | Names of things |
 | 3 | 4 words | "A loud drum, please." | Loud and quiet |
 | 4 | 6 words | "Can I have a red lantern?" | Colours |
 | 5 | 6 words | "Can I have three phones, please?" | Numbers and plurals |
@@ -332,7 +354,7 @@ One step at a time. Naveen sees the steps before anything is built, and tries ea
 - [x] **1. First playable order:** three orders, merging, Hindi help and the key, in 3D
 - [ ] **2. The story:** Naveen approves or changes the last details, including NK's own story
 - [ ] **3. Change to 2D:** put the 2D showroom, characters and gadgets into the game (this becomes room 2)
-- [ ] **4. Opening and room 1:** the road, the gate, the dusty hall, and three levels to wake Bolt
+- [ ] **4. Opening and room 1:** the road, the gate lock puzzle, the dusty hall, and three levels to wake Bolt
 - [ ] **5. Join them up:** rewards, saving, Mrs. Finch's arrival and the clue book
 - [ ] **6. Rooms 3 to 7:** one room at a time, each playable before the next is drawn
 - [ ] **7. The daily loop:** morning, school, mansion and evening, built once Tara has joined in room 5
@@ -377,6 +399,7 @@ Xcode 26 or later is needed to put the game on an iPhone ([Unity requirements](h
 | 2026-12-22 | The story starts with NK finding a closed mansion and Bolt switched off | Naveen |
 | 2026-12-22 | Tara is a mischievous schoolgirl who loves AI and building robots; two friends (Mahi and Manav), Chicky the cat and daily activities are in the story | Naveen |
 | 2026-12-22 | The character NK gets a fictional past and family, and builds AI gadgets for the community | Naveen |
+| 2026-12-22 | The gate lock is the first puzzle; finishing it gives the key that opens the gate | Naveen |
 | 2026-12-22 | Age 6 to 9, Hindi as the help language, and all story details not marked [Naveen] | Proposed by Claude, not yet confirmed |
 
 ## Progress log
@@ -388,3 +411,4 @@ Xcode 26 or later is needed to put the game on an iPhone ([Unity requirements](h
 - **2026-12-22:** Tara is no longer Mrs. Finch's granddaughter. Added her school, two friends, Chicky the cat, the hidden classroom and the daily loop.
 - **2026-12-22:** Added a fictional background and AI gadgets for the character NK.
 - **2026-12-22:** Wrote the prompts for the first six opening pictures.
+- **2026-12-22:** Made the gate lock the first puzzle, with an iron key as the reward.
