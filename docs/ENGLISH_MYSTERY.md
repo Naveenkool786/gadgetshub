@@ -664,13 +664,56 @@ This is a real ending: the light is explained, Bolt is mended and the house is o
 | In the first release | Later updates |
 |---|---|
 | Chapters 1 to 3 and the mending table | The other rooms, school days, Mahi and Manav |
-| Stars and hints, all earned in the game | The hint pack for $1, and any other purchase |
+| Stars and hints, all earned in the game | The hint pack for $1 |
+| Free download, and one payment that unlocks the story after chapter 1 | |
 | The story light, from morning to night | The full daily loop |
 | A clue book with words, clues and the first photo pieces | The whole family photo |
 | iPhone only, held sideways | iPad |
 | Saving on the phone itself | Saving between phones |
 
 There is no "coming soon" button, no empty room and no word like "demo" or "beta", because Apple wants a finished app.
+
+### Free to download, then one unlock
+
+**Naveen decided on 2026-12-22:** the game is free to download, and unlocking costs money: 1.99, 2.99 or 4.99 dollars **[Naveen]**. The rest of this part is proposed. Nothing about payments is built yet.
+
+| Free for everyone | One payment, proposed at $2.99 |
+|---|---|
+| Intro, opening and all of chapter 1, with its ending | Chapters 2 and 3 |
+| The mending table with everything from chapter 1 | The mending table with the new gadgets |
+| Hindi help, repeats, stars and hints | Later chapters of this story, when they are ready |
+
+It is one payment for ever. No subscription, no ads, no hint pack and nothing else to buy in the first release.
+
+**What the child sees at the end of chapter 1.** The ending plays in full first: the hall is golden, the town sees the light, the notebook page appears, and far away something beeps. Then we are back in the warm hall with Bolt, and the child can choose:
+
+- **The mending table**, free, as often as they like
+- **Play the story again**, free
+- **The big door.** Light comes from under it. Bolt says, "This door needs a grown-up." इस दरवाज़े के लिए किसी बड़े की ज़रूरत है। Tapping it opens the parental gate.
+
+**No pressure on the child:**
+
+- No price, no "buy" button and no countdown anywhere the child plays
+- Nobody in the story is sad, stuck or in danger because the door is closed
+- The game never opens the offer by itself and never repeats it. The door simply stays there.
+- Going back is always one tap
+
+**What the parent sees, behind the gate.** One calm page: the words the child has learned so far, what chapters 2 and 3 contain and how long they take, "One payment. No subscription. No ads.", the price as Apple shows it in the family's own currency, **Unlock the story**, and **Restore Purchases**.
+
+**After paying,** the page says "Thank you. The door is open." The child taps the door, and chapter 2 begins. It stays open without the internet.
+
+**What Apple requires** ([review guidelines](https://developer.apple.com/app-store/review/guidelines/), read 2026-12-22)
+
+- Unlocking levels must use Apple's own In-App Purchase (3.1.1). This one is a "non-consumable": bought once, kept for ever.
+- It must be possible to restore it, for example on a new phone (3.1.1). That is the Restore Purchases button.
+- In the Kids Category it must be behind a parental gate (1.3).
+- The store description and pictures must say clearly which chapters cost extra (2.3.2).
+- The purchase must work when Apple tests the app, and Apple must be able to find it (2.1).
+- With Ask to Buy, a parent may approve later, so the door opens when Apple confirms.
+
+**What Naveen earns.** Apple normally keeps 30%, and 15% in its [Small Business Program](https://developer.apple.com/app-store/small-business-program/). At $2.99 with 15%, about $2.54 is left before any taxes.
+
+**It is finished when** buying, cancelling, waiting for approval, restoring and playing offline all work in Apple's test mode, the door never opens without a real purchase, and a child cannot reach the price without passing the gate.
 
 ### Pictures for chapter 1
 
@@ -693,7 +736,7 @@ Each step ends with Naveen trying it on the iPhone. Naveen has agreed to chapter
 3. **Chapter 2:** pictures, showroom, Mrs. Finch
 4. **Chapter 3:** pictures, phone room, Tara and Chicky
 5. **Final voices, sounds and Hindi check** for all three
-6. **Apple membership: about one month before sending.** Renewing can get stuck and only Apple can fix that, so this must not wait until the last week.
+6. **Apple membership, agreement, bank and tax: about one month before sending.** Renewing can get stuck and only Apple can fix that, so this must not wait until the last week.
 7. **Store page, privacy page, last tests, and sending it to Apple**
 
 A first version for children can be sent back with questions. If that happens, we fix it and send it again.
@@ -711,8 +754,14 @@ A first version for children can be sent back with questions. If that happens, w
 - [ ] Sign in to App Store Connect and accept any waiting agreements
 - [ ] Choose the store name (see the draft below) and check it is free, by creating the app there
 - [ ] Choose a public contact email for support and privacy questions
-- [ ] Answer whether they are a "trader" under the EU's Digital Services Act. A trader's address and contact details are shown publicly in the EU. If this is unclear, launch outside the EU first. Apple does not accept a new app for the EU without this answer.
-- [ ] Choose the countries and the price (proposed: free, and **not China mainland** in the first release, because Apple asks for a declaration about AI-made content and a security assessment there; [Vietnam](https://developer.apple.com/help/app-store-connect/reference/app-information/app-and-compliance-information) also needs a games licence)
+- [ ] Answer whether they are a "trader" under the EU's Digital Services Act. A trader's address and contact details are shown publicly in the EU. Selling something makes "trader" more likely, so check this carefully. If it is unclear, launch outside the EU first. Apple does not accept a new app for the EU without this answer.
+- [ ] **Choose the unlock price:** 1.99, 2.99 or 4.99 dollars (proposed: 2.99). It can be changed later.
+- [ ] **To be paid by Apple,** once the membership is active. Only the Account Holder can do this:
+  - Accept the [Paid Apps agreement](https://www.developer.apple.com/help/app-store-connect/manage-agreements/sign-and-update-agreements) in App Store Connect, under Business. It cannot be undone.
+  - Add a bank account in their own name
+  - Fill in the [tax forms](https://developer.apple.com/help/app-store-connect/provide-tax-information/tax-forms-overview). Everyone needs a US tax form: W-9 for people in the US, and for others Apple asks questions and shows the right one, often W-8BEN. Some countries need one more form. Ask a tax adviser if anything is unclear.
+  - Join the [Small Business Program](https://developer.apple.com/app-store/small-business-program/) after accepting the agreement, and list any other developer account they own or control. The lower rate starts some weeks after Apple approves it, so join before the release.
+- [ ] Choose the countries (proposed: **not China mainland** in the first release, because Apple asks for a declaration about AI-made content and a security assessment there; [Vietnam](https://developer.apple.com/help/app-store-connect/reference/app-information/app-and-compliance-information) also needs a games licence)
 - [ ] Confirm the Kids Category and the age band. Apple's bands are 5 and under, 6 to 8, and 9 to 11; proposed: **6 to 8**. Once Apple approves an app as "Made for Kids", this cannot be changed.
 - [ ] Read and approve the privacy policy and the answers about privacy and age rating
 - [ ] Play all the chapters on the iPhone, and if possible watch one child play it
@@ -721,6 +770,8 @@ A first version for children can be sent back with questions. If that happens, w
 
 **Claude prepares these**
 
+- [ ] **The unlock:** the purchase, the parental gate, Restore Purchases, and tests in Apple's test mode
+- [ ] **No data from the payment tool:** use Apple's own purchase system, and check that the Unity purchase package sends nothing to anyone else
 - [ ] **Icon:** 1024 × 1024, Bolt's face with one eye lit, no letters
 - [ ] **Store pictures:** 5 landscape iPhone pictures at 2796 × 1290, from the real game, no transparency ([sizes](https://developer.apple.com/help/app-store-connect/reference/app-information/screenshot-specifications))
 - [ ] **Texts:** name, subtitle, description and keywords, in English and Hindi
@@ -731,7 +782,7 @@ A first version for children can be sent back with questions. If that happens, w
 - [ ] **Age rating answers:** no violence, gambling, web access or chat; "haunted" is mild and funny. The new questions about sharing location and dating are both "no".
 - [ ] **Encryption question:** the app uses none of its own
 - [ ] **Works offline**, saves by itself, and survives a phone call in the middle
-- [ ] **Notes for Apple's reviewer:** how to skip the intro, and that no account is needed
+- [ ] **Notes for Apple's reviewer:** how to skip the intro, how to pass the parental gate and find the unlock, and that no account is needed
 
 ### Licences for voices, sounds and pictures
 
@@ -751,7 +802,7 @@ This is a reading of the public terms, not legal advice.
 
 - **Name** (30 characters at most): GadgetsHub: English Mystery
 - **Subtitle** (30 at most): Mend a robot, learn English
-- **Description:** "Who turned on the light in the old house? Help NK open the gate, find a robot in pieces and wake him up. Listen to real English sentences, tap, drag and merge gadgets, and solve the first mystery. Hindi help is always one tap away. No ads. No purchases. Works offline."
+- **Description:** "Who turned on the light in the old house? Help NK open the gate, find a robot in pieces and wake him up. Listen to real English sentences, tap, drag and merge gadgets, and solve the mystery. Hindi help is always one tap away. Chapter 1 is free. One payment, made by a parent, unlocks chapters 2 and 3. No subscription. No ads."
 - The sign in the game stays **GADGET$HUB**. The store name uses plain letters, so people can find it by typing.
 
 ## Chapter 2: The Lady with the Radio (levels 5 to 9)
@@ -926,6 +977,7 @@ Xcode 26 or later is needed to put the game on an iPhone ([Unity requirements](h
 | 2026-12-22 | Endless mending at Bolt's workbench after the chapter ends | Naveen agreed |
 | 2026-12-22 | No hurry: build a few chapters that follow Apple's rules, then renew the Apple membership when it is time. Replaces the New Year aim. | Naveen |
 | 2026-12-22 | Yes to chapters 1 to 3 for the first release: Bolt, Mrs. Finch, Tara, and to the stories of chapters 2 and 3 | Naveen |
+| 2026-12-22 | Free to download, and a paid unlock at 1.99, 2.99 or 4.99 dollars | Naveen |
 | 2026-12-22 | The hint pack is sold only in a parents' area, after a grown-up check | Naveen |
 | 2026-12-22 | Bolt is found in pieces around the hall: head, body, arms and legs in different places | Naveen |
 | 2026-12-22 | Mrs. Finch's children are Oliver and Lucy (Naveen left the names to Claude) | Claude |
@@ -956,3 +1008,4 @@ Xcode 26 or later is needed to put the game on an iPhone ([Unity requirements](h
 - **2026-12-22:** Planned chapter 1 for the App Store: ending, picture cuts, checklist and licences.
 - **2026-12-22:** Dropped the New Year date. Proposed chapters 1 to 3 for the first release and brought five story pictures back.
 - **2026-12-22:** Wrote chapters 2 and 3 in full, and moved the phone room up to third.
+- **2026-12-22:** Added the free download with one paid unlock after chapter 1, and what selling needs.
