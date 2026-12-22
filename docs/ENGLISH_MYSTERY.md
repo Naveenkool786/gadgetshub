@@ -141,7 +141,7 @@ It takes about 90 seconds and comes before the lock puzzle. The script is propos
 - **Clue card:** a small card pops up and flies into NK's notebook.
 - **Help:** every line has the Hindi button and the repeat button. If the child does nothing for six seconds, the next thing to tap wobbles. The story waits and never fails. A skip button appears from the second time.
 
-**Part 1: the friendly road** (picture `road`, late afternoon)
+**Part 1: the friendly road** (shots 1 to 3, late afternoon)
 
 | # | What happens | Who | English | Hindi help | The child |
 |---|---|---|---|---|---|
@@ -153,18 +153,18 @@ It takes about 90 seconds and comes before the lock puzzle. The script is propos
 | 5 | The answer to "Who lives there?" | Boy | "Nobody! It closed ten years ago!" | कोई नहीं! वह दस साल पहले बंद हो गया! | |
 | 6 | The boy runs home, comes back for his ball, and runs home again. | NK thinks | "A closed house with lights? I want to see!" | बंद घर में बत्तियाँ? मुझे देखना है! | Taps the road, and NK walks on |
 
-**Part 2: the light in the house** (picture `gate-closed`, early evening)
+**Part 2: the light in the house** (shots 4 and 5, early evening)
 
 | # | What happens | Who | English | Hindi help | The child |
 |---|---|---|---|---|---|
-| 7 | NK arrives at the gate. The house is dark. Then one window lights up. | NK thinks | "A light! Who is in there?" | रोशनी! अंदर कौन है? | Taps the window |
+| 7 | NK looks up at the old house behind the trees. It is dark. Then one window lights up. | NK thinks | "A light! Who is in there?" | रोशनी! अंदर कौन है? | Taps the window |
 | 8 | The camera moves close to the window. The light goes out, and then on again. | NK thinks | "What is it?" | यह क्या है? | Chooses NK's guess: **"A ghost?"** भूत? or **"A person?"** कोई इंसान? |
 | 9 | The answer to "A ghost?" | NK | "No. Ghosts don't need electricity!" | नहीं। भूतों को बिजली नहीं चाहिए! | |
-| 9 | The answer to "A person?" | NK | "But the gate is locked. How?" | पर गेट पर ताला है। कैसे? | |
-| 10 | NK takes out his phone and turns on its light. | NK | "Let's say hello. One, two!" | चलो नमस्ते कहें। एक, दो! | Taps the phone twice, and it flashes twice |
+| 9 | The answer to "A person?" | NK | "But the boy said nobody is there!" | पर लड़के ने कहा, वहाँ कोई नहीं है! | |
+| 10 | NK is at the gate now. He takes out his phone and turns on its light. | NK | "Let's say hello. One, two!" | चलो नमस्ते कहें। एक, दो! | Taps the phone twice, and it flashes twice |
 | 11 | Everything is quiet. Then the window flashes back: **one, two**. | NK | "It said hello!" | उसने नमस्ते कहा! | Clue card 1: **a light that answers** |
 
-**Part 3: at the gate** (picture `gate-closed`, the camera a little closer)
+**Part 3: at the gate** (shots 5 and 6)
 
 Three things glow. The child looks at them in any order.
 
@@ -187,13 +187,27 @@ When all three are done, the lock speaks:
 
 **English in the opening.** Greetings, and four question words that a detective needs: who कौन, what क्या, where कहाँ, why क्यों.
 
-**How NK walks, so it looks natural**
+**The six shots, like a film [Naveen: side, front, zoom in, zoom out, fades]**
 
-- Four walking poses from `nk-walk-back`, in the order 1, 2, 3, 4, with each foot staying still on the ground while the body passes over it. One full cycle (two steps) takes about one second.
-- The body rises a little in poses 2 and 4, and a soft shadow stays under the feet.
-- He gets smaller as he walks up the road, and his steps cover less of the picture as he does.
-- He slows down before he stops, uses the standing pose when he stops, and breathes gently. He uses the wondering pose for thoughts.
-- Two or three townspeople are always moving in part 1, at different speeds, until the lamp flickers.
+The camera ideas are Naveen's. These six shots are proposed and wait for a yes. The numbers under "Script" are the lines above. The camera moves for a few seconds, then holds still whenever the child has to tap or choose.
+
+| Shot | View of NK | Picture behind | Camera | Script | Change to the next shot |
+|---|---|---|---|---|---|
+| 1 | **Back**, walking up the road | `road` | Follows slowly behind him | Title | Fades in from black at the start; soft fade to the side |
+| 2 | **Side**, walking past the shops and neighbours | `street-side` | Moves along with him, so the street slides past. Stops for the flower seller. | 1, 2 | Cut when the lamp flickers |
+| 3 | **Front**, close; he stops and looks round, then up | `street-side`, blurred | Slow zoom in on his face for the thought. Pulls back to the side view for the boy in the hedge, then close again as NK looks up. | 3 to 6 | Cut to what he sees |
+| 4 | Only his thought bubbles | `gate-closed`, moved in on the house | Slow zoom towards the blinking window | 7 to 9 | Quick fade to black |
+| 5 | **Back**, small in front of the big gate | `gate-closed` | Zooms out to the whole gate and house. Moves to the sign, the lamp or the lock when tapped, and back out. | 10, 11, then the three taps | Fast zoom towards the lock |
+| 6 | His face in a small corner bubble | `lock-close` | Zooms in on the lock, with a tiny shake when it speaks | 12 to 15 | The tap opens the puzzle |
+
+**How NK walks: like a person, not like a robot [Naveen]**
+
+- **First choice: video.** Two short clips of NK walking on the spot, `nk-walk-back` and `nk-walk-side`. Unity cuts out the background and repeats one full walk (left step and right step), so every small movement of the shoulders, arms and jacket is there.
+- **If video is not possible:** one sheet of walking poses, `nk-walk-poses`, drawn in a single picture so the sizes match.
+- His speed over the ground must match his feet, so they do not slide. He gets smaller as he walks up the road.
+- He slows down before he stops, then breathes, blinks and shifts a little. He never freezes, and never starts or stops at once.
+- He reacts before he speaks: he looks first, then the thought appears.
+- Two or three townspeople are always moving in shots 1 and 2, at different speeds, until the lamp flickers.
 
 **It is finished when** every choice leads on, nothing can get stuck, both languages work on every line, and a child who only taps the glowing things reaches the lock.
 
@@ -439,9 +453,12 @@ These cover everything from the road to Bolt waking up, with the three gate pict
 | 13 | `lock-close` | The gate lock filling the screen, with a small brass speaker and a closed drawer | Background |
 | 14 | `gate-open` | The same gate standing open, one side off its hinge | Background |
 | 15 | `family-photo` | The whole family on the mansion steps, many years ago | Clue picture |
-| 16 | `nk-walk-back` | NK from behind: four walking poses, standing, and wondering | Character sheet |
+| 16 | `nk-walk-back` | NK walking on the spot, from behind | Short video |
+| 17 | `nk-side` | NK standing, from the side | Character |
+| 18 | `nk-walk-side` | NK walking on the spot, from the side | Short video |
+| 19 | `street-side` | The same street seen from the side, shops first and then the hedge, no people | Wide background |
 
-**Made so far:** `nk-coat-back`, `road`, `gate-closed`, `lock-close`, `gate-open` and `hall-dusty`. **First now**, for the interactive opening: `nk-walk-back`, `nk-faces` and `road-people`. After them come `bolt-pieces` (it replaces `bolt-off`, which is not used), `gadgets-bolt`, `family-photo` and `old-pictures-1`. The empty photo frame is a separate picture that Unity places on the wall of `hall-dusty`. The battery, phone, tablet, laptop and awake Bolt already exist. The blue coat is the navy blazer.
+**Made so far:** `nk-coat-back`, `road`, `gate-closed`, `lock-close`, `gate-open` and `hall-dusty`. **First now**, for the interactive opening: `nk-walk-back`, `nk-side`, `nk-walk-side`, `nk-faces`, `street-side` and `road-people`. After them come `bolt-pieces` (it replaces `bolt-off`, which is not used), `gadgets-bolt`, `family-photo` and `old-pictures-1`. The empty photo frame is a separate picture that Unity places on the wall of `hall-dusty`. The battery, phone, tablet, laptop and awake Bolt already exist. The blue coat is the navy blazer.
 
 ## Level 1: the gate lock (build this first)
 
@@ -587,6 +604,7 @@ Xcode 26 or later is needed to put the game on an iPhone ([Unity requirements](h
 | 2026-12-22 | The characters are NK, Tara, Bolt and Mrs. Finch, and the sign reads GADGET$HUB | Naveen |
 | 2026-12-22 | The story starts with NK finding a closed mansion and Bolt switched off | Naveen |
 | 2026-12-22 | After playing on a phone: NK must walk naturally, think and be curious, the road needs people, and the player interacts with the story | Naveen |
+| 2026-12-22 | The camera moves like a film: side, front, zoom in, zoom out and fades | Naveen |
 | 2026-12-22 | Bolt is found in pieces around the hall: head, body, arms and legs in different places | Naveen |
 | 2026-12-22 | Mrs. Finch's children are Oliver and Lucy (Naveen left the names to Claude) | Claude |
 | 2026-12-22 | Tara is a mischievous schoolgirl who loves AI and building robots; two friends (Mahi and Manav), Chicky the cat and daily activities are in the story | Naveen |
@@ -610,3 +628,4 @@ Xcode 26 or later is needed to put the game on an iPhone ([Unity requirements](h
 - **2026-12-22:** Replaced the hidden plan pages with a torn family photo, and added an old picture to every room.
 - **2026-12-22:** Bolt is now found in pieces, and levels 2 to 4 put him together. Named Mrs. Finch's children Oliver and Lucy.
 - **2026-12-22:** Naveen played level 1 on a phone. Wrote the interactive opening from the road to the lock.
+- **2026-12-22:** Turned the opening into six film shots, with NK's walk made from short videos.
