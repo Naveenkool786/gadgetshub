@@ -273,6 +273,23 @@ Naveen wants daily activities in the story **[Naveen]**. The proposal is a game 
 - Manav and Mahi make mistakes first, so the child is never the only one learning.
 - Words from the morning and school come back in the evening, which helps them stick.
 
+### Light through the day
+
+The light changes across the whole game: morning, afternoon, evening and night **[Naveen]**. It follows the game day above, not the clock on the phone, so a child who plays at bedtime still sees every part.
+
+| Light | When in the game day | How it looks | Everyday English, with Hindi help |
+|---|---|---|---|
+| **Morning** | Packing the school bag | Soft yellow, long light shadows | "Good morning!" सुप्रभात |
+| **Afternoon** | School, then arriving at the mansion | Bright and clear, short shadows | "Good afternoon!" नमस्ते |
+| **Evening** | Orders and repairs finishing, NK's call home | Orange and pink, lamps switch on | "Good evening!" शुभ संध्या |
+| **Night** | Bolt's memory and tomorrow's clue | Deep blue, warm windows, moon and stars | "Good night." शुभ रात्रि |
+
+**The opening is one journey into evening:** the road is in late afternoon, the gate in early evening, and the dusty hall at nightfall. Bolt waking up is the first warm light in the house. The next game day starts in the morning.
+
+**How it is made.** Unity changes the light and colour on the same picture: a colour tint, a soft light from the window side, glowing lamps and windows, and fading shadows. The light changes slowly between parts, never in the middle of an order, and gadgets on the board always keep their true colours, so colour words stay correct.
+
+**When a new picture is needed.** Only where the sky or strong sunlight is painted into the scene. So far that is one: a daytime version of the open gate, for the mornings and afternoons when the team comes back. It is not needed for level 1.
+
 ### Pictures each room needs
 
 All in the 2D cartoon style of the approved showroom scene. "Have" means Naveen has already made it.
@@ -416,7 +433,7 @@ One step at a time. Naveen sees the steps before anything is built, and tries ea
 - [ ] **4. Opening and room 1:** the road, the dusty hall, and three levels to wake Bolt
 - [ ] **5. Join them up:** rewards, saving, Mrs. Finch's arrival and the clue book
 - [ ] **6. Rooms 3 to 7:** one room at a time, each playable before the next is drawn
-- [ ] **7. The daily loop:** morning, school, mansion and evening, built once Tara has joined in room 5
+- [ ] **7. The daily loop:** morning, school, mansion and evening, with the light changing through the day, built once Tara has joined in room 5
 - [ ] **8. The ending:** the Heart and the grand opening
 - [ ] **9. Sound:** natural recorded voices, plus quiet music that drops when someone speaks
 - [ ] **10. App Store:** TestFlight, store page, age rating, privacy answers and submission
@@ -459,6 +476,7 @@ Xcode 26 or later is needed to put the game on an iPhone ([Unity requirements](h
 | 2026-12-22 | Tara is a mischievous schoolgirl who loves AI and building robots; two friends (Mahi and Manav), Chicky the cat and daily activities are in the story | Naveen |
 | 2026-12-22 | The character NK gets a fictional past and family, and builds AI gadgets for the community | Naveen |
 | 2026-12-22 | The gate lock is the first puzzle; finishing it gives the key that opens the gate | Naveen |
+| 2026-12-22 | The light changes through the day across the whole game: morning, afternoon, evening and night | Naveen |
 | 2026-12-22 | Age 6 to 9, Hindi as the help language, and all story details not marked [Naveen] | Proposed by Claude, not yet confirmed |
 
 ## Progress log
@@ -471,3 +489,4 @@ Xcode 26 or later is needed to put the game on an iPhone ([Unity requirements](h
 - **2026-12-22:** Added a fictional background and AI gadgets for the character NK.
 - **2026-12-22:** Wrote the prompts for the first six opening pictures.
 - **2026-12-22:** Made the gate lock the first puzzle, with an iron key as the reward.
+- **2026-12-22:** Added changing light through the game day.
