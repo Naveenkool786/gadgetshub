@@ -46,9 +46,10 @@ Lines marked **[Naveen]** come from Naveen. Everything else is Claude's proposal
 | **Bolt** | A robot found switched off, with parts missing and a broken memory **[Naveen]**. Brave, but frightened of feather dusters. | To remember who he is |
 | **Mrs. Finch** | About 70, very clever, with a family and secrets **[Naveen]**. She built the place. | To know what happened on its last night |
 | **Tara** | A mischievous, mysterious schoolgirl who joins later **[Naveen]**. She dreams of new technology and AI, and is very good at assembling robots and building things **[Naveen]**. | To build something nobody has built before |
-| **Tara's friends** | Funny, clumsy beginners from her school. Tara wants to help them get better, and they end up helping her **[Naveen]**. Proposed: two friends, **Golu** and **Pinky**. | To have an adventure, and a snack |
+| **Tara's friends** | Funny, clumsy beginners from her school. Tara wants to help them get better, and they end up helping her **[Naveen]**. There are two, one boy and one girl **[Naveen]**. Proposed names: **Rohan** and **Mia**. | To have an adventure, and a snack |
+| **Chicky** | Tara's pet cat **[Naveen]**. Goes where she is told not to, and naps on warm gadgets. | The warmest spot in the house |
 
-**Golu** always carries snacks and bumps into things, and his accidents keep finding secrets. **Pinky** mixes up English words that sound alike, so she brings a *stamp* when someone asks for a *lamp*. The child helps her hear the difference, and she improves as the child does. Nobody in the game ever calls them slow or stupid.
+**Rohan** always carries snacks and bumps into things, and his accidents keep finding secrets. **Mia** mixes up English words that sound alike, so she brings a *stamp* when someone asks for a *lamp*. The child helps her hear the difference, and she improves as the child does. Nobody in the game ever calls them slow or stupid.
 
 **The child** plays as the team's helper: listening, merging the right parts and choosing how each room looks.
 
@@ -153,7 +154,7 @@ Every room also has **NK's new idea**: NK does not only repair the old gadget, b
 
 ### Room 5: the phone hub (Tara arrives)
 
-**What happens.** Every phone rings at once. NK picks one up, and a girl says, "Finally! I have been calling you for days." She is standing at the front door with her lunch-box receiver. Tara has followed the signal **[Naveen: she comes later]**. Within a minute she has opened Bolt's back panel, fixed his squeaky arm and asked eleven questions. Mrs. Finch watches her and smiles for the first time: Tara is just like she was at that age.
+**What happens.** Every phone rings at once. NK picks one up, and a girl says, "Finally! I have been calling you for days." She is standing at the front door with her lunch-box receiver, and Chicky the cat is asleep in her school bag. Tara has followed the signal **[Naveen: she comes later]**. Within a minute she has opened Bolt's back panel, fixed his squeaky arm and asked eleven questions. Mrs. Finch watches her and smiles for the first time: Tara is just like she was at that age.
 
 **The ghost.** The ringing: Tara's home-made machine was answering Bolt's signal, and it called every phone in the house.
 
@@ -167,13 +168,13 @@ Every room also has **NK's new idea**: NK does not only repair the old gadget, b
 
 ### Room 6: the hidden classroom, the computer and AI hub
 
-**What happens.** Tara has told her friends about the mansion, and brings them along **[Naveen: friends come and find something]**. NK says, "Did you ask at home first?" They had not, so they go and ask, and come back with a note and samosas. Golu leans on a bookcase to eat one. The bookcase turns round, and he disappears. Behind it is **the room NK missed**: the door from the painted wall, and a whole classroom of old computers where Mrs. Finch used to teach the neighbourhood's children.
+**What happens.** Tara has told her friends about the mansion, and brings them along **[Naveen: friends come and find something]**. NK says, "Did you ask at home first?" They had not, so they go and ask, and come back with a note and samosas. Then Chicky the cat slips through a gap in the wall and is gone. Rohan leans on the bookcase to call her, it turns round, and he disappears too. Behind it is **the room NK missed**: the door from the painted wall, and a whole classroom of old computers where Mrs. Finch used to teach the neighbourhood's children.
 
-The old computer asks for a password. Pinky types "fiends" by mistake. Mrs. Finch laughs: "Nearly! It was always *friends*."
+The old computer asks for a password. Mia types "fiends" by mistake. Mrs. Finch laughs: "Nearly! It was always *friends*."
 
 **Tara's big idea.** Bolt cannot remember, but he can learn. Tara builds him a small AI helper, and the child teaches it by showing it the right picture for each English word. This shows children simply what AI is: it learns from examples, and it can be wrong.
 
-**The ghost.** A keyboard typing by itself: a robot mouse running over the keys.
+**The ghost.** A keyboard typing by itself: a robot mouse running over the keys. Chicky chases it for the rest of the game and never catches it.
 
 **Merge goal.** mouse → keyboard → computer, and paper → printer → book. Orders have nine words: "Put the small book next to the big printer."
 
@@ -195,7 +196,7 @@ The old computer asks for a password. Pinky types "fiends" by mistake. Mrs. Finc
 
 **The clue.** Bolt's memory is whole: **"She made me to help people."** The kind hands were hers.
 
-**NK's new idea.** Tara and NK build a new helper robot together from Rose's plans, with Golu and Pinky handing them the parts. This time they bring the right ones.
+**NK's new idea.** Tara and NK build a new helper robot together from Rose's plans, with Rohan and Mia handing them the parts. This time they bring the right ones.
 
 ### Ending: the Heart and the grand opening
 
@@ -211,8 +212,8 @@ Naveen wants daily activities in the story **[Naveen]**. The proposal is a game 
 
 | Part of the day | What the child does | Everyday English | With Hindi help |
 |---|---|---|---|
-| **Morning** | Packs Tara's school bag from a spoken list and greets people | "Good morning!", breakfast, school bag, water bottle, "Don't forget your pencil." | सुप्रभात, नाश्ता, स्कूल बैग, पानी की बोतल, पेंसिल |
-| **School** | Helps Tara, Golu and Pinky with a small class project, which goes wrong in a funny way | teacher, notebook, scissors, glue, friend, "May I come in?" | शिक्षक, कॉपी, कैंची, गोंद, दोस्त, क्या मैं अंदर आ सकती हूँ? |
+| **Morning** | Packs Tara's school bag from a spoken list, takes Chicky out of it, and greets people | "Good morning!", cat, breakfast, school bag, water bottle, "Don't forget your pencil." | सुप्रभात, बिल्ली, नाश्ता, स्कूल बैग, पानी की बोतल, पेंसिल |
+| **School** | Helps Tara, Rohan and Mia with a small class project, which goes wrong in a funny way | teacher, notebook, scissors, glue, friend, "May I come in?" | शिक्षक, कॉपी, कैंची, गोंद, दोस्त, क्या मैं अंदर आ सकती हूँ? |
 | **Afternoon** | Goes to the mansion, takes orders, merges gadgets and repairs a room | The words of the current room | As listed for each room |
 | **Evening** | Hears one of Bolt's memories and gets a clue for tomorrow | dinner, homework, moon, "Good night.", "See you tomorrow." | रात का खाना, गृहकार्य, चाँद, शुभ रात्रि, कल मिलेंगे |
 
@@ -222,8 +223,8 @@ Naveen wants daily activities in the story **[Naveen]**. The proposal is a game 
 |---|---|---|
 | Monday | Tara's flying lunch box delivers everyone the wrong lunch | A small motor |
 | Tuesday | She "improves" the school bell, and it plays a pop song | The bell's old speaker |
-| Wednesday | Golu's painting robot paints the teacher's chair, and then Golu | Paint for the current room |
-| Thursday | Pinky's ball machine throws socks instead of balls | A spring |
+| Wednesday | Rohan's painting robot paints the teacher's chair, and then Rohan | Paint for the current room |
+| Thursday | Mia's ball machine throws socks instead of balls | A spring |
 | Friday | Show and tell: Bolt comes to school in a uniform as "the new boy" | New friends who want to visit |
 | Saturday | A trip to the second-hand market | Old gadgets to mend |
 | Sunday | A rest day: a picnic on the mansion steps | A story from Mrs. Finch |
@@ -233,7 +234,7 @@ Naveen wants daily activities in the story **[Naveen]**. The proposal is a game 
 - Mischief is harmless, and Tara always helps to put it right.
 - The friends ask at home before they visit, and an adult is always there.
 - A game day starts whenever the child wants. Missing a day loses nothing, and nothing tells the child off for being away.
-- Golu and Pinky make mistakes first, so the child is never the only one learning.
+- Rohan and Mia make mistakes first, so the child is never the only one learning.
 - Words from the morning and school come back in the evening, which helps them stick.
 
 ### Pictures each room needs
@@ -247,8 +248,8 @@ All in the 2D cartoon style of the approved showroom scene. "Have" means Naveen 
 | 2. Showroom | dusty showroom with a blank sign, alarm clock | `background`, `gadgets-1`, `gadgets-2`, `naveen-apron`, `finch-wait` |
 | 3. Sound hub | room dusty and restored, 5 new gadgets, drummer toy, Harold and Rose memory | bell |
 | 4. Light hub | room dark and restored, 5 new gadgets, painted wall with the lost door, storm memory | bulb from the opening set |
-| 5. Phone hub | room dusty and restored, 5 new gadgets, `tara-school` (uniform, school bag, lunch-box receiver), old letter | `tara-hello`, phone |
-| 6. Hidden classroom | turning bookcase, room dusty and restored, 6 new gadgets, robot mouse, Harold's note, Golu, Pinky | `tara-hello` |
+| 5. Phone hub | room dusty and restored, 5 new gadgets, `tara-school` (uniform, school bag, lunch-box receiver), Chicky, old letter | `tara-hello`, phone |
+| 6. Hidden classroom | turning bookcase, room dusty and restored, 6 new gadgets, robot mouse, Harold's note, Rohan, Mia | `tara-hello` |
 | Daily loop | Tara's bedroom, classroom, school gate, market, Bolt in uniform, teacher, about 8 school things | all characters |
 | 7. Robot workshop | room dusty and restored, 6 new gadgets, Pip, radio with its back open, Bolt's first drawing | radio, key |
 | Ending | the Heart, mansion lit up with the crowd | all characters |
@@ -269,7 +270,7 @@ These cover everything from the road to Bolt waking up, in the order to make the
 | 8 | `road-people` | Four people walking, one of them a small boy pointing | Character sheet |
 | 9 | `ghost-vacuum` | A vacuum cleaner under a white bed sheet, looking silly | Character |
 | 10 | `memory-1` | An old photo: two kind hands holding a screwdriver, no face | Clue picture |
-| 11 | `tara-signal` | A dark bedroom full of wires, a girl's hand on a glowing receiver made from a lunch box, no face | Clue picture |
+| 11 | `tara-signal` | A dark bedroom full of wires, a girl's hand on a glowing receiver made from a lunch box, a cat's tail beside it, no face | Clue picture |
 | 12 | `hall-restored` | The same hall, clean, warm and bright | Background |
 
 Pictures 1 to 6 are enough for a first playable opening. The battery and awake Bolt already exist. "Blue coat" is taken to mean the navy blazer from Naveen's own pictures, unless Naveen wants a longer coat.
@@ -343,7 +344,7 @@ Xcode 26 or later is needed to put the game on an iPhone ([Unity requirements](h
 | 2026-12-22 | The whole game is a 2D cartoon in the style of Naveen's pictures | Naveen |
 | 2026-12-22 | The characters are NK, Tara, Bolt and Mrs. Finch, and the sign reads GADGET$HUB | Naveen |
 | 2026-12-22 | The story starts with NK finding a closed mansion and Bolt switched off | Naveen |
-| 2026-12-22 | Tara is a mischievous schoolgirl who loves AI and building robots; her friends and daily activities are in the story | Naveen |
+| 2026-12-22 | Tara is a mischievous schoolgirl who loves AI and building robots; two friends (a boy and a girl), Chicky the cat and daily activities are in the story | Naveen |
 | 2026-12-22 | Age 6 to 9, Hindi as the help language, and all story details not marked [Naveen] | Proposed by Claude, not yet confirmed |
 
 ## Progress log
@@ -352,4 +353,4 @@ Xcode 26 or later is needed to put the game on an iPhone ([Unity requirements](h
 - **2026-12-22:** Made one garden drawing. Naveen did not like it.
 - **2026-12-22:** Moved the setting from a garden back to GadgetsHub's own showroom, after Naveen's correction.
 - **2026-12-22:** Replaced "The Light at Midnight" with Naveen's mansion story, written room by room.
-- **2026-12-22:** Tara is no longer Mrs. Finch's granddaughter. Added her school, friends, the hidden classroom and the daily loop.
+- **2026-12-22:** Tara is no longer Mrs. Finch's granddaughter. Added her school, friends, two friends, Chicky the cat, the hidden classroom and the daily loop.
