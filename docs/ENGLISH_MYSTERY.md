@@ -1,8 +1,8 @@
 # English Mystery: game plan and progress
 
-A new mode for GadgetsHub in which a child listens to a visitor in English, makes the item they asked for, repairs a garden and solves a gentle mystery.
+GadgetsHub, rebuilt in Unity for the iPhone, starting with a garden in which a child listens to a visitor in English, makes the item they asked for, repairs a garden and solves a gentle mystery.
 
-**Status:** plan written, waiting for Naveen's go-ahead on step 1. No game code has changed yet.
+**Status:** first garden picture made, waiting for Naveen to approve the look. No Unity project exists yet.
 
 ## The idea
 
@@ -12,10 +12,10 @@ Behind Tara's Smartphone Gallery there is an old garden, overgrown and locked fo
 |---|---|---|
 | **Listen** | Hears "A flower, please." with no picture at first | New |
 | **Merge** | Joins two matching items to make the next one, until they have the right item | New small board |
-| **Restore** | Spends earned coins and stars on repairing the garden, and picks one of three designs for each part | The game's existing build-and-choose system, with a new garden scene |
+| **Restore** | Spends earned coins and stars on repairing the garden, and picks one of three designs for each part | Rebuilt from today's gallery, where the player builds a part and picks a design |
 | **Discover** | Finds one clue after each repair and listens to it | New story |
 
-The match-3 levels, gallery, collections, Transport World and PlayerHub stay as they are. The garden opens from its own button on the home screen.
+The garden is built first. The match-3 levels, gallery, collections, Transport World and PlayerHub follow one at a time, each only when Naveen asks for it.
 
 ## The feel
 
@@ -27,7 +27,7 @@ Naveen wants it to feel like Gardenscapes and Garden Getaway. What that means he
 | Friendly characters talk to you | Tara and Bolt greet the child in the garden, with speech the child can hear |
 | Orders sit above a merge board | A visitor's portrait and spoken order sit above the board |
 | Broken places are restored with a glow | Each repair changes from overgrown to beautiful while the child watches |
-| Three designs to choose from | The same, using the system the gallery already has |
+| Three designs to choose from | The same, as in today's gallery |
 | Clues appear as taped photos | A clue book with original pictures and one spoken sentence each |
 | Rounded, shiny, 3D-looking art | A richer style than today's flat gallery, settled by one sample first |
 
@@ -92,13 +92,13 @@ Battery, lamp, robot and cup sound almost the same in both languages, which give
 
 ## Step 1: one visitor, ten words
 
-Step 1 has two parts, and the picture comes first.
+Step 1 has three parts, and the picture comes first.
 
 ### 1a. One picture of the garden
 
-A single still picture of the garden gate with Tara, Bolt and the first visitor, Mrs. Finch, plus one merge item (the flower). It exists only to agree the look. Nothing else is drawn until Naveen likes it.
+A single still picture of the garden gate with Tara, Bolt and the first visitor, Mrs. Finch. It exists only to agree the look. Nothing else is drawn until Naveen likes it.
 
-### 1b. The first playable order
+### 1c. The first playable order
 
 The smallest version worth playing, about three minutes long.
 
@@ -123,16 +123,17 @@ The smallest version worth playing, about three minutes long.
 - The three orders can be completed by touch on an iPhone.
 - A full board never traps the child, because any item can go back into the garden box.
 - Any order can be heard again, and the written words appear when the voice is off or unavailable.
-- The merge and order rules have automatic tests, and the existing 94 tests still pass.
+- The merge and order rules have automatic tests.
 
-**Left out on purpose:** coins, saving, more visitors, music and moving 3D. Step 1 does not touch a player's saved game.
+**Left out on purpose:** coins, saving, more visitors, and music. 
 
 ## App Store only
 
 The game is being made for the iPhone App Store. There is no separate web version to make first, and nothing is built twice.
 
-- **One game, one codebase.** The existing GadgetsHub code is packaged as an iPhone app with Capacitor, which was already on the README roadmap. Rebuilding in Unity or Swift would mean making the current game again.
-- **iPhone from the first playable step.** Step 1b is designed for and tried on an iPhone, held sideways like today's home screen. A computer browser is only a workbench for development.
+- **Rebuilt in Unity.** Naveen chose this on 2026-12-22 over packaging the existing code. Unity gives stronger 3D tools for the garden look. The cost is that today's code cannot be reused directly.
+- **What carries over:** the characters, story, item lists, level designs, prices and rules. Today's code and tests are the reference when each part is rebuilt.
+- **iPhone from the first playable step.** Step 1c is tried on an iPhone, held sideways like today's home screen.
 - **No more web releases** are planned. The existing web link is left alone unless Naveen wants it taken down.
 
 **Apple rules that shape the design** ([App Review Guidelines](https://developer.apple.com/app-store/review/guidelines/), read 2026-12-22):
@@ -146,25 +147,27 @@ The game is being made for the iPhone App Store. There is no separate web versio
 
 PlayerHub's fighting could affect the age rating and whether the Kids Category suits the app. That needs a decision before submission, not now.
 
-**What Naveen will need:** a Mac with Xcode, and a paid Apple Developer Program membership before testing through TestFlight or submitting. [Capacitor 9](https://capacitorjs.com/docs/getting-started/environment-setup) asks for Xcode 27 or later. The app can only be built on a Mac, so that part runs on Naveen's MacBook.
+**What Naveen will need:** a Mac with Unity (including its iOS Build Support module) and Xcode, version 26 or later ([Unity requirements](https://docs.unity.com/en-us/engine/6000.7/manual/get-started/install-and-upgrade/getting-started-installing-unity/system-requirements)), plus a paid Apple Developer Program membership before testing through TestFlight or submitting. The Unity project is built on Naveen's Mac.
 
 ## All the steps
 
 One step at a time. Each ends with something Naveen can try before the next one starts.
 
 - [x] **0. Plan:** this file
-- [ ] **1a. One picture:** the garden gate, Mrs. Finch and a flower, for Naveen to approve the look
-- [ ] **1b. First playable:** one visitor, ten words, the first clue, running as an app on Naveen's iPhone
+- [ ] **1a. One picture:** the garden gate with Tara, Bolt and Mrs. Finch. Made on 2026-12-22 and saved as [`garden-look-1.png`](garden-look-1.png); waiting for Naveen's approval
+- [ ] **1b. Empty Unity project:** created on Naveen's Mac, set up for iPhone, and opening on the phone
+- [ ] **1c. First playable:** one visitor, ten words, the first clue, running as an app on Naveen's iPhone
 - [ ] **2. Rewards and saving:** orders pay coins and stars, and progress is remembered
 - [ ] **3. The full mystery:** the garden scene with six repairs and three designs each, six clues, a clue book, and Pip as a pet
 - [ ] **4. Chapters 2 to 4:** colours, numbers, places, and missed words coming back
-- [ ] **5. Sound:** clear recorded voices, plus quiet music that drops when someone speaks
-- [ ] **6. 3D moments:** turn a finished item around in 3D, and see the hidden greenhouse in 3D
-- [ ] **7. App Store:** TestFlight with a few families, then the store page, age rating, privacy answers and submission
+- [ ] **5. Sound:** better recorded voices, plus quiet music that drops when someone speaks
+- [ ] **6. Showpiece moments:** turn a finished item around, and walk into the hidden greenhouse
+- [ ] **7. The rest of GadgetsHub:** match-3 levels, gallery, collections, Transport World and PlayerHub, one at a time and only the parts Naveen still wants
+- [ ] **8. App Store:** TestFlight with a few families, then the store page, age rating, privacy answers and submission
 
 ## Four ways of looking at it
 
-- **Technical:** the mode is small, loads only when opened, and is separate from the match-3 code, so it cannot break it.
+- **Technical:** starting with one small loop proves Unity, the iPhone build and the voices before the bigger parts are rebuilt.
 - **People:** a child can start without reading, cannot fail, and can play with a parent listening along.
 - **Interest:** every order moves the story, and each repair ends on a question.
 - **Educational:** the child has to understand the English to know what to make.
@@ -175,16 +178,15 @@ All characters, items and story are original. Gardenscapes and Garden Getaway ar
 
 ## Technical notes
 
-- Register the mode as a module of Gadgets World (`gadgets:garden` in `src/modules/registry.ts`), loaded on demand like PlayerHub.
-- Put the code in `src/garden/`: pure rules in `logic/`, words and orders as data, and React screens. Keep the rules free of React and Phaser, like the match-3 engine.
-- Draw the board in React and CSS. Phaser is about 330 KB compressed and a 5 × 4 board does not need it.
-- The richer art probably needs image files; today's art is drawn in code. Keep them small, because the installed game stores everything for offline play.
-- Step 1 speaks with the device's built-in voice (`speechSynthesis`), started by a tap. Voices differ between devices, and so it must be tested inside the iPhone app early. If it is unreliable there, use the iPhone's own speech through a Capacitor plugin. Step 5 replaces it with recorded files that also work offline.
-- Today's game font has no Hindi letters. Add an open-licence font that has them, stored inside the app.
-- Hindi needs its own voice. Check on a real iPhone that the built-in Hindi voice is present and clear.
-- The voice needs its own on/off setting, separate from sound effects.
-- Step 2 sends rewards through `applyAction()` and moves the save from version 5 to 6, with a migration and tests.
-- Add the garden in step 3 as a new venue and living scene (`src/living/scenes.ts`). That system already handles repairs, three designs each, and characters walking to the job. Clues are new.
+- Unity 6.7 LTS with the Universal Render Pipeline, in 3D, with a fixed camera so scenes can be tuned to run well on older iPhones.
+- Proposed home for the project: a `unity/` folder in this repository, beside today's web code. This repository is public, so bought assets must not be committed to it.
+- Keep the merge and order rules in plain C#, separate from scenes and visuals, so they can be tested without running the game. This copies how today's match-3 engine is kept separate.
+- Words, orders and story lines are data, using Unity's Localization package with English and Hindi tables.
+- Hindi letters join and change shape. Check early that Unity's text shows words such as पेड़ and फव्वारा correctly with the chosen font. If not, find another text method before building screens.
+- Unity has no built-in speech on iPhone, so use recorded voice files for the ten words and orders from step 1c. They also work offline and sound the same on every phone.
+- Voices need their own on/off setting, separate from sound effects.
+- Players' progress in the web version does not move to the app.
+- The first garden picture was drawn in 3D with code, as a look to aim for. Its models still have to be made for Unity.
 
 ## Decisions
 
@@ -196,7 +198,7 @@ All characters, items and story are original. Gardenscapes and Garden Getaway ar
 | 2026-12-22 | App Store only, no web version first | Naveen |
 | 2026-12-22 | English plus Hindi | Naveen |
 | 2026-12-22 | English is what children learn; Hindi is the help language | Claude's reading, not yet confirmed |
-| 2026-12-22 | Package the existing code as an iPhone app instead of rebuilding it | Proposed by Claude, not yet confirmed |
+| 2026-12-22 | Rebuild GadgetsHub in Unity | Naveen |
 | 2026-12-22 | Age 6 to 9, a garden behind the gallery, the story and the ten words | Proposed by Claude, not yet confirmed |
 
 ## Progress log
@@ -204,3 +206,4 @@ All characters, items and story are original. Gardenscapes and Garden Getaway ar
 - **2026-12-22:** Read the game's code, checked that it builds and its 94 tests pass, studied the 14 reference screenshots, and wrote this plan. Reworked it the same day around a garden, after Naveen described the feel.
 - **2026-12-22:** Changed the plan to App Store only and checked Apple's current rules for children's apps.
 - **2026-12-22:** Added Hindi as the help language.
+- **2026-12-22:** Changed the plan to a Unity rebuild and made the first garden picture.
