@@ -67,9 +67,28 @@ Learning rules:
 
 - The child hears the order first. The picture is a hint, not the starting point.
 - Tapping any item says its name, so playing teaches the words.
-- A wrong item costs nothing. The first miss repeats the order slowly, the second shows the written words, and the third shows the picture.
+- A wrong item costs nothing. The first miss repeats the order slowly, the second shows the written words, and the third shows the picture with the Hindi word.
 - Words that were missed come back in later orders.
 - There are no timers, no lives and nothing to buy with real money in this mode.
+
+## English plus Hindi
+
+Children learn English, and Hindi helps them when they are stuck. Orders are always spoken in English first, so the child still has to listen.
+
+- **Hindi help button:** a tap says the word or sentence in Hindi and shows it in Hindi script. Using it costs nothing.
+- **Story and instructions:** spoken in English, with the Hindi one tap away, so a beginner can still follow the mystery.
+- **Menus and parents' page:** can be switched between English and Hindi.
+- **Later languages:** all words live in one data file, so another help language can be added without changing the game.
+
+| English | Hindi | English | Hindi |
+|---|---|---|---|
+| seed | बीज | robot | रोबोट |
+| flower | फूल | cup | कप |
+| tree | पेड़ | bucket | बाल्टी |
+| battery | बैटरी | fountain | फव्वारा |
+| lamp | लैंप | key | चाबी |
+
+Battery, lamp, robot and cup sound almost the same in both languages, which gives beginners some easy early wins. A Hindi speaker should check every line before release.
 
 ## Step 1: one visitor, ten words
 
@@ -161,6 +180,8 @@ All characters, items and story are original. Gardenscapes and Garden Getaway ar
 - Draw the board in React and CSS. Phaser is about 330 KB compressed and a 5 × 4 board does not need it.
 - The richer art probably needs image files; today's art is drawn in code. Keep them small, because the installed game stores everything for offline play.
 - Step 1 speaks with the device's built-in voice (`speechSynthesis`), started by a tap. Voices differ between devices, and so it must be tested inside the iPhone app early. If it is unreliable there, use the iPhone's own speech through a Capacitor plugin. Step 5 replaces it with recorded files that also work offline.
+- Today's game font has no Hindi letters. Add an open-licence font that has them, stored inside the app.
+- Hindi needs its own voice. Check on a real iPhone that the built-in Hindi voice is present and clear.
 - The voice needs its own on/off setting, separate from sound effects.
 - Step 2 sends rewards through `applyAction()` and moves the save from version 5 to 6, with a migration and tests.
 - Add the garden in step 3 as a new venue and living scene (`src/living/scenes.ts`). That system already handles repairs, three designs each, and characters walking to the job. Clues are new.
@@ -173,6 +194,8 @@ All characters, items and story are original. Gardenscapes and Garden Getaway ar
 | 2026-12-22 | Build it step by step, not all at once | Naveen |
 | 2026-12-22 | It should feel like Gardenscapes and Garden Getaway | Naveen |
 | 2026-12-22 | App Store only, no web version first | Naveen |
+| 2026-12-22 | English plus Hindi | Naveen |
+| 2026-12-22 | English is what children learn; Hindi is the help language | Claude's reading, not yet confirmed |
 | 2026-12-22 | Package the existing code as an iPhone app instead of rebuilding it | Proposed by Claude, not yet confirmed |
 | 2026-12-22 | Age 6 to 9, a garden behind the gallery, the story and the ten words | Proposed by Claude, not yet confirmed |
 
@@ -180,3 +203,4 @@ All characters, items and story are original. Gardenscapes and Garden Getaway ar
 
 - **2026-12-22:** Read the game's code, checked that it builds and its 94 tests pass, studied the 14 reference screenshots, and wrote this plan. Reworked it the same day around a garden, after Naveen described the feel.
 - **2026-12-22:** Changed the plan to App Store only and checked Apple's current rules for children's apps.
+- **2026-12-22:** Added Hindi as the help language.
