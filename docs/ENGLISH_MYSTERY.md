@@ -12,7 +12,7 @@ NK finds a mansion that has been closed for ten years and a robot who cannot rem
 |---|---|
 | **Listen** | Hears "A lamp, please." with no picture at first |
 | **Merge** | Joins two matching gadgets to make the next one, until they have the right item |
-| **Restore** | Spends earned coins and stars on repairs, and picks one of three designs for each |
+| **Restore** | Spends earned coins on repairs, and picks one of three designs for each |
 | **Discover** | Finds one clue after each repair and listens to it |
 
 ## The feel
@@ -28,7 +28,7 @@ Gardenscapes and Garden Getaway are the reference for feel and polish, not for t
 | Three designs to choose from | The same, as in today's gallery |
 | Clues appear as taped photos | A clue book with original pictures and one spoken sentence each |
 
-Left out: timers, limited offers, paid boosters and crowded event buttons, because they distract a child who is listening to English.
+Left out: timers, limited offers and crowded event buttons, because they distract a child who is listening to English.
 
 ## Who it is for
 
@@ -250,7 +250,7 @@ The camera ideas are Naveen's. These six shots are proposed and wait for a yes. 
 | 3 | Two **arms** and two **legs**: "Look behind the radio." "Look on the stairs." "Look next to the clock." "Look in the box." | "A screwdriver, please." | screw + screw = screwdriver | Arms and legs go on. He stands up, waves, and walks into the wall, because he has no head yet | 4 |
 | 4 | His **head**: the vacuum cleaner has rolled away with it. "Look under the stairs." | "Two blue eyes, please." | bulb + bulb = eye | The head goes on, the eyes light up, and Bolt wakes | 6 |
 
-A wrong tap is never punished: something small and funny happens, such as a clock that sneezes dust, and the voice repeats the clue. After two wrong taps the right place wobbles. The parts are safe to find and always look like toy parts, never like something hurt.
+A wrong tap gives the little earthquake, and something small and funny happens with it, such as a clock that sneezes dust, and the voice repeats the clue. The shake and hint rules are in **Wrong taps, stars and hints**. The parts are safe to find and always look like toy parts, never like something hurt.
 
 **English and Hindi.** head सिर, body शरीर, arm बाँह, leg टाँग, eye आँख; wire तार, battery बैटरी, screw पेंच, screwdriver पेचकस, bulb बल्ब; under के नीचे, behind के पीछे, on पर, in में, next to के बगल में.
 
@@ -560,6 +560,48 @@ After the laptop, the board folds away. The lock plays three happy notes and sha
 - Voice, repeat and Hindi work on every line, and the level can be played with the sound off.
 - The order and merge rules have automatic tests.
 
+## Wrong taps, stars and hints
+
+Naveen's rules **[Naveen]**: a tap on something that cannot be tapped shakes the screen like a little earthquake and vibrates the phone; the player is then offered a hint; one hint costs 1 star; a pack of 10 hints costs $1. Everything else here is proposed.
+
+**The little earthquake.** The picture shakes for about a third of a second, with one short vibration and a soft "thud". It happens at most once a second, so fast tapping does not shake the screen all the time. Nothing is lost. It does not happen while the child is dragging an item, or when a wrong item is given to an order (that item slides back, as before). Settings have separate switches for shaking and vibration, and the shake turns off when the phone is set to reduce motion.
+
+**After a wrong tap** the hint button, a light bulb with a star, glows. It never opens by itself.
+
+**What is always free**
+
+- Hearing the line again, slowly or normally
+- The English words on screen, and the Hindi help
+- All help in the opening and in level 1, including the wobble after six seconds and the hand, because the child is still learning how to play
+
+**What a hint does, from level 2.** It shows the exact next step: the right place wobbles and lights up, or a hand shows the right merge. From level 2 this replaces the free wobble. The button always shows the price, 1 star.
+
+**Nobody gets stuck.** With no stars and no hints left, the same help comes free after 30 seconds without progress. A child never needs to pay to finish the story.
+
+**How stars are earned**
+
+| What the child does | Stars |
+|---|---|
+| Starts the game | 3, as a gift |
+| Finishes an order | 1 |
+| Finishes a level for the first time | 1 more |
+| Finds a clue | 1 |
+
+Stars are for hints. Coins are for repairing and decorating. Asking for Hindi or a repeat never costs a star.
+
+**The hint pack: 10 hints for $1.** It is an Apple In-App Purchase, built later with the App Store step, not in the opening. Apple's rules, read 2026-12-22, mean:
+
+- In the Kids Category, purchases must be in a separate area behind a **parental gate**, a task only an adult can do, such as a sum ([guideline 1.3](https://developer.apple.com/app-store/review/guidelines/), [Apple on kids' apps](https://developer.apple.com/kids/)). So the pack is in "For parents", and the child never sees a price or a "buy" button during play.
+- The gate has a spoken line, because some children cannot read yet: "Please ask a grown-up." कृपया किसी बड़े से पूछिए।
+- With **Ask to Buy**, a parent may approve later, so the hints arrive when Apple confirms the purchase.
+- Bought hints may never expire ([guideline 3.1.1](https://developer.apple.com/app-store/review/guidelines/)). They are counted separately from stars, and stars are used first. We also need to keep them safe if the family changes phone.
+- The pack always gives exactly 10 hints. Nothing is random.
+- No pop-up, countdown or character ever asks a child to buy.
+
+**Open for Naveen:** whether the pack goes in the parents' area of a Kids Category app (recommended).
+
+**It is finished when** wrong taps shake and vibrate once, a hint takes exactly 1 star and only when it shows something, the free help above costs nothing, a child with 0 stars can still finish every level, and the star rules have automatic tests.
+
 ## How the English grows
 
 | Rooms | Length of an order | Example | New skill |
@@ -603,7 +645,8 @@ No web version comes first. Today's web code is the reference for characters, it
 
 From Apple's [App Review Guidelines](https://developer.apple.com/app-store/review/guidelines/), read 2026-12-22:
 
-- Kids Category apps keep outside links and purchases behind a parental gate, so the children's part has none.
+- Kids Category apps keep outside links and purchases behind a parental gate, so the children's part has none. The hint pack is in the parents' area only.
+- Apps outside the Kids Category cannot suggest in their name, icon, pictures or description that they are mainly for children.
 - Apps for children should not include third-party analytics or ads, so this uses neither.
 - Once in the Kids Category, updates must keep following its rules, so choose the category before the first submission. PlayerHub's fighting may affect this and the age rating.
 
@@ -634,6 +677,7 @@ Xcode 26 or later is needed to put the game on an iPhone ([Unity requirements](h
 | 2026-12-22 | After playing on a phone: NK must walk naturally, think and be curious, the road needs people, and the player interacts with the story | Naveen |
 | 2026-12-22 | The camera moves like a film: side, front, zoom in, zoom out and fades | Naveen |
 | 2026-12-22 | The game opens with clouds parting, dim light turning bright, and NK coming into a busy town with a bus, a motorcycle and their sounds. The 15-second version is agreed. | Naveen |
+| 2026-12-22 | A wrong tap gives a little earthquake and a vibration; a hint costs 1 star; 10 hints cost $1 | Naveen |
 | 2026-12-22 | Bolt is found in pieces around the hall: head, body, arms and legs in different places | Naveen |
 | 2026-12-22 | Mrs. Finch's children are Oliver and Lucy (Naveen left the names to Claude) | Claude |
 | 2026-12-22 | Tara is a mischievous schoolgirl who loves AI and building robots; two friends (Mahi and Manav), Chicky the cat and daily activities are in the story | Naveen |
@@ -659,3 +703,4 @@ Xcode 26 or later is needed to put the game on an iPhone ([Unity requirements](h
 - **2026-12-22:** Naveen played level 1 on a phone. Wrote the interactive opening from the road to the lock.
 - **2026-12-22:** Turned the opening into six film shots, with NK's walk made from short videos.
 - **2026-12-22:** Added the cloud and town intro, with a list of sounds.
+- **2026-12-22:** Added wrong taps, stars, hints and the hint pack, checked against Apple's rules for children's apps.
