@@ -151,7 +151,7 @@ Naveen's idea: something mysterious, clouds opening to the left and right, a dim
 | 4 to 7 | The clouds slide to the left and to the right. The light grows, and the sign **GADGET$HUB** glows and fades. | A rising chime. A voice whispers the name. | |
 | 7 to 12 | The light becomes a bright, busy town. A motorcycle rides past, a bicycle comes the other way, people walk. The bus arrives and stops. | All the town sounds, one after another | Can tap the bus, motorcycle or bicycle: it makes its sound and says its name |
 | 12 to 15 | The bus drives away, and NK is standing there with his bag. It is his first day in this town. | NK: "Hello, new town!" नमस्ते, नए शहर! | |
-| Then | NK turns into the old road (shot 1). The sounds stop one by one, until only his steps are left. | Motorcycle gone, bus gone, voices gone, birds gone | Shot 1 begins |
+| Then | NK walks through the town (shot 1), then turns into the old road (shot 2). There the sounds stop one by one, until only his steps are left. | Motorcycle gone, bus gone, voices gone, birds gone | Shot 1 begins |
 
 **Why it is mysterious.** The town is loud and bright, and one street away it is quiet. The small light in the clouds is the same light that later blinks in the mansion window, in the same rhythm. The child has already seen it, and NK has not.
 
@@ -166,12 +166,12 @@ Naveen's idea: something mysterious, clouds opening to the left and right, a dim
 
 Every sound must be recorded for us or have a licence that allows use in a paid app. No sound is loud or sudden.
 
-**Part 1: the friendly road** (shots 1 to 3, late afternoon)
+**Part 1: the town and the old road** (shots 1 to 3, afternoon turning to evening)
 
 | # | What happens | Who | English | Hindi help | The child |
 |---|---|---|---|---|---|
-| 1 | NK walks up the road. Townspeople walk past, and a flower seller waves. | Flower seller | "Good evening!" | शुभ संध्या! | Chooses NK's answer: **"Good evening!"** or **"Hello! Nice flowers!"** नमस्ते! सुंदर फूल! |
-| 2 | She laughs, and a petal lands on NK's shoulder. Then the street lamp flickers, and everyone looks up at the mansion. | Old man | "Oh! Time to go home!" | अरे! घर जाने का समय! | Watches the people hurry off. Three doors close: click, click, click. |
+| 1 | NK walks through the busy town. People walk past, and a flower seller waves. | Flower seller | "Good afternoon!" | नमस्ते! | Chooses NK's answer: **"Good afternoon!"** or **"Hello! Nice flowers!"** नमस्ते! सुंदर फूल! |
+| 2 | NK turns into the old road, and it gets quieter. The last two or three people are there. The street lamp flickers, and everyone looks up at the mansion. | Old man | "Oh! Time to go home!" | अरे! घर जाने का समय! | Watches the people hurry off. Three doors close: click, click, click. |
 | 3 | The road is empty. NK stops and looks left and right. | NK thinks | "Where is everybody?" | सब लोग कहाँ गए? | Taps the hedge, which is shaking |
 | 4 | A boy with a ball peeps out from behind it. | Boy | "Don't go there! It's haunted!" | वहाँ मत जाओ! वह भूतिया है! | Chooses NK's question: **"Why?"** क्यों? or **"Who lives there?"** वहाँ कौन रहता है? |
 | 5 | The answer to "Why?" | Boy | "The lights go on. But nobody is home!" | बत्तियाँ जलती हैं, पर घर में कोई नहीं है! | |
@@ -218,9 +218,9 @@ The camera ideas are Naveen's. These six shots are proposed and wait for a yes. 
 
 | Shot | View of NK | Picture behind | Camera | Script | Change to the next shot |
 |---|---|---|---|---|---|
-| 1 | **Back**, walking up the road | `road` | Follows slowly behind him | None: the town sounds stop one by one | Soft fade to the side |
-| 2 | **Side**, walking past the shops and neighbours | `street-side` | Moves along with him, so the street slides past. Stops for the flower seller. | 1, 2 | Cut when the lamp flickers |
-| 3 | **Front**, close; he stops and looks round, then up | `street-side`, blurred | Slow zoom in on his face for the thought. Pulls back to the side view for the boy in the hedge, then close again as NK looks up. | 3 to 6 | Cut to what he sees |
+| 1 | **Side**, walking past the shops and neighbours | `town` | Moves along with him, so the town slides past. Stops for the flower seller. | 1 | Soft fade |
+| 2 | **Back**, walking up the old road | `road` | Follows slowly behind him, while the town sounds stop one by one | 2 | Cut when the lamp flickers |
+| 3 | **Front**, close; he stops and looks round, then up | `road`, blurred | Slow zoom in on his face for the thought. Moves to the hedge for the boy, then close again as NK looks up. | 3 to 6 | Cut to what he sees |
 | 4 | Only his thought bubbles | `gate-closed`, moved in on the house | Slow zoom towards the blinking window | 7 to 9 | Quick fade to black |
 | 5 | **Back**, small in front of the big gate | `gate-closed` | Zooms out to the whole gate and house. Moves to the sign, the lamp or the lock when tapped, and back out. | 10, 11, then the three taps | Fast zoom towards the lock |
 | 6 | His face in a small corner bubble | `lock-close` | Zooms in on the lock, with a tiny shake when it speaks | 12 to 15 | The tap opens the puzzle |
@@ -468,7 +468,7 @@ These cover everything from the road to Bolt waking up, with the three gate pict
 | 3 | `gate-closed` | The big rusty gate, with the dark mansion behind it and one lit window | Background |
 | 4 | `hall-dusty` | The dark entrance hall: covered furniture, old gadgets, family pictures, a workbench with a tape recorder | Background |
 | 5 | `bolt-pieces` | Bolt in six separate parts at one scale: head with a dark face, body with empty sockets and a battery door, two arms, two legs | Character parts |
-| 6 | `gadgets-bolt` | wire, screw, screwdriver, bulb, blue robot eye | Gadget sheet |
+| 6 | `gadgets-bolt` | wire, screw, screwdriver, bulb, blue robot eye, vacuum cleaner under a sheet | Gadget sheet |
 | 7 | `nk-faces` | NK's face in the blue coat, four times: curious, thinking, surprised, smiling | Thought bubbles |
 | 8 | `road-people` | A flower seller, an old man, a woman with shopping, and a boy twice: pointing and peeping | Character sheet |
 | 9 | `ghost-vacuum` | A vacuum cleaner under a white bed sheet, looking silly | Character |
@@ -486,7 +486,7 @@ These cover everything from the road to Bolt waking up, with the three gate pict
 | 21 | `town-vehicles` | A bus, a motorcycle with a rider, and a bicycle with a rider, from the side | Sheet |
 | 22 | `clouds` | Two banks of dark blue cloud, one for the left and one for the right | Sheet |
 
-**Made so far:** `nk-coat-back`, `road`, `gate-closed`, `lock-close`, `gate-open` and `hall-dusty`. **First now**, for the interactive opening: `nk-walk-back`, `nk-side`, `nk-walk-side`, `nk-faces`, `street-side`, `road-people`, `town`, `town-vehicles` and `clouds`. After them come `bolt-pieces` (it replaces `bolt-off`, which is not used), `gadgets-bolt`, `family-photo` and `old-pictures-1`. The empty photo frame is a separate picture that Unity places on the wall of `hall-dusty`. The battery, phone, tablet, laptop and awake Bolt already exist. The blue coat is the navy blazer.
+**Made so far:** `nk-coat-back`, `road`, `gate-closed`, `lock-close`, `gate-open` and `hall-dusty`. What to make next, and what is postponed, is under **Chapter 1: the first App Store version**. The battery, phone, tablet, laptop and awake Bolt already exist. The blue coat is the navy blazer.
 
 ## Level 1: the gate lock (build this first)
 
@@ -629,6 +629,7 @@ One step at a time. Naveen sees the steps before anything is built, and tries ea
 - [ ] **2. The story:** Naveen approves or changes the last details, including NK's own story
 - [ ] **3a. Level 1, the gate lock:** Naveen wants this first
 - [ ] **3a+. The interactive opening:** the road, the light and the gate, with thoughts, taps and choices, after Naveen has seen the steps
+- [ ] **4a. Chapter 1 in the App Store:** the opening and levels 1 to 4, see **Chapter 1** below
 - [ ] **3b. Change the showroom to 2D:** put the 2D showroom, characters and gadgets into the game (this becomes room 2)
 - [ ] **4. Opening and room 1:** the road, the dusty hall, and three levels to wake Bolt
 - [ ] **5. Join them up:** rewards, saving, Mrs. Finch's arrival and the clue book
@@ -638,6 +639,109 @@ One step at a time. Naveen sees the steps before anything is built, and tries ea
 - [ ] **9. Sound:** natural recorded voices, plus quiet music that drops when someone speaks
 - [ ] **10. App Store:** TestFlight, store page, age rating, privacy answers and submission
 - [ ] **Later:** match-3 levels, the garage and the games room, only the parts Naveen still wants
+
+## Chapter 1: the first App Store version
+
+Naveen decided on 2026-12-22 to aim for a first chapter in the App Store by New Year **[Naveen]**. The contents, dates and ending below are proposed.
+
+**Chapter 1: The Robot in Pieces.** The intro, the opening, the gate (level 1) and waking Bolt (levels 2 to 4), about 10 to 15 minutes. Later chapters come as free updates.
+
+### How the chapter ends
+
+1. **Bolt wakes.** "Good morning! Is it still Tuesday?" He hugs NK, and one arm falls off. The child taps it, and it clicks back on.
+2. **The light in the window.** Bolt leads NK to the little lamp that blinked at him. It flashes twice. NK says, "It was you!" The first mystery is solved, and the clue card gets a gold star.
+3. **Light the hall.** The child taps five old lamps, one after another. Each lights one part of the dusty hall and says one word learned in this chapter. The hall turns from cold blue to warm gold.
+4. **The town sees it.** We are back at the gate at night, with the whole house glowing. The boy from the hedge peeps in: "Is it still haunted?" Bolt waves from the door. "No. It is open!"
+5. **The child's page.** NK's notebook shows the words learned, each with its picture, sound and Hindi, and the title "Robot Mender".
+6. **The last small mystery.** Everything is quiet. Bolt says, "Somebody has kind hands. But who?" His antenna blinks. Far away in the dark, something answers: beep, beep. A cat miaows. The end of chapter 1.
+
+This is a real ending: the light is explained, Bolt is mended and the house is open. The beep and the cat are Tara and Chicky, for chapter 2.
+
+**Play again: the mending table.** After the ending, the child can sit at Bolt's workbench and mend as many orders as they like, with every item from levels 1 to 4 in a new order each time. It reuses the same board and pictures. It matters because Apple can refuse a game with too little to do ([guideline 4.2](https://developer.apple.com/app-store/review/guidelines/)).
+
+### In this version, and later
+
+| In chapter 1 | Later updates |
+|---|---|
+| Intro, opening, levels 1 to 4, ending, mending table | Rooms 2 to 7, Mrs. Finch, Tara and her friends |
+| Stars and hints, all earned in the game | The hint pack for $1, and any other purchase |
+| The story light, from afternoon to night | The full daily loop |
+| A notebook with words and one solved clue | The torn family photo, the wall pictures and the empty frame |
+| iPhone only, held sideways | iPad |
+| Saving on the phone itself | Saving between phones |
+
+There is no "coming soon" button, no empty room and no word like "demo" or "beta", because Apple wants a finished app.
+
+### The fewest pictures
+
+**Ten things to make**, two of them short videos: `bolt-pieces`, `gadgets-bolt`, `nk-walk-back` (video), `nk-side`, `nk-walk-side` (video), `nk-faces`, `road-people`, `town`, `town-vehicles`, `clouds`. The first two come first, because levels 2 to 4 cannot be built without them.
+
+- **Saved by reusing:** the side walk now happens in `town`, so `street-side` is not needed. The hall is made warm with light in Unity, so `hall-restored` is not needed. The vacuum cleaner ghost shares the `gadgets-bolt` sheet. The app icon is made from `bolt-hello`.
+- **Postponed:** `street-side`, `family-photo`, `old-pictures-1`, `memory-1`, `tara-signal`, `hall-restored`.
+- **If time runs out,** cut in this order: the bicycle and motorcycle, then the side walk. The game still works without them.
+
+### Days
+
+| Day | Work |
+|---|---|
+| 22 to 23 December | Pictures and videos, level 1 voices, opening approved |
+| 24 December | Levels 2 to 4 |
+| 25 to 26 December | Intro, opening, ending, mending table, remaining voices and sounds |
+| 27 December | Try everything on a real iPhone, fix, take the store pictures |
+| 28 December | Send to Apple |
+
+**New Year is a hope, not a promise.** Apple says it reviews 90% of apps in under 48 hours in normal weeks, but in earlier years it warned of slower reviews around Christmas, and a first version for children can be sent back with questions ([report on holiday review times](https://applescoop.org/story/app-store-review-holiday-slowdown-2026-dates-developers), read 2026-12-22). If it is refused, we fix it and send it again.
+
+### App Store checklist
+
+**Only Naveen can do these**
+
+- [ ] Confirm that the Apple Developer Program membership is paid and active, and choose which account and seller name the game appears under. The seller name is public.
+- [ ] Sign in to App Store Connect and accept any waiting agreements
+- [ ] Choose the store name (see the draft below) and check it is free, by creating the app there
+- [ ] Choose a public contact email for support and privacy questions
+- [ ] Answer whether they are a "trader" under the EU's Digital Services Act. A trader's address and contact details are shown publicly in the EU. If this is unclear, launch outside the EU first.
+- [ ] Choose the countries and the price (proposed: free)
+- [ ] Confirm the Kids Category and the age band. Apple's bands are 5 and under, 6 to 8, and 9 to 11; proposed: **6 to 8**. Once Apple approves an app as "Made for Kids", this cannot be changed.
+- [ ] Read and approve the privacy policy and the answers about privacy and age rating
+- [ ] Play the whole chapter on the iPhone, and if possible watch one child play it
+- [ ] Ask one Hindi speaker to check every Hindi line
+- [ ] Say yes to sending it to Apple
+
+**Claude prepares these**
+
+- [ ] **Icon:** 1024 × 1024, Bolt's face with one eye lit, no letters
+- [ ] **Store pictures:** 5 landscape iPhone pictures at 2796 × 1290, from the real game, no transparency ([sizes](https://developer.apple.com/help/app-store-connect/reference/app-information/screenshot-specifications))
+- [ ] **Texts:** name, subtitle, description and keywords, in English and Hindi
+- [ ] **Privacy policy page** on the web, plus a support page. A privacy policy link is required.
+- [ ] **Privacy answers:** "Data not collected", only if the final build really sends nothing. Check this by watching the app's network traffic.
+- [ ] **No tracking:** Unity analytics, ads, crash reports and cloud services off, and no third-party tracking code
+- [ ] **No links** out of the game except behind a parental gate. The privacy link inside the app goes in "For parents".
+- [ ] **Age rating answers:** no violence, gambling, web access or chat; "haunted" is mild and funny
+- [ ] **Encryption question:** the app uses none of its own
+- [ ] **Works offline**, saves by itself, and survives a phone call in the middle
+- [ ] **Notes for Apple's reviewer:** how to skip the intro, and that no account is needed
+
+### Licences for voices, sounds and pictures
+
+| Part | What we know | What to do |
+|---|---|---|
+| **Temporary Mac voices** | Apple's [macOS licence](https://www.apple.com/legal/sla/docs/macOS27.pdf) allows them only for personal, non-commercial use | **Replace every one before sending the game to Apple** |
+| **HeyGen voices** | Its [voice terms](https://www.heygen.com/voice-terms) say commercial use depends on the plan, and the free plan gives no extra rights. Games are not mentioned. | Check the plan before the final voices are made, and keep the receipt |
+| **A cloned voice** | Needs the speaker's permission, and the speaker must be 18 or older | Only an adult who has agreed. Child characters use an adult voice made lighter. |
+| **Gemini pictures and videos** | Google [does not claim ownership](https://policies.google.com/terms) of what it makes, and says not to pretend a person made it | Say "Pictures made with Google Gemini" in the credits |
+| **Gemini's visible mark** | It can be switched off in Gemini under Settings, Media Watermark, in most countries ([Google](https://support.google.com/gemini/answer/17405358?hl=en)) | Switch it off for new pictures |
+| **Sounds and music** | None chosen yet | Use only sounds with a written licence for paid apps, and keep a list with the source of each |
+| **Hindi and English fonts** | Must allow use inside an app | Use an open font and keep its licence file |
+
+This is a reading of the public terms, not legal advice.
+
+### Draft store page
+
+- **Name** (30 characters at most): GadgetsHub: English Mystery
+- **Subtitle** (30 at most): Mend a robot, learn English
+- **Description:** "Who turned on the light in the old house? Help NK open the gate, find a robot in pieces and wake him up. Listen to real English sentences, tap, drag and merge gadgets, and solve the first mystery. Hindi help is always one tap away. No ads. No purchases. Works offline."
+- The sign in the game stays **GADGET$HUB**. The store name uses plain letters, so people can find it by typing.
 
 ## App Store only
 
@@ -678,6 +782,7 @@ Xcode 26 or later is needed to put the game on an iPhone ([Unity requirements](h
 | 2026-12-22 | The camera moves like a film: side, front, zoom in, zoom out and fades | Naveen |
 | 2026-12-22 | The game opens with clouds parting, dim light turning bright, and NK coming into a busy town with a bus, a motorcycle and their sounds. The 15-second version is agreed. | Naveen |
 | 2026-12-22 | A wrong tap gives a little earthquake and a vibration; a hint costs 1 star; 10 hints cost $1 | Naveen |
+| 2026-12-22 | Aim for a first chapter in the App Store by New Year: opening, gate and waking Bolt | Naveen |
 | 2026-12-22 | The hint pack is sold only in a parents' area, after a grown-up check | Naveen |
 | 2026-12-22 | Bolt is found in pieces around the hall: head, body, arms and legs in different places | Naveen |
 | 2026-12-22 | Mrs. Finch's children are Oliver and Lucy (Naveen left the names to Claude) | Claude |
@@ -705,3 +810,4 @@ Xcode 26 or later is needed to put the game on an iPhone ([Unity requirements](h
 - **2026-12-22:** Turned the opening into six film shots, with NK's walk made from short videos.
 - **2026-12-22:** Added the cloud and town intro, with a list of sounds.
 - **2026-12-22:** Added wrong taps, stars, hints and the hint pack, checked against Apple's rules for children's apps.
+- **2026-12-22:** Planned chapter 1 for the App Store: ending, picture cuts, checklist and licences.
