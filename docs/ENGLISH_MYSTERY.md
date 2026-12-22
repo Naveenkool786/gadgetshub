@@ -130,7 +130,7 @@ The full design, ready to build, is in **Level 1: the gate lock** below.
 
 #### The interactive opening
 
-It takes about 90 seconds after a 15-second intro, and comes before the lock puzzle. The script is proposed; the wish for thoughts, pop-ups and taps is Naveen's, after playing the first version on a phone **[Naveen]**.
+It takes about 90 seconds after a 15-second intro, and comes before the lock puzzle. The wish for thoughts, pop-ups and taps is Naveen's, after playing the first version on a phone **[Naveen]**. **Naveen said yes to this opening story on 2026-12-22.** The Hindi lines still need a check by a Hindi speaker.
 
 **How it plays**
 
@@ -214,7 +214,7 @@ When all three are done, the lock speaks:
 
 **The six shots, like a film [Naveen: side, front, zoom in, zoom out, fades]**
 
-The camera ideas are Naveen's. These six shots are proposed and wait for a yes. The numbers under "Script" are the lines above. The camera moves for a few seconds, then holds still whenever the child has to tap or choose.
+The camera ideas are Naveen's. The six shots are part of the opening Naveen said yes to. The numbers under "Script" are the lines above. The camera moves for a few seconds, then holds still whenever the child has to tap or choose.
 
 | Shot | View of NK | Picture behind | Camera | Script | Change to the next shot |
 |---|---|---|---|---|---|
@@ -782,6 +782,7 @@ Xcode 26 or later is needed to put the game on an iPhone ([Unity requirements](h
 | 2026-12-22 | The camera moves like a film: side, front, zoom in, zoom out and fades | Naveen |
 | 2026-12-22 | The game opens with clouds parting, dim light turning bright, and NK coming into a busy town with a bus, a motorcycle and their sounds. The 15-second version is agreed. | Naveen |
 | 2026-12-22 | A wrong tap gives a little earthquake and a vibration; a hint costs 1 star; 10 hints cost $1 | Naveen |
+| 2026-12-22 | Yes to the opening story: intro, empty road, boy in the hedge, answering light, and the talking lock | Naveen |
 | 2026-12-22 | Aim for a first chapter in the App Store by New Year: opening, gate and waking Bolt | Naveen |
 | 2026-12-22 | The hint pack is sold only in a parents' area, after a grown-up check | Naveen |
 | 2026-12-22 | Bolt is found in pieces around the hall: head, body, arms and legs in different places | Naveen |
