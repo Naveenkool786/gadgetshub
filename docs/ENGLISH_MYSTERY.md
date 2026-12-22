@@ -2,7 +2,7 @@
 
 GadgetsHub, rebuilt in Unity for the iPhone, starting with a garden in which a child listens to a visitor in English, makes the item they asked for, repairs a garden and solves a gentle mystery.
 
-**Status:** Naveen did not like the first garden picture, so the look is being reworked. No Unity project exists yet.
+**Status:** waiting for Unity and Xcode to finish installing on Naveen's Mac. The look will be worked out directly in Unity.
 
 ## The idea
 
@@ -92,11 +92,15 @@ Battery, lamp, robot and cup sound almost the same in both languages, which give
 
 ## Step 1: one visitor, ten words
 
-Step 1 has three parts, and the picture comes first.
+Step 1 has three parts, all done directly in Unity.
 
-### 1a. One picture of the garden
+### 1a. An empty Unity project
 
-A single still picture of the garden gate with Tara, Bolt and the first visitor, Mrs. Finch. It exists only to agree the look. Nothing else is drawn until Naveen likes it.
+Set up for iPhone and opening on Naveen's phone, before anything is added.
+
+### 1b. The garden look
+
+One small garden scene in Unity with Tara, Bolt and the first visitor, Mrs. Finch. It should be closer to Garden Getaway than the first drawing: more lifelike characters, softer light and a fuller garden, all original. Nothing else is built until Naveen likes it.
 
 ### 1c. The first playable order
 
@@ -154,8 +158,8 @@ PlayerHub's fighting could affect the age rating and whether the Kids Category s
 One step at a time. Each ends with something Naveen can try before the next one starts.
 
 - [x] **0. Plan:** this file
-- [ ] **1a. One picture:** the garden gate with Tara, Bolt and Mrs. Finch. Made on 2026-12-22 and saved as [`garden-look-1.png`](garden-look-1.png). Naveen did not like it, so a second version is needed
-- [ ] **1b. Empty Unity project:** created on Naveen's Mac, set up for iPhone, and opening on the phone
+- [ ] **1a. Empty Unity project:** created on Naveen's Mac, set up for iPhone, and opening on the phone
+- [ ] **1b. Garden look:** one small garden scene in Unity, closer to Garden Getaway, for Naveen to approve. The first drawing, [`garden-look-1.png`](garden-look-1.png), was not liked and is not the target
 - [ ] **1c. First playable:** one visitor, ten words, the first clue, running as an app on Naveen's iPhone
 - [ ] **2. Rewards and saving:** orders pay coins and stars, and progress is remembered
 - [ ] **3. The full mystery:** the garden scene with six repairs and three designs each, six clues, a clue book, and Pip as a pet
@@ -186,7 +190,6 @@ All characters, items and story are original. Gardenscapes and Garden Getaway ar
 - Unity has no built-in speech on iPhone, so use recorded voice files for the ten words and orders from step 1c. They also work offline and sound the same on every phone.
 - Voices need their own on/off setting, separate from sound effects.
 - Players' progress in the web version does not move to the app.
-- The first garden picture was drawn in 3D with code, as a look to aim for. Its models still have to be made for Unity.
 
 ## Decisions
 
@@ -208,3 +211,4 @@ All characters, items and story are original. Gardenscapes and Garden Getaway ar
 - **2026-12-22:** Added Hindi as the help language.
 - **2026-12-22:** Changed the plan to a Unity rebuild and made the first garden picture.
 - **2026-12-22:** Naveen did not like the first garden picture. Asked what to change before making the second.
+- **2026-12-22:** Naveen chose to stop making pictures, wait for Unity, and work on the look directly there.
