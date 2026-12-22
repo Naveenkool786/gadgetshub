@@ -685,19 +685,19 @@ There is no "coming soon" button, no empty room and no word like "demo" or "beta
 | Day | Work |
 |---|---|
 | 22 to 23 December | Pictures and videos, level 1 voices, opening approved |
-| 23 December | Apple Developer membership checked, and renewed if needed |
+| 22 to 23 December | Apple Developer membership renewed, or Apple asked for help |
 | 24 December | Levels 2 to 4. If Apple has not confirmed the membership 24 hours after payment, contact Apple. |
 | 25 to 26 December | Intro, opening, ending, mending table, remaining voices and sounds |
 | 27 December | Try everything on a real iPhone, fix, take the store pictures |
 | 28 December | Send to Apple, if the membership is active by then. Building and testing do not wait for it. |
 
-**New Year is a hope, not a promise.** Apple says it reviews 90% of apps in under 48 hours in normal weeks, but in earlier years it warned of slower reviews around Christmas, and a first version for children can be sent back with questions ([report on holiday review times](https://applescoop.org/story/app-store-review-holiday-slowdown-2026-dates-developers), read 2026-12-22). If it is refused, we fix it and send it again.
+**New Year is a hope, not a promise.** Apple's notice in App Store Connect on 2026-12-22 says it accepts apps all through the holidays, but reviews may take longer. A first version for children can be sent back with questions ([report on holiday review times](https://applescoop.org/story/app-store-review-holiday-slowdown-2026-dates-developers), read 2026-12-22). If it is refused, we fix it and send it again.
 
 ### App Store checklist
 
 **Only Naveen can do these**
 
-- [ ] **An active Apple Developer Program membership.** Nothing can be sent to Apple without it. Apple says the account already has a membership, so first check its expiry date under [Membership details](https://developer.apple.com/account/?view=membership). If it has expired, [renew it](https://developer.apple.com/help/account/membership/renewal) instead of joining again. It costs 99 USD a year. The steps below are only for a new membership.
+- [ ] **An active Apple Developer Program membership.** Nothing can be sent to Apple without it. The existing individual membership has expired and must be [renewed](https://developer.apple.com/help/account/membership/renewal), not joined again. If no Renew button appears, only Apple can fix it, so write to [Apple](https://developer.apple.com/contact/) at once. **This is now the biggest risk to the date.** It costs 99 USD a year. The steps below are only for a new membership.
   - **Have ready:** an Apple Account with two-factor authentication and up-to-date name, address and phone; a government photo ID; and the person's own bank card. Using someone else's card causes a delay.
   - **How:** the Apple Developer app, on one device from start to finish. In India, joining is only possible in the app. Through the app the membership renews every year until it is cancelled.
   - **Individual or company:** an individual is faster, and the App Store shows the person's legal name as the seller. A company also needs a D-U-N-S Number and a check by Apple before it can pay.
@@ -706,8 +706,8 @@ There is no "coming soon" button, no empty room and no word like "demo" or "beta
 - [ ] Sign in to App Store Connect and accept any waiting agreements
 - [ ] Choose the store name (see the draft below) and check it is free, by creating the app there
 - [ ] Choose a public contact email for support and privacy questions
-- [ ] Answer whether they are a "trader" under the EU's Digital Services Act. A trader's address and contact details are shown publicly in the EU. If this is unclear, launch outside the EU first.
-- [ ] Choose the countries and the price (proposed: free)
+- [ ] Answer whether they are a "trader" under the EU's Digital Services Act. A trader's address and contact details are shown publicly in the EU. If this is unclear, launch outside the EU first. Apple does not accept a new app for the EU without this answer.
+- [ ] Choose the countries and the price (proposed: free, and **not China mainland** in the first release, because Apple asks for a declaration about AI-made content and a security assessment there; [Vietnam](https://developer.apple.com/help/app-store-connect/reference/app-information/app-and-compliance-information) also needs a games licence)
 - [ ] Confirm the Kids Category and the age band. Apple's bands are 5 and under, 6 to 8, and 9 to 11; proposed: **6 to 8**. Once Apple approves an app as "Made for Kids", this cannot be changed.
 - [ ] Read and approve the privacy policy and the answers about privacy and age rating
 - [ ] Play the whole chapter on the iPhone, and if possible watch one child play it
@@ -723,7 +723,7 @@ There is no "coming soon" button, no empty room and no word like "demo" or "beta
 - [ ] **Privacy answers:** "Data not collected", only if the final build really sends nothing. Check this by watching the app's network traffic.
 - [ ] **No tracking:** Unity analytics, ads, crash reports and cloud services off, and no third-party tracking code
 - [ ] **No links** out of the game except behind a parental gate. The privacy link inside the app goes in "For parents".
-- [ ] **Age rating answers:** no violence, gambling, web access or chat; "haunted" is mild and funny
+- [ ] **Age rating answers:** no violence, gambling, web access or chat; "haunted" is mild and funny. The new questions about sharing location and dating are both "no".
 - [ ] **Encryption question:** the app uses none of its own
 - [ ] **Works offline**, saves by itself, and survives a phone call in the middle
 - [ ] **Notes for Apple's reviewer:** how to skip the intro, and that no account is needed
