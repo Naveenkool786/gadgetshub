@@ -486,7 +486,7 @@ These cover everything from the road to Bolt waking up, with the three gate pict
 | 21 | `town-vehicles` | A bus, a motorcycle with a rider, and a bicycle with a rider, from the side | Sheet |
 | 22 | `clouds` | Two banks of dark blue cloud, one for the left and one for the right | Sheet |
 
-**Made so far:** `nk-coat-back`, `road`, `gate-closed`, `lock-close`, `gate-open` and `hall-dusty`. What to make next, and what is postponed, is under **Chapter 1: the first App Store version**. The battery, phone, tablet, laptop and awake Bolt already exist. The blue coat is the navy blazer.
+**Made so far:** `nk-coat-back`, `road`, `gate-closed`, `lock-close`, `gate-open` and `hall-dusty`. What to make next is under **The first release: chapters 1 to 3**. The battery, phone, tablet, laptop and awake Bolt already exist. The blue coat is the navy blazer.
 
 ## Level 1: the gate lock (build this first)
 
@@ -629,7 +629,7 @@ One step at a time. Naveen sees the steps before anything is built, and tries ea
 - [ ] **2. The story:** Naveen approves or changes the last details, including NK's own story
 - [ ] **3a. Level 1, the gate lock:** Naveen wants this first
 - [ ] **3a+. The interactive opening:** the road, the light and the gate, with thoughts, taps and choices, after Naveen has seen the steps
-- [ ] **4a. Chapter 1 in the App Store:** the opening and levels 1 to 4, see **Chapter 1** below
+- [ ] **First release:** chapters 1 to 3, see **The first release** below. Its steps come before the rest of this list.
 - [ ] **3b. Change the showroom to 2D:** put the 2D showroom, characters and gadgets into the game (this becomes room 2)
 - [ ] **4. Opening and room 1:** the road, the dusty hall, and three levels to wake Bolt
 - [ ] **5. Join them up:** rewards, saving, Mrs. Finch's arrival and the clue book
@@ -640,64 +640,87 @@ One step at a time. Naveen sees the steps before anything is built, and tries ea
 - [ ] **10. App Store:** TestFlight, store page, age rating, privacy answers and submission
 - [ ] **Later:** match-3 levels, the garage and the games room, only the parts Naveen still wants
 
-## Chapter 1: the first App Store version
+## The first release: chapters 1 to 3
 
-Naveen decided on 2026-12-22 to aim for a first chapter in the App Store by New Year **[Naveen]**. The contents, dates and ending below are proposed.
+Naveen decided on 2026-12-22: **no hurry**. We build a few chapters that follow Apple's rules, and sort out the Apple membership when it is time **[Naveen]**. This replaces the earlier New Year aim. Which chapters go in is proposed and waits for Naveen's yes.
 
-**Chapter 1: The Robot in Pieces.** The intro, the opening, the gate (level 1) and waking Bolt (levels 2 to 4), about 10 to 15 minutes. Later chapters come as free updates.
+| Chapter | What it has | Mystery solved | New question at the end |
+|---|---|---|---|
+| **1. The Robot in Pieces** | Intro, opening, gate, waking Bolt (levels 1 to 4) | Who turned on the light? | Who has the kind hands? |
+| **2. The Lady with the Radio** | The showroom, Mrs. Finch, the gold key and the first piece of the torn photo (levels 5 to 9) | Who whispers "Wake up"? An old alarm clock. | Why does Mrs. Finch know this house so well? |
+| **3. The Girl Who Followed the Signal** | Tara, Chicky and the phone room (about 5 levels) | Who has been beeping? | Who took the photo apart, and why? |
 
-### How the chapter ends
+Together that is about 40 to 60 minutes of story, plus the mending table. Rooms with sound, light, computers and robots, the school days, and Mahi and Manav come as later chapters.
+
+**Chapter 2** is room 2 as written above. Its merging board already works in Unity, and most of its pictures exist. *Proposed ending:* NK lights the new sign, **GADGET$HUB**, and the first neighbours come in with broken gadgets. Mrs. Finch says goodbye at the door. Without looking, she puts her hand on a hidden light switch and turns off the lamp. NK and Bolt look at each other: how did she know where it was? Outside the window, a cat's tail goes past. Beep, beep.
+
+**Chapter 3** moves the phone room up, from fifth to third, so that Tara arrives sooner. The sound and light rooms follow it.
+
+- *How Tara gets in (proposed, from an idea Naveen began on a call, not confirmed):* Chicky slips through a gap in the side wall, and Tara climbs in after her. In the grass she finds a big computer chip. It is **Bolt's missing memory chip**. That is why he remembers so little.
+- The phones all ring, because her lunch-box receiver is calling them. She fixes Bolt's squeaky arm and puts the chip in, and one clear memory comes back: a man's hand gives him a torn piece of a photo, and a warm voice says, "Keep this safe, Bolt." We do not see who it is.
+- Orders stay short: "Three phones, please." "I need two cameras." The numbers one to five come here.
+- The photo piece in this room is the girl with a telephone. "That is my Lucy," says Mrs. Finch. So now we know: this was her house.
+- *Ending:* NK says, "My family is far away too. Call her." Mrs. Finch dials. It rings and rings, and nobody answers. She puts on her hat to go home. Then one old phone rings. She picks it up. "Hello?" says a woman's voice. "...Mum?"
+
+The four question words from the opening come back at the end: who, what, where and why. Three are answered. "Why" is the next chapters.
+
+If Naveen says yes, the photo pieces, order lengths and room numbers in the story above are updated to match.
+
+### How chapter 1 ends
 
 1. **Bolt wakes.** "Good morning! Is it still Tuesday?" He hugs NK, and one arm falls off. The child taps it, and it clicks back on.
 2. **The light in the window.** Bolt leads NK to the little lamp that blinked at him. It flashes twice. NK says, "It was you!" The first mystery is solved, and the clue card gets a gold star.
-3. **Light the hall.** The child taps five old lamps, one after another. Each lights one part of the dusty hall and says one word learned in this chapter. The hall turns from cold blue to warm gold.
+3. **Light the hall.** The child taps five old lamps, one after another. Each lights one part of the dusty hall and says one word learned in this chapter. Then the dust flies away and we see the hall as it used to be, clean and golden (`hall-restored`). In the new light, NK sees the big empty frame with its torn corner: "Who was here?"
 4. **The town sees it.** We are back at the gate at night, with the whole house glowing. The boy from the hedge peeps in: "Is it still haunted?" Bolt waves from the door. "No. It is open!"
 5. **The child's page.** NK's notebook shows the words learned, each with its picture, sound and Hindi, and the title "Robot Mender".
-6. **The last small mystery.** Everything is quiet. Bolt says, "Somebody has kind hands. But who?" His antenna blinks. Far away in the dark, something answers: beep, beep. A cat miaows. The end of chapter 1.
+6. **The last small mystery.** Everything is quiet. Bolt says, "Somebody has kind hands. But who?" We see his only memory (`memory-1`). His antenna blinks. Far away, in a dark bedroom full of wires, a lunch-box receiver answers: beep, beep (`tara-signal`). A cat's tail swishes. The end of chapter 1.
 
-This is a real ending: the light is explained, Bolt is mended and the house is open. The beep and the cat are Tara and Chicky, for chapter 2.
+This is a real ending: the light is explained, Bolt is mended and the house is open. The beep and the cat are Tara and Chicky, who arrive in chapter 3.
 
-**Play again: the mending table (Naveen agreed, 2026-12-22).** It is built after the opening and levels 2 to 4. After the ending, the child can sit at Bolt's workbench and mend as many orders as they like, with every item from levels 1 to 4 in a new order each time. It reuses the same board and pictures. It matters because Apple can refuse a game with too little to do ([guideline 4.2](https://developer.apple.com/app-store/review/guidelines/)).
+**Play again: the mending table (Naveen agreed, 2026-12-22).** It is built after the opening and levels 2 to 4. After the ending, the child can sit at Bolt's workbench and mend as many orders as they like, with every item from the chapters they have finished, in a new order each time. It reuses the same board and pictures. It matters because Apple can refuse a game with too little to do ([guideline 4.2](https://developer.apple.com/app-store/review/guidelines/)).
 
-### In this version, and later
+### In the first release, and later
 
-| In chapter 1 | Later updates |
+| In the first release | Later updates |
 |---|---|
-| Intro, opening, levels 1 to 4, ending, mending table | Rooms 2 to 7, Mrs. Finch, Tara and her friends |
+| Chapters 1 to 3 and the mending table | The other rooms, school days, Mahi and Manav |
 | Stars and hints, all earned in the game | The hint pack for $1, and any other purchase |
-| The story light, from afternoon to night | The full daily loop |
-| A notebook with words and one solved clue | The torn family photo, the wall pictures and the empty frame |
+| The story light, from morning to night | The full daily loop |
+| A clue book with words, clues and the first photo pieces | The whole family photo |
 | iPhone only, held sideways | iPad |
 | Saving on the phone itself | Saving between phones |
 
 There is no "coming soon" button, no empty room and no word like "demo" or "beta", because Apple wants a finished app.
 
-### The fewest pictures
+### Pictures for chapter 1
 
-**Ten things to make**, two of them short videos: `bolt-pieces`, `gadgets-bolt`, `nk-walk-back` (video), `nk-side`, `nk-walk-side` (video), `nk-faces`, `road-people`, `town`, `town-vehicles`, `clouds`. The first two come first, because levels 2 to 4 cannot be built without them.
+**First, the ten that build the game:** `bolt-pieces`, `gadgets-bolt`, `nk-walk-back` (video), `nk-side`, `nk-walk-side` (video), `nk-faces`, `road-people`, `town`, `town-vehicles`, `clouds`.
 
-- **Saved by reusing:** the side walk now happens in `town`, so `street-side` is not needed. The hall is made warm with light in Unity, so `hall-restored` is not needed. The vacuum cleaner ghost shares the `gadgets-bolt` sheet. The app icon is made from `bolt-hello`.
-- **Postponed:** `street-side`, `family-photo`, `old-pictures-1`, `memory-1`, `tara-signal`, `hall-restored`.
-- **If time runs out,** cut in this order: the bicycle and motorcycle, then the side walk. The game still works without them.
+**Then five that make the story better,** back in the plan now that there is no hurry: `family-photo`, `old-pictures-1` (with the empty frame), `hall-restored`, `memory-1`, `tara-signal`.
 
-### Days
+- **Still not needed:** `street-side`, because the side walk happens in `town`.
+- **Shared to save work:** the vacuum cleaner ghost is on the `gadgets-bolt` sheet, and the app icon is made from `bolt-hello`.
+- Prompts for chapters 2 and 3 are written when Naveen has said yes to them and chapter 1 is on the phone.
 
-| Day | Work |
-|---|---|
-| 22 to 23 December | Pictures and videos, level 1 voices, opening approved |
-| 22 to 23 December | Apple Developer membership renewed, or Apple asked for help |
-| 24 December | Levels 2 to 4. If Apple has not confirmed the membership 24 hours after payment, contact Apple. |
-| 25 to 26 December | Intro, opening, ending, mending table, remaining voices and sounds |
-| 27 December | Try everything on a real iPhone, fix, take the store pictures |
-| 28 December | Send to Apple, if the membership is active by then. Building and testing do not wait for it. |
+### Steps
 
-**New Year is a hope, not a promise.** Apple's notice in App Store Connect on 2026-12-22 says it accepts apps all through the holidays, but reviews may take longer. A first version for children can be sent back with questions ([report on holiday review times](https://applescoop.org/story/app-store-review-holiday-slowdown-2026-dates-developers), read 2026-12-22). If it is refused, we fix it and send it again.
+Each step ends with Naveen trying it on the iPhone. Nothing in chapters 2 and 3 is built before Naveen has said yes to it.
+
+1. **Finish chapter 1:** the opening, waking Bolt, the ending and the mending table
+2. **Try it with a child,** and change what is confusing or boring
+3. **Chapter 2:** pictures, showroom, Mrs. Finch
+4. **Chapter 3:** pictures, phone room, Tara and Chicky
+5. **Final voices, sounds and Hindi check** for all three
+6. **Apple membership: about one month before sending.** Renewing can get stuck and only Apple can fix that, so this must not wait until the last week.
+7. **Store page, privacy page, last tests, and sending it to Apple**
+
+A first version for children can be sent back with questions. If that happens, we fix it and send it again.
 
 ### App Store checklist
 
 **Only Naveen can do these**
 
-- [ ] **An active Apple Developer Program membership.** Nothing can be sent to Apple without it. The existing individual membership has expired and must be [renewed](https://developer.apple.com/help/account/membership/renewal), not joined again. If no Renew button appears, only Apple can fix it, so write to [Apple](https://developer.apple.com/contact/) at once. **This is now the biggest risk to the date.** It costs 99 USD a year. The steps below are only for a new membership.
+- [ ] **An active Apple Developer Program membership: about one month before sending, not now.** Nothing can be sent to Apple without it. The existing individual membership has expired and must be [renewed](https://developer.apple.com/help/account/membership/renewal), not joined again. If no Renew button appears, only Apple can fix it, so write to [Apple](https://developer.apple.com/contact/) that same day. It costs 99 USD a year. The steps below are only for a new membership.
   - **Have ready:** an Apple Account with two-factor authentication and up-to-date name, address and phone; a government photo ID; and the person's own bank card. Using someone else's card causes a delay.
   - **How:** the Apple Developer app, on one device from start to finish. In India, joining is only possible in the app. Through the app the membership renews every year until it is cancelled.
   - **Individual or company:** an individual is faster, and the App Store shows the person's legal name as the seller. A company also needs a D-U-N-S Number and a check by Apple before it can pay.
@@ -710,7 +733,7 @@ There is no "coming soon" button, no empty room and no word like "demo" or "beta
 - [ ] Choose the countries and the price (proposed: free, and **not China mainland** in the first release, because Apple asks for a declaration about AI-made content and a security assessment there; [Vietnam](https://developer.apple.com/help/app-store-connect/reference/app-information/app-and-compliance-information) also needs a games licence)
 - [ ] Confirm the Kids Category and the age band. Apple's bands are 5 and under, 6 to 8, and 9 to 11; proposed: **6 to 8**. Once Apple approves an app as "Made for Kids", this cannot be changed.
 - [ ] Read and approve the privacy policy and the answers about privacy and age rating
-- [ ] Play the whole chapter on the iPhone, and if possible watch one child play it
+- [ ] Play all the chapters on the iPhone, and if possible watch one child play it
 - [ ] Ask one Hindi speaker to check every Hindi line
 - [ ] Say yes to sending it to Apple
 
@@ -790,7 +813,7 @@ Xcode 26 or later is needed to put the game on an iPhone ([Unity requirements](h
 | 2026-12-22 | A wrong tap gives a little earthquake and a vibration; a hint costs 1 star; 10 hints cost $1 | Naveen |
 | 2026-12-22 | Yes to the opening story: intro, empty road, boy in the hedge, answering light, and the talking lock | Naveen |
 | 2026-12-22 | Endless mending at Bolt's workbench after the chapter ends | Naveen agreed |
-| 2026-12-22 | Aim for a first chapter in the App Store by New Year: opening, gate and waking Bolt | Naveen |
+| 2026-12-22 | No hurry: build a few chapters that follow Apple's rules, then renew the Apple membership when it is time. Replaces the New Year aim. | Naveen |
 | 2026-12-22 | The hint pack is sold only in a parents' area, after a grown-up check | Naveen |
 | 2026-12-22 | Bolt is found in pieces around the hall: head, body, arms and legs in different places | Naveen |
 | 2026-12-22 | Mrs. Finch's children are Oliver and Lucy (Naveen left the names to Claude) | Claude |
@@ -819,3 +842,4 @@ Xcode 26 or later is needed to put the game on an iPhone ([Unity requirements](h
 - **2026-12-22:** Added the cloud and town intro, with a list of sounds.
 - **2026-12-22:** Added wrong taps, stars, hints and the hint pack, checked against Apple's rules for children's apps.
 - **2026-12-22:** Planned chapter 1 for the App Store: ending, picture cuts, checklist and licences.
+- **2026-12-22:** Dropped the New Year date. Proposed chapters 1 to 3 for the first release and brought five story pictures back.
