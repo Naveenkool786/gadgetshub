@@ -126,17 +126,17 @@ The full design, ready to build, is in **Level 1: the gate lock** below.
 
 **English and Hindi.** road सड़क, gate गेट, lock ताला, key चाबी, phone फ़ोन, tablet टैबलेट, laptop लैपटॉप, open खोलो.
 
-### Room 1: the entrance hall (levels 1 to 3)
+### Room 1: the entrance hall (levels 2 to 4)
 
 **What happens.** Dust, covered furniture, old gadgets and family pictures **[Naveen]**. Something white floats towards NK: it is a vacuum cleaner under a bed sheet. Behind it sits Bolt, switched off, with parts missing **[Naveen]**. On the workbench an old tape recorder clicks on, and a woman's voice says, "Battery, please." Someone recorded instructions for mending him.
 
-**Merge goal [Naveen: the first 2 to 3 levels build Bolt].**
+**Merge goal [Naveen: 2 to 3 levels build Bolt].**
 
 | Level | The voice says | Merge | Words on the board |
 |---|---|---|---|
-| 1 | "Battery, please." | wire + wire = battery | 2 |
-| 2 | "Two hands, please." | screw + screw = hand | 4 |
-| 3 | "Two blue eyes, please." | bulb + bulb = eye | 6 |
+| 2 | "Battery, please." | wire + wire = battery | 2 |
+| 3 | "Two hands, please." | screw + screw = hand | 4 |
+| 4 | "Two blue eyes, please." | bulb + bulb = eye | 6 |
 
 **English and Hindi.** wire तार, battery बैटरी, screw पेंच, hand हाथ, bulb बल्ब, eye आँख.
 
@@ -146,7 +146,7 @@ The full design, ready to build, is in **Level 1: the gate lock** below.
 
 **NK's new idea.** Bolt gets a rechargeable battery, so he will never need a wire again.
 
-### Room 2: the showroom (levels 4 to 8)
+### Room 2: the showroom (levels 5 to 9)
 
 **What happens.** Bolt leads NK to a big room full of empty shelves. An old lady in a straw hat is at the door with a broken radio in her basket **[Naveen: she arrives a few stages in]**. She says only, "Are you any good at mending things?" and tests them with three orders. Bolt stares at her. "Have we met?" She looks away.
 
