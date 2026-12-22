@@ -101,12 +101,33 @@ The smallest version worth playing, about three minutes long.
 
 **Finished when:**
 
-- The three orders can be completed by touch on a phone and by mouse on a computer.
+- The three orders can be completed by touch on an iPhone.
 - A full board never traps the child, because any item can go back into the garden box.
 - Any order can be heard again, and the written words appear when the voice is off or unavailable.
 - The merge and order rules have automatic tests, and the existing 94 tests still pass.
 
 **Left out on purpose:** coins, saving, more visitors, music and moving 3D. Step 1 does not touch a player's saved game.
+
+## App Store only
+
+The game is being made for the iPhone App Store. There is no separate web version to make first, and nothing is built twice.
+
+- **One game, one codebase.** The existing GadgetsHub code is packaged as an iPhone app with Capacitor, which was already on the README roadmap. Rebuilding in Unity or Swift would mean making the current game again.
+- **iPhone from the first playable step.** Step 1b is designed for and tried on an iPhone, held sideways like today's home screen. A computer browser is only a workbench for development.
+- **No more web releases** are planned. The existing web link is left alone unless Naveen wants it taken down.
+
+**Apple rules that shape the design** ([App Review Guidelines](https://developer.apple.com/app-store/review/guidelines/), read 2026-12-22):
+
+| Rule | What we do |
+|---|---|
+| 4.2: an app must be more than a repackaged website | Ship the whole game inside the app, working offline, with iPhone touches such as vibration and proper full screen |
+| 1.3: Kids Category apps keep outside links and purchases behind a parental gate | Have no links or purchases in the children's part |
+| 1.3 and 5.1.4: apps for children should not include third-party analytics or ads | Use neither |
+| 1.3: once in the Kids Category, updates must keep following its rules | Decide on the category before the first submission, not by accident |
+
+PlayerHub's fighting could affect the age rating and whether the Kids Category suits the app. That needs a decision before submission, not now.
+
+**What Naveen will need:** a Mac with Xcode, and a paid Apple Developer Program membership before testing through TestFlight or submitting. [Capacitor 9](https://capacitorjs.com/docs/getting-started/environment-setup) asks for Xcode 27 or later. The app can only be built on a Mac, so that part runs on Naveen's MacBook.
 
 ## All the steps
 
@@ -114,13 +135,13 @@ One step at a time. Each ends with something Naveen can try before the next one 
 
 - [x] **0. Plan:** this file
 - [ ] **1a. One picture:** the garden gate, Mrs. Finch and a flower, for Naveen to approve the look
-- [ ] **1b. First playable:** one visitor, ten words, the first clue
+- [ ] **1b. First playable:** one visitor, ten words, the first clue, running as an app on Naveen's iPhone
 - [ ] **2. Rewards and saving:** orders pay coins and stars, and progress is remembered
 - [ ] **3. The full mystery:** the garden scene with six repairs and three designs each, six clues, a clue book, and Pip as a pet
 - [ ] **4. Chapters 2 to 4:** colours, numbers, places, and missed words coming back
 - [ ] **5. Sound:** clear recorded voices, plus quiet music that drops when someone speaks
 - [ ] **6. 3D moments:** turn a finished item around in 3D, and see the hidden greenhouse in 3D
-- [ ] **7. Publish:** update the live game, and a single-file version if Naveen still wants one
+- [ ] **7. App Store:** TestFlight with a few families, then the store page, age rating, privacy answers and submission
 
 ## Four ways of looking at it
 
@@ -139,7 +160,7 @@ All characters, items and story are original. Gardenscapes and Garden Getaway ar
 - Put the code in `src/garden/`: pure rules in `logic/`, words and orders as data, and React screens. Keep the rules free of React and Phaser, like the match-3 engine.
 - Draw the board in React and CSS. Phaser is about 330 KB compressed and a 5 × 4 board does not need it.
 - The richer art probably needs image files; today's art is drawn in code. Keep them small, because the installed game stores everything for offline play.
-- Step 1 speaks with the device's built-in voice (`speechSynthesis`), started by a tap. Voices differ between devices, and iPhone behaviour is a known risk to test on a real phone. Step 5 replaces it with recorded files that also work offline.
+- Step 1 speaks with the device's built-in voice (`speechSynthesis`), started by a tap. Voices differ between devices, and so it must be tested inside the iPhone app early. If it is unreliable there, use the iPhone's own speech through a Capacitor plugin. Step 5 replaces it with recorded files that also work offline.
 - The voice needs its own on/off setting, separate from sound effects.
 - Step 2 sends rewards through `applyAction()` and moves the save from version 5 to 6, with a migration and tests.
 - Add the garden in step 3 as a new venue and living scene (`src/living/scenes.ts`). That system already handles repairs, three designs each, and characters walking to the job. Clues are new.
@@ -151,8 +172,11 @@ All characters, items and story are original. Gardenscapes and Garden Getaway ar
 | 2026-12-22 | Bring these ideas into GadgetsHub rather than start a new game | Naveen |
 | 2026-12-22 | Build it step by step, not all at once | Naveen |
 | 2026-12-22 | It should feel like Gardenscapes and Garden Getaway | Naveen |
+| 2026-12-22 | App Store only, no web version first | Naveen |
+| 2026-12-22 | Package the existing code as an iPhone app instead of rebuilding it | Proposed by Claude, not yet confirmed |
 | 2026-12-22 | Age 6 to 9, a garden behind the gallery, the story and the ten words | Proposed by Claude, not yet confirmed |
 
 ## Progress log
 
 - **2026-12-22:** Read the game's code, checked that it builds and its 94 tests pass, studied the 14 reference screenshots, and wrote this plan. Reworked it the same day around a garden, after Naveen described the feel.
+- **2026-12-22:** Changed the plan to App Store only and checked Apple's current rules for children's apps.
